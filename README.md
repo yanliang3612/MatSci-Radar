@@ -51,7 +51,7 @@
   <a href="#citation">Citation</a>
 </p>
 
-Last updated: 2026-08-03
+Last updated: 2026-08-10
 
 ---
 
@@ -122,6 +122,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**OLEDLM: A Unified Language Model for OLED Molecular Design**](https://arxiv.org/abs/2607.20194) | arXiv 2026 | 2026.07.22 | - | - |
 | [**Reading and Steering Representations of Materials-Science Mechanisms in an Open-Weight Language Model**](https://arxiv.org/abs/2607.20058) | arXiv 2026 | 2026.07.22 | - | - |
 | [**MolGVR: A Chemistry-Grounded Framework for Text-to-Molecule Generation**](https://arxiv.org/abs/2607.29479) | arXiv 2026 | 2026.07.31 | - | - |
+| ![Star](https://img.shields.io/github/stars/zxy-boop/VASPINCAR-Gen.svg?style=social&label=Star)<br>[**Fine-Tuning Small Language Models for Reliable VASP INCAR Generation**](https://arxiv.org/abs/2608.05387) | arXiv 2026 | 2026.08.05 | [GitHub](https://github.com/zxy-boop/VASPINCAR-Gen) | - |
 
 ### Agentic Materials Discovery
 
@@ -192,6 +193,8 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/hspark1212/chemeleon2.svg?style=social&label=Star)<br>[**Guiding generative models to uncover diverse and novel crystals via reinforcement learning**](https://www.nature.com/articles/s42256-026-01262-4) | Nature Machine Intelligence 2026 | 2026.07.06 | [GitHub](https://github.com/hspark1212/chemeleon2) | [Docs](https://hspark1212.github.io/chemeleon2/) |
 | [**Data-efficient continuous conditional denoising diffusion model for microstructure generation**](https://arxiv.org/abs/2607.10429) | arXiv 2026 | 2026.07.11 | - | - |
 | [**Property-Guided Diffusion for Inverse Design of Crystalline Materials**](https://arxiv.org/abs/2607.21849) | arXiv 2026 | 2026.07.23 | - | - |
+| [**Fourier-Latent Diffusion for Constrained Generation of Triply Periodic Minimal Surfaces**](https://arxiv.org/abs/2608.02151) | arXiv 2026 | 2026.08.03 | - | - |
+| [**Hierarchical Molecular Diffusion Transformers (HiMoDiT) for Chemistry-Grounded Generation**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007090/v1) | ChemRxiv 2026 | 2026.08.06 | - | - |
 
 ### Flow Matching Models
 
@@ -214,6 +217,8 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Joint Discrete-Continuous Flow Matching for Open-Vocabulary Inverse Design of Multilayer Optical Coatings**](https://arxiv.org/abs/2607.08392) | arXiv 2026 | 2026.07.09 | - | - |
 | [**SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems**](https://arxiv.org/abs/2607.12380) | arXiv 2026 | 2026.07.14 | - | - |
 | [**APO: Unsupervised Atomic Policy Optimization for 3D Structure Prediction of Atomic Systems**](https://arxiv.org/abs/2607.28553) | arXiv 2026 | 2026.07.30 | - | - |
+| [**ED-CSP: Crystal Structure Prediction from Electron Diffraction**](https://arxiv.org/abs/2608.06448) | arXiv 2026 | 2026.08.06 | - | - |
+| [**CrystalGRPO: Target-Aligned and Coverage-Preserving Reinforcement Learning for Flow-Based Crystal Structure Prediction**](https://arxiv.org/abs/2608.06582) | arXiv 2026 | 2026.08.06 | - | - |
 
 ### Bayesian & Generative Flow Networks
 
@@ -250,6 +255,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/aimat-lab/symmbfn.svg?style=social&label=Star)<br>[**Symmetry-aware Bayesian flow networks for crystal generation**](https://www.nature.com/articles/s41524-026-02140-8) | npj Computational Materials 2026 | 2026.05.19 | [GitHub](https://github.com/aimat-lab/symmbfn) | - |
 | [**SLayerGen: a Crystal Generative Model for all Space and Layer Groups**](https://arxiv.org/abs/2605.08262) | arXiv 2026 | 2026.05.07 | - | - |
 | [**Generating Symmetric Materials using Latent Flow Matching**](https://arxiv.org/abs/2605.10115) | arXiv 2026 | 2026.05.11 | - | - |
+| [**DynaCrys: Crystal Generation with Dynamic Space-Group Diffusion**](https://arxiv.org/abs/2608.07401) | arXiv 2026 | 2026.08.07 | - | - |
 
 ### Autoencoder & VAE Models
 
@@ -303,6 +309,8 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**CatRetriever: Contrastive Representation Learning for Slab-to-Bulk Retrieval in Generative Catalyst Discovery**](https://arxiv.org/abs/2607.11712) | arXiv 2026 | 2026.07.13 | - | - |
 | [**Intrinsically Design-Rule-Compliant Nanophotonic Inverse Design via Learned Generative Manifolds**](https://doi.org/10.1002/lpor.71486) | Laser & Photonics Reviews 2026 | 2026.07.08 | - | - |
 | [**mCGCNN: A Dual-Stream Crystal Graph Convolutional Neural Network for the Efficient Prediction of Magnetic Properties of Crystalline Materials**](https://arxiv.org/abs/2606.28458) | arXiv 2026 | 2026.06.26 | [GitHub](https://github.com/SouravMal/mCGCNN) | - |
+| [**ED-DiT: Physics-Guided Diffusion Pretraining for Transferable Molecular Representations from Electron Density**](https://arxiv.org/abs/2608.03260) | arXiv 2026 | 2026.08.04 | - | - |
+| [**How Molecular Generative Models Organize Molecular Identity**](https://arxiv.org/abs/2608.06956) | arXiv 2026 | 2026.08.07 | - | - |
 
 
 ### Multi-Modal Training & Learning
@@ -322,6 +330,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Atomistic Language Models Understand and Generate Materials**](https://arxiv.org/abs/2606.21395) | arXiv 2026 | 2026.06.19 | - | - |
 | [**S1-Omni: A Unified Multimodal Reasoning Model for Scientific Understanding, Prediction, and Generation**](https://arxiv.org/abs/2607.15686) | arXiv 2026 | 2026.07.17 | - | [Model](https://huggingface.co/ScienceOne-AI/S1-Omni) |
 | [**SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction**](https://arxiv.org/abs/2607.22271) | arXiv 2026 | 2026.07.24 | - | - |
+| [**Multimodal Flow Matching for Laboratory-Aware Harmonization of Multi-Source Nanomaterials Synthesis Data Extracted from the Literature**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006977/v1) | ChemRxiv 2026 | 2026.08.03 | - | - |
 
 ## Awesome Surveys, Datasets, Benchmarks & Toolkits
 
@@ -347,6 +356,7 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**From screening to generative design in nucleic acid delivery**](https://doi.org/10.1038/s41578-026-00944-0) | Nature Reviews Materials 2026 | 2026.07.08 | - | - |
 | [**Closed-Loop Machine Learning in Materials Discovery: From Predict-Validate-Update Paradigms to Autonomous Ecosystems**](https://doi.org/10.1007/s11831-026-10733-1) | Archives of Computational Methods in Engineering 2026 | 2026.07.13 | - | - |
 | [**Generative and multimodal AI for materials prediction and design: Progress, challenges, and perspectives**](https://arxiv.org/abs/2607.21660) | arXiv 2026 | 2026.07.22 | - | - |
+| [**Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges**](https://arxiv.org/abs/2608.02858) | arXiv 2026 | 2026.08.03 | - | - |
 
 ### Datasets
 
