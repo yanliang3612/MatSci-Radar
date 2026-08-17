@@ -51,7 +51,7 @@
   <a href="#citation">Citation</a>
 </p>
 
-Last updated: 2026-08-10
+Last updated: 2026-08-17
 
 ---
 
@@ -123,6 +123,8 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Reading and Steering Representations of Materials-Science Mechanisms in an Open-Weight Language Model**](https://arxiv.org/abs/2607.20058) | arXiv 2026 | 2026.07.22 | - | - |
 | [**MolGVR: A Chemistry-Grounded Framework for Text-to-Molecule Generation**](https://arxiv.org/abs/2607.29479) | arXiv 2026 | 2026.07.31 | - | - |
 | ![Star](https://img.shields.io/github/stars/zxy-boop/VASPINCAR-Gen.svg?style=social&label=Star)<br>[**Fine-Tuning Small Language Models for Reliable VASP INCAR Generation**](https://arxiv.org/abs/2608.05387) | arXiv 2026 | 2026.08.05 | [GitHub](https://github.com/zxy-boop/VASPINCAR-Gen) | - |
+| ![Star](https://img.shields.io/github/stars/Xiao-Yan-Li-group/MOF2Text.svg?style=social&label=Star)<br>[**Chemically Meaningful Textualization Enables Explainable Validation of Metal-Organic Frameworks by Large Language Models**](https://arxiv.org/abs/2608.11283) | arXiv 2026 | 2026.08.11 | [MOF2Text](https://github.com/Xiao-Yan-Li-group/MOF2Text) · [MOFClassifier2](https://github.com/Xiao-Yan-Li-group/MOFClassifier2) | - |
+| ![Star](https://img.shields.io/github/stars/licheng-xu-echo/MolWeaver.svg?style=social&label=Star)<br>[**Controllable molecular graph generation from natural-language chemical constraints**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007383/v1) | ChemRxiv 2026 | 2026.08.13 | [GitHub](https://github.com/licheng-xu-echo/MolWeaver) | - |
 
 ### Agentic Materials Discovery
 
@@ -145,6 +147,9 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing**](https://arxiv.org/abs/2607.19935) | arXiv 2026 | 2026.07.22 | - | - |
 | ![Star](https://img.shields.io/github/stars/wkdghdus23/astra.svg?style=social&label=Star)<br>[**Discovery of electrolyte additives using generative artificial intelligence and dual loop active learning**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006648/v1) | ChemRxiv 2026 | 2026.07.28 | [GitHub](https://github.com/wkdghdus23/astra) | [Models](https://huggingface.co/wkdghdus23/astra-generator-final) |
 | [**Chelatron: Charting Chemical Space with Agentic AI for Metal-Ligand Discovery**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006844/v1) | ChemRxiv 2026 | 2026.07.31 | - | - |
+| [**PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control**](https://arxiv.org/abs/2608.12277) | arXiv 2026 | 2026.08.12 | - | - |
+| [**BEAVER: A Multi-Agent Framework for Evidence-Grounded Answering and Property-Constrained Design of Degradable Polymers**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007349/v1) | ChemRxiv 2026 | 2026.08.12 | - | - |
+| ![Star](https://img.shields.io/github/stars/pic-ai-robotic-chemistry/MiMEDAL.svg?style=social&label=Star)<br>[**Autonomous mechanism discovery from minimal experiments**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007390/v1) | ChemRxiv 2026 | 2026.08.13 | [GitHub](https://github.com/pic-ai-robotic-chemistry/MiMEDAL) | - |
 
 ### GAN Models
 
@@ -219,6 +224,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**APO: Unsupervised Atomic Policy Optimization for 3D Structure Prediction of Atomic Systems**](https://arxiv.org/abs/2607.28553) | arXiv 2026 | 2026.07.30 | - | - |
 | [**ED-CSP: Crystal Structure Prediction from Electron Diffraction**](https://arxiv.org/abs/2608.06448) | arXiv 2026 | 2026.08.06 | - | - |
 | [**CrystalGRPO: Target-Aligned and Coverage-Preserving Reinforcement Learning for Flow-Based Crystal Structure Prediction**](https://arxiv.org/abs/2608.06582) | arXiv 2026 | 2026.08.06 | - | - |
+| ![Star](https://img.shields.io/github/stars/zengkaipeng/TransTS.svg?style=social&label=Star)<br>[**Reaction-Transformation-Aware Flow Matching for Generalizable Transition State Generation**](https://arxiv.org/abs/2608.14076) | arXiv 2026 | 2026.08.14 | [GitHub](https://github.com/zengkaipeng/TransTS) | - |
 
 ### Bayesian & Generative Flow Networks
 
@@ -256,6 +262,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**SLayerGen: a Crystal Generative Model for all Space and Layer Groups**](https://arxiv.org/abs/2605.08262) | arXiv 2026 | 2026.05.07 | - | - |
 | [**Generating Symmetric Materials using Latent Flow Matching**](https://arxiv.org/abs/2605.10115) | arXiv 2026 | 2026.05.11 | - | - |
 | [**DynaCrys: Crystal Generation with Dynamic Space-Group Diffusion**](https://arxiv.org/abs/2608.07401) | arXiv 2026 | 2026.08.07 | - | - |
+| [**Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion**](https://arxiv.org/abs/2608.13457) | arXiv 2026 | 2026.08.13 | - | - |
 
 ### Autoencoder & VAE Models
 
@@ -331,6 +338,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**S1-Omni: A Unified Multimodal Reasoning Model for Scientific Understanding, Prediction, and Generation**](https://arxiv.org/abs/2607.15686) | arXiv 2026 | 2026.07.17 | - | [Model](https://huggingface.co/ScienceOne-AI/S1-Omni) |
 | [**SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction**](https://arxiv.org/abs/2607.22271) | arXiv 2026 | 2026.07.24 | - | - |
 | [**Multimodal Flow Matching for Laboratory-Aware Harmonization of Multi-Source Nanomaterials Synthesis Data Extracted from the Literature**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006977/v1) | ChemRxiv 2026 | 2026.08.03 | - | - |
+| [**Large-scale in silico spectral library supplies scalable structural priors for de novo molecular generation**](https://www.researchsquare.com/article/rs-10484307/v1) | Research Square 2026 | 2026.08.13 | - | - |
 
 ## Awesome Surveys, Datasets, Benchmarks & Toolkits
 
@@ -357,6 +365,7 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**Closed-Loop Machine Learning in Materials Discovery: From Predict-Validate-Update Paradigms to Autonomous Ecosystems**](https://doi.org/10.1007/s11831-026-10733-1) | Archives of Computational Methods in Engineering 2026 | 2026.07.13 | - | - |
 | [**Generative and multimodal AI for materials prediction and design: Progress, challenges, and perspectives**](https://arxiv.org/abs/2607.21660) | arXiv 2026 | 2026.07.22 | - | - |
 | [**Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges**](https://arxiv.org/abs/2608.02858) | arXiv 2026 | 2026.08.03 | - | - |
+| [**AI for Materials Science at Industrial Scale**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007406/v1) | ChemRxiv 2026 | 2026.08.13 | - | - |
 
 ### Datasets
 
@@ -418,6 +427,7 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**Hybrid DiffractGPT-Rietveld Refinement Framework for Automated X-ray Diffraction Analysis**](https://arxiv.org/abs/2607.08890) | arXiv 2026 | 2026.07.09 | [AGAPI-XRD API](https://atomgpt.org/) | - |
 | [**Unifying Digital Discovery of Electronic Materials with EMOS**](https://www.researchsquare.com/article/rs-10451683/v1) | Research Square 2026 | 2026.07.28 | EMOS | - |
 | [**Universal Structure Generator: A Simple Plugin Agent For Computational Chemistry and Agentic Frameworks**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006869/v1) | ChemRxiv 2026 | 2026.07.31 | Universal Structure Generator (USG) | - |
+| ![Star](https://img.shields.io/github/stars/sunyrain/ChemWorld-Public.svg?style=social&label=Star)<br>[**ChemWorld: Programmable Chemical Worlds for Controlled and Replayable Agent Experimentation**](https://arxiv.org/abs/2608.10792) | arXiv 2026 | 2026.08.11 | [GitHub](https://github.com/sunyrain/ChemWorld-Public) | [Docs](https://sunyrain.github.io/ChemWorld-Public/) |
 
 ## TODO
 
