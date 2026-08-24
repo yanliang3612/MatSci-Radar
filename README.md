@@ -51,7 +51,7 @@
   <a href="#citation">Citation</a>
 </p>
 
-Last updated: 2026-08-17
+Last updated: 2026-08-24
 
 ---
 
@@ -70,6 +70,7 @@ Last updated: 2026-08-17
   - [MOF & Porous Materials](#mof--porous-materials)
   - [Representation & Pretraining](#representation--pretraining)
   - [Multi-Modal Training & Learning](#multi-modal-training--learning)
+  - [Other Generative Methods](#other-generative-methods)
 - [Awesome Surveys, Datasets, Benchmarks & Toolkits](#awesome-surveys-datasets-benchmarks--toolkits)
   - [Surveys](#surveys)
   - [Datasets](#datasets)
@@ -125,6 +126,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/zxy-boop/VASPINCAR-Gen.svg?style=social&label=Star)<br>[**Fine-Tuning Small Language Models for Reliable VASP INCAR Generation**](https://arxiv.org/abs/2608.05387) | arXiv 2026 | 2026.08.05 | [GitHub](https://github.com/zxy-boop/VASPINCAR-Gen) | - |
 | ![Star](https://img.shields.io/github/stars/Xiao-Yan-Li-group/MOF2Text.svg?style=social&label=Star)<br>[**Chemically Meaningful Textualization Enables Explainable Validation of Metal-Organic Frameworks by Large Language Models**](https://arxiv.org/abs/2608.11283) | arXiv 2026 | 2026.08.11 | [MOF2Text](https://github.com/Xiao-Yan-Li-group/MOF2Text) · [MOFClassifier2](https://github.com/Xiao-Yan-Li-group/MOFClassifier2) | - |
 | ![Star](https://img.shields.io/github/stars/licheng-xu-echo/MolWeaver.svg?style=social&label=Star)<br>[**Controllable molecular graph generation from natural-language chemical constraints**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007383/v1) | ChemRxiv 2026 | 2026.08.13 | [GitHub](https://github.com/licheng-xu-echo/MolWeaver) | - |
+| [**LLMs as Acquisition Policies for Finite-Pool Materials Optimization: A Controlled Study**](https://arxiv.org/abs/2608.19790) | arXiv 2026 | 2026.08.20 | - | - |
 
 ### Agentic Materials Discovery
 
@@ -150,6 +152,11 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control**](https://arxiv.org/abs/2608.12277) | arXiv 2026 | 2026.08.12 | - | - |
 | [**BEAVER: A Multi-Agent Framework for Evidence-Grounded Answering and Property-Constrained Design of Degradable Polymers**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007349/v1) | ChemRxiv 2026 | 2026.08.12 | - | - |
 | ![Star](https://img.shields.io/github/stars/pic-ai-robotic-chemistry/MiMEDAL.svg?style=social&label=Star)<br>[**Autonomous mechanism discovery from minimal experiments**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007390/v1) | ChemRxiv 2026 | 2026.08.13 | [GitHub](https://github.com/pic-ai-robotic-chemistry/MiMEDAL) | - |
+| ![Star](https://img.shields.io/github/stars/hfood02/alkemie-release.svg?style=social&label=Star)<br>[**ALKEMIE Agent: an autonomous platform for computational materials design**](https://arxiv.org/abs/2608.15776) | arXiv 2026 | 2026.08.16 | [GitHub](https://github.com/hfood02/alkemie-release) | - |
+| [**Crystal-structure design by agentic AI in a language of motifs**](https://arxiv.org/abs/2608.15900) | arXiv 2026 | 2026.08.16 | - | - |
+| [**Balancing Autonomy and Oversight in Language-Agent-Guided Physical Experimentation**](https://www.researchsquare.com/article/rs-10671592/v1) | Research Square 2026 | 2026.08.18 | - | - |
+| [**An LLM agent for end-to-end computational materials discovery**](https://arxiv.org/abs/2608.20434) | arXiv 2026 | 2026.08.20 | - | - |
+| [**VortexChat: An agentic framework for autonomous multi-objective integrated photonic design**](https://arxiv.org/abs/2608.20688) | arXiv 2026 | 2026.08.21 | - | - |
 
 ### GAN Models
 
@@ -200,6 +207,8 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Property-Guided Diffusion for Inverse Design of Crystalline Materials**](https://arxiv.org/abs/2607.21849) | arXiv 2026 | 2026.07.23 | - | - |
 | [**Fourier-Latent Diffusion for Constrained Generation of Triply Periodic Minimal Surfaces**](https://arxiv.org/abs/2608.02151) | arXiv 2026 | 2026.08.03 | - | - |
 | [**Hierarchical Molecular Diffusion Transformers (HiMoDiT) for Chemistry-Grounded Generation**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007090/v1) | ChemRxiv 2026 | 2026.08.06 | - | - |
+| [**Inferring water’s liquid–liquid phase transition from two-state-point simulations with exponential Thermodynamic Maps**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007660/v1) | ChemRxiv 2026 | 2026.08.19 | - | - |
+| [**JANUS: A Multi-modal Foundation Neural Sampler for Disordered Materials**](https://arxiv.org/abs/2608.19116) | arXiv 2026 | 2026.08.19 | - | - |
 
 ### Flow Matching Models
 
@@ -225,6 +234,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**ED-CSP: Crystal Structure Prediction from Electron Diffraction**](https://arxiv.org/abs/2608.06448) | arXiv 2026 | 2026.08.06 | - | - |
 | [**CrystalGRPO: Target-Aligned and Coverage-Preserving Reinforcement Learning for Flow-Based Crystal Structure Prediction**](https://arxiv.org/abs/2608.06582) | arXiv 2026 | 2026.08.06 | - | - |
 | ![Star](https://img.shields.io/github/stars/zengkaipeng/TransTS.svg?style=social&label=Star)<br>[**Reaction-Transformation-Aware Flow Matching for Generalizable Transition State Generation**](https://arxiv.org/abs/2608.14076) | arXiv 2026 | 2026.08.14 | [GitHub](https://github.com/zengkaipeng/TransTS) | - |
+| ![Star](https://img.shields.io/github/stars/dmis-lab/ReCurveflow.svg?style=social&label=Star)<br>[**ReCurveflow: A Flow Matching Framework that Learns Curved Reaction Trajectories to Predict Transition State Geometries**](https://arxiv.org/abs/2608.20869) | arXiv 2026 | 2026.08.21 | [GitHub](https://github.com/dmis-lab/ReCurveflow) | - |
 
 ### Bayesian & Generative Flow Networks
 
@@ -340,6 +350,12 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Multimodal Flow Matching for Laboratory-Aware Harmonization of Multi-Source Nanomaterials Synthesis Data Extracted from the Literature**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006977/v1) | ChemRxiv 2026 | 2026.08.03 | - | - |
 | [**Large-scale in silico spectral library supplies scalable structural priors for de novo molecular generation**](https://www.researchsquare.com/article/rs-10484307/v1) | Research Square 2026 | 2026.08.13 | - | - |
 
+### Other Generative Methods
+
+| Title | Venue | Date | Code | Demo |
+| - | - | - | - | - |
+| [**Atomistic Structure Generation and Neural-Network Screening of Hard Carbons to Identify High-Capacity Sodium Storage**](https://arxiv.org/abs/2608.17716) | arXiv 2026 | 2026.08.18 | - | - |
+
 ## Awesome Surveys, Datasets, Benchmarks & Toolkits
 
 This section contains non-algorithm resources. `Surveys` covers reviews, perspectives, tutorial reviews, and broad capability assessments; `Datasets` requires reusable downloadable data; `Benchmarks` requires explicit evaluation tasks, protocols, metrics, or leaderboards; and `Toolkits` requires reusable multi-model software, data pipelines, or hosted evaluation services. Every resource backed by a paper is listed under its full paper title. A paper is cross-listed only when it releases independently reusable resources of more than one type.
@@ -366,6 +382,9 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**Generative and multimodal AI for materials prediction and design: Progress, challenges, and perspectives**](https://arxiv.org/abs/2607.21660) | arXiv 2026 | 2026.07.22 | - | - |
 | [**Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges**](https://arxiv.org/abs/2608.02858) | arXiv 2026 | 2026.08.03 | - | - |
 | [**AI for Materials Science at Industrial Scale**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007406/v1) | ChemRxiv 2026 | 2026.08.13 | - | - |
+| [**A Comprehensive Review of Large Language Models for Nanophotonics: From Surrogate Modeling to Autonomous Design**](https://arxiv.org/abs/2608.18279) | Advanced Photonics 2026 | 2026.08.18 | - | - |
+| [**Science Done on a Machine by a Machine: AI Agents in Computational Chemistry**](https://arxiv.org/abs/2608.18508) | arXiv 2026 | 2026.08.19 | - | - |
+| [**Polymer Genome in the Age of Artificial Intelligence**](https://arxiv.org/abs/2608.20979) | arXiv 2026 | 2026.08.21 | - | - |
 
 ### Datasets
 
@@ -428,6 +447,7 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**Unifying Digital Discovery of Electronic Materials with EMOS**](https://www.researchsquare.com/article/rs-10451683/v1) | Research Square 2026 | 2026.07.28 | EMOS | - |
 | [**Universal Structure Generator: A Simple Plugin Agent For Computational Chemistry and Agentic Frameworks**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006869/v1) | ChemRxiv 2026 | 2026.07.31 | Universal Structure Generator (USG) | - |
 | ![Star](https://img.shields.io/github/stars/sunyrain/ChemWorld-Public.svg?style=social&label=Star)<br>[**ChemWorld: Programmable Chemical Worlds for Controlled and Replayable Agent Experimentation**](https://arxiv.org/abs/2608.10792) | arXiv 2026 | 2026.08.11 | [GitHub](https://github.com/sunyrain/ChemWorld-Public) | [Docs](https://sunyrain.github.io/ChemWorld-Public/) |
+| ![Star](https://img.shields.io/github/stars/sukritimanna/AutoMOOSE.svg?style=social&label=Star)<br>[**AutoMOOSE: Use Case and Logical Views of Agentic Phase-Field Simulation Software**](https://arxiv.org/abs/2608.20571) | arXiv 2026 | 2026.08.20 | [GitHub](https://github.com/sukritimanna/AutoMOOSE) | [Docs](https://automoose.readthedocs.io/) |
 
 ## TODO
 
