@@ -51,7 +51,7 @@
   <a href="#citation">Citation</a>
 </p>
 
-Last updated: 2026-09-02
+Last updated: 2026-12-02
 
 ---
 
@@ -130,6 +130,14 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/Jweijian/PIRAG-LM.svg?style=social&label=Star)<br>[**Interpretable physics-informed retrieval-augmented generation language model for end-to-end inorganic crystal synthesis planning**](https://arxiv.org/abs/2608.25392) | arXiv 2026 | 2026.08.26 | [GitHub](https://github.com/Jweijian/PIRAG-LM) | [Platform](https://groupcookie.com/) |
 | [**COGTRL: Training LLMs for Scientific Discovery Assistance using Cognitive Traces via Reinforcement Learning**](https://arxiv.org/abs/2608.30109) | EMNLP 2026 | 2026.08.31 | - | [Project](https://github.com/shri071/CoGTRL) |
 | [**Generative artificial intelligence for reliable mechanistic reasoning for corrosion**](https://arxiv.org/abs/2609.00099) | arXiv 2026 | 2026.08.31 | - | - |
+| [**PolyGLOT: Graph-Token Language Modeling for Unified Polymer Property Prediction and Programmable Generation**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008299/v1) | ChemRxiv 2026 | 2026.09.04 | - | - |
+| [**Artificial Intelligence-Assisted Dopant Discovery toward Air-Stable Sulfide Solid-State Electrolytes**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009059/v1) | ChemRxiv 2026 | 2026.09.18 | - | - |
+| [**Reinterpreting Simulation Results for New Materials Applications with a Large Language Model**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009527/v1) | ChemRxiv 2026 | 2026.09.28 | - | - |
+| ![Star](https://img.shields.io/github/stars/Yan-Kai-Chen/OpenPerov.svg?style=social&label=Star)<br>[**Evidence-grounded large language models guide perovskite solar cell design and optimization**](https://arxiv.org/abs/2611.00633) | arXiv 2026 | 2026.10.31 | [Code](https://github.com/Yan-Kai-Chen/OpenPerov) | [Models](https://huggingface.co/collections/ChenYanKai2002/openperov-6abfd08c69d201a5e0533269) |
+| [**PolyGPT: A Decoder-Only Transformer for Polymer Electrolyte Design**](https://arxiv.org/abs/2611.07438) | arXiv 2026 | 2026.11.05 | - | - |
+| ![Star](https://img.shields.io/github/stars/Ky0Price/CGTransformer.svg?style=social&label=Star)<br>[**CGTransformer: A Topology-Aware Autoregressive Framework for Crystal Generation and Inverse Design**](https://arxiv.org/abs/2611.18303) | arXiv 2026 | 2026.11.13 | [Code](https://github.com/Ky0Price/CGTransformer) | - |
+| [**LLaMalysis: Language-guided inverse design of catalyst surfaces with targeted hydrogen adsorption energies**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012306/v1) | ChemRxiv 2026 | 2026.11.16 | - | - |
+| ![Star](https://img.shields.io/github/stars/ZHymLumine/MatRecall.svg?style=social&label=Star)<br>[**Verified experience improves materials prediction with large language models**](https://arxiv.org/abs/2611.33195) | arXiv 2026 | 2026.11.16 | [Code](https://github.com/ZHymLumine/MatRecall) | - |
 
 ### Agentic Materials Discovery
 
@@ -164,6 +172,26 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/shambhubandari/Agentic-Workflow.svg?style=social&label=Star)<br>[**Evaluating a 4B open-weights local LLM for agentic DFT workflows: a literature reproducibility audit**](https://arxiv.org/abs/2608.29665) | arXiv 2026 | 2026.08.30 | [GitHub](https://github.com/shambhubandari/Agentic-Workflow) | - |
 | [**Agentic programs: an emerging form of scientific software in computational materials science**](https://arxiv.org/abs/2609.00795) | arXiv 2026 | 2026.09.01 | - | - |
 | ![Star](https://img.shields.io/github/stars/AI4QC/PRIS.svg?style=social&label=Star)<br>[**Autonomous discovery of new structure-plausibility laws for explainable and rapid crystal diagnosis and screening**](https://arxiv.org/abs/2609.01209) | arXiv 2026 | 2026.09.01 | [GitHub](https://github.com/AI4QC/PRIS) | - |
+| [**PolyReader: an agentic LLM pipeline for extracting structured data from unstructured polymer scientific literature**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008614/v1) | ChemRxiv 2026 | 2026.09.10 | - | - |
+| [**Scaling LLM Agents for Materials Design through Hierarchical Collective Reasoning**](https://arxiv.org/abs/2609.16466) | arXiv 2026 | 2026.09.15 | - | - |
+| [**Hypothesis-Driven Autonomous Materials Synthesis with Multimodal LLM Agents**](https://arxiv.org/abs/2609.18598) | arXiv 2026 | 2026.09.16 | - | - |
+| ![Star](https://img.shields.io/github/stars/samoalfred/harness-cp-agents.svg?style=social&label=Star)<br>[**CP-Agent: A Harness-Engineered Agent for Crystal Plasticity Simulation Workflows**](https://arxiv.org/abs/2609.31790) | arXiv 2026 | 2026.09.25 | [Code](https://github.com/samoalfred/harness-cp-agents) | - |
+| [**Models building models for discovery of graphene metamaterial design principles in the context of failure**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009707/v1) | ChemRxiv 2026 | 2026.10.01 | - | - |
+| [**MOF-VERIFY: A Failure-Aware Agentic Harness for MOF Hypothesis Verification**](https://arxiv.org/abs/2610.03056) | AI4Mat-NeurIPS 2026 | 2026.10.02 | [Benchmark](https://github.com/IMMS-Ewha/MOF-Verify-Benchmark) | - |
+| [**Phenomenon-first problem formulation with language models in metal-organic frameworks**](https://arxiv.org/abs/2610.04866) | arXiv 2026 | 2026.10.04 | - | - |
+| [**Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design**](https://arxiv.org/abs/2610.17832) | arXiv 2026 | 2026.10.13 | - | - |
+| [**RaspAssistant as an Agentic Framework for Automating Adsorption Simulation Research in Porous Materials**](https://arxiv.org/abs/2610.27572) | arXiv 2026 | 2026.10.20 | [Code & data](https://doi.org/10.5281/zenodo.23462699) | - |
+| ![Star](https://img.shields.io/github/stars/E-zClap/auctopus.svg?style=social&label=Star)<br>[**Collaborative AI agents for autonomous experimental research with solid-state quantum spins**](https://arxiv.org/abs/2610.40589) | arXiv 2026 | 2026.10.29 | [Code](https://github.com/E-zClap/auctopus) | - |
+| ![Star](https://img.shields.io/github/stars/c-earth/agentic_srim.svg?style=social&label=Star)<br>[**Agentic inverse design of spatially programmed materials**](https://arxiv.org/abs/2611.03795) | arXiv 2026 | 2026.11.02 | [Code](https://github.com/c-earth/agentic_srim) | - |
+| [**Materials research with a general-purpose agent**](https://arxiv.org/abs/2611.15451) | arXiv 2026 | 2026.11.11 | - | - |
+| ![Star](https://img.shields.io/github/stars/sache07/verifiable-pxrd.svg?style=social&label=Star)<br>[**Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents**](https://arxiv.org/abs/2611.17539) | AI4Mat-NeurIPS 2026 Spotlight | 2026.11.12 | [Code](https://github.com/sache07/verifiable-pxrd) | - |
+| [**A cold-start self-evolving multi-agent intelligence for closed-loop prediction from materials synthesis to performance**](https://www.researchsquare.com/article/rs-11771581/v1) | Research Square 2026 | 2026.11.18 | - | - |
+| [**Fully Automated Discovery of Phase Diagrams Using Agentic Large Language Models**](https://arxiv.org/abs/2611.26749) | arXiv 2026 | 2026.11.19 | - | - |
+| ![Star](https://img.shields.io/github/stars/PrentisAI/pippin.svg?style=social&label=Star)<br>[**MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science**](https://arxiv.org/abs/2611.28324) | AI4Mat-NeurIPS 2026 | 2026.11.20 | [Code](https://github.com/PrentisAI/pippin) | - |
+| ![Star](https://img.shields.io/github/stars/zy75-prog/AgenticMM.svg?style=social&label=Star)<br>[**AgenticMM: A Material-Centered Multi-Agent Architecture for Scalable First-Principles Materials Modeling**](https://arxiv.org/abs/2611.29248) | arXiv 2026 | 2026.11.22 | [Code](https://github.com/zy75-prog/AgenticMM) | - |
+| [**Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra**](https://arxiv.org/abs/2611.36367) | arXiv 2026 | 2026.11.26 | - | - |
+| [**El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes**](https://arxiv.org/abs/2611.37922) | arXiv 2026 | 2026.11.27 | - | [Interactive atlas](https://igustin-nv.github.io/molecular-qubit-atlas/) |
+| ![Star](https://img.shields.io/github/stars/AI4QC/FLEX.svg?style=social&label=Star)<br>[**Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models**](https://arxiv.org/abs/2611.40689) | arXiv 2026 | 2026.11.30 | [Code](https://github.com/AI4QC/FLEX) | [Platform](https://flex.qcatlab.com) |
 
 ### GAN Models
 
@@ -175,6 +203,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/MilesZhao/CubicGAN.svg?style=social&label=Star)<br>[**High-throughput discovery of novel cubic crystal materials using deep generative neural networks**](https://arxiv.org/abs/2102.01880) | Advanced Science 2021 | 2021.02.03 | [GitHub](https://github.com/MilesZhao/CubicGAN) | [Database](http://www.carolinamatdb.org/) |
 | ![Star](https://img.shields.io/github/stars/MilesZhao/PGCGM.svg?style=social&label=Star)<br>[**Physics Guided Deep Learning for Generative Design of Crystal Materials with Symmetry Constraints**](https://arxiv.org/abs/2203.14352) | npj Computational Materials 2023 | 2022.03.27 | [GitHub](https://github.com/MilesZhao/PGCGM) | - |
 | [**Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network**](https://doi.org/10.1002/adom.71441) | Advanced Optical Materials 2026 | 2026.07.14 | - | - |
+| [**Generating Heterogeneous 3D Geological Microstructures from 2D Images via a Stable Diffusion-Adversarial Model**](https://arxiv.org/abs/2609.20358) | arXiv 2026 | 2026.09.17 | - | - |
 
 ### Diffusion Models
 
@@ -217,6 +246,21 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Inferring water’s liquid–liquid phase transition from two-state-point simulations with exponential Thermodynamic Maps**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007660/v1) | ChemRxiv 2026 | 2026.08.19 | - | - |
 | [**JANUS: A Multi-modal Foundation Neural Sampler for Disordered Materials**](https://arxiv.org/abs/2608.19116) | arXiv 2026 | 2026.08.19 | - | - |
 | [**CatWalk: Reaction Pathway Generation and Transition State Sampling via Score-based Diffusion Models**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008101/v1) | ChemRxiv 2026 | 2026.08.31 | - | - |
+| ![Star](https://img.shields.io/github/stars/wzhan24/ReGDiff.svg?style=social&label=Star)<br>[**ReGDiff: Guided Diffusion in Regulated Latent Space for Exploring Metamaterial Voxel Geometry**](https://arxiv.org/abs/2609.34231) | arXiv 2026 | 2026.09.28 | [Code](https://github.com/wzhan24/ReGDiff) | - |
+| ![Star](https://img.shields.io/github/stars/jiangjun413/dit-amorphous.svg?style=social&label=Star)<br>[**Equivariant generative diffusion learns and generalizes the structural ensemble of amorphous oxides**](https://arxiv.org/abs/2610.03973) | arXiv 2026 | 2026.10.02 | [Code](https://github.com/jiangjun413/dit-amorphous) | - |
+| [**OxiGen: Oxidation-State-Aware Crystal Generation**](https://arxiv.org/abs/2610.08296) | arXiv 2026 | 2026.10.06 | - | - |
+| [**Generative Inverse Design of Solid-State Fluoride-Ion Electrolyte Candidates in Data-Sparse Chemical Space**](https://www.researchsquare.com/article/rs-11026639/v1) | Research Square 2026 | 2026.10.09 | - | - |
+| [**DiffGA: Steering Frozen Diffusion Models for Materials Design via Evolutionary Search**](https://arxiv.org/abs/2610.14999) | arXiv 2026 | 2026.10.10 | - | - |
+| [**Multi-property Feynman-Kac Steering of Crystal Diffusion Models**](https://arxiv.org/abs/2610.24828) | arXiv 2026 | 2026.10.17 | - | [Project](https://odedmous.github.io/fkremask/) |
+| [**Microstructural Generative Inverse Models for Additive Manufacturing Digital Twins**](https://arxiv.org/abs/2610.30404) | arXiv 2026 | 2026.10.21 | - | - |
+| ![Star](https://img.shields.io/github/stars/Vipinkurian/HER_gen.svg?style=social&label=Star)<br>[**Generative Design and Graph Neural Network Screening of Novel Bimetallic Alloy Catalysts for the Hydrogen Evolution Reaction**](https://arxiv.org/abs/2610.41932) | arXiv 2026 | 2026.10.30 | [Code](https://github.com/Vipinkurian/HER_gen) | - |
+| ![Star](https://img.shields.io/github/stars/sunraj-patel/Diffusion-Generative-Screening.svg?style=social&label=Star)<br>[**Diffusion-Based Generative Screening of ABX$_3$ Perovskite Compositions for Bandgap-Targeted Materials Discovery**](https://arxiv.org/abs/2611.00766) | arXiv 2026 | 2026.10.31 | [Code](https://github.com/sunraj-patel/Diffusion-Generative-Screening) | - |
+| ![Star](https://img.shields.io/github/stars/danielTLevy/MaterialDTS.svg?style=social&label=Star)<br>[**Diffusion Tree Sampling for Inference Time Adaptation of Crystal Generative Models**](https://arxiv.org/abs/2611.17462) | NeurIPS 2026 | 2026.11.12 | [Code](https://github.com/danielTLevy/MaterialDTS) | - |
+| [**Graph diffusion transformer for interpretable generation and inverse design of disordered atomic structures**](https://arxiv.org/abs/2611.18420) | arXiv 2026 | 2026.11.13 | - | - |
+| [**DSADiff: Data Structure-Aware Diffusion for Crystal Structure Prediction via Mitigating Complexity- and Imbalance-Induced Biases**](https://arxiv.org/abs/2611.22050) | arXiv 2026 | 2026.11.17 | - | - |
+| [**Process-Knowledge-Guided Latent Diffusion for Generative Design of Porous Architectures: A Case Study in Aerosol Jet Printing**](https://arxiv.org/abs/2611.25264) | arXiv 2026 | 2026.11.18 | - | - |
+| [**CrysLDM: Latent Diffusion Model for Crystal Material Generation**](https://arxiv.org/abs/2611.29675) | arXiv 2026 | 2026.11.22 | - | - |
+| [**DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model**](https://arxiv.org/abs/2611.36383) | arXiv 2026 | 2026.11.26 | - | - |
 
 ### Flow Matching Models
 
@@ -246,6 +290,23 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Gromov–Monge Flow Matching for Equivariant Graph Generation**](https://arxiv.org/abs/2608.26961) | arXiv 2026 | 2026.08.27 | - | - |
 | [**Packora: Systematic Design for Generative Molecular Crystal Structure Prediction**](https://arxiv.org/abs/2608.26962) | arXiv 2026 | 2026.08.27 | - | [Project](https://nayoung10.github.io/packora/) |
 | ![Star](https://img.shields.io/github/stars/littlepeachs/TFMat.svg?style=social&label=Star)<br>[**Text-guided flow matching enables sample-efficient crystal structure generation**](https://arxiv.org/abs/2609.01076) | arXiv 2026 | 2026.09.01 | [GitHub](https://github.com/littlepeachs/TFMat) | [Dataset](https://huggingface.co/datasets/littlepeachs/TFMat) |
+| [**What an SO(3) orientation flow can and cannot learn in molecular-crystal structure prediction**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008279/v1) | ChemRxiv 2026 | 2026.09.03 | - | - |
+| ![Star](https://img.shields.io/github/stars/usccolumbia/uFlowCSP.svg?style=social&label=Star)<br>[**uFlowCSP: Crystal Structure Prediction using Mean flow generative models**](https://arxiv.org/abs/2609.09799) | arXiv 2026 | 2026.09.09 | [Code](https://github.com/usccolumbia/uFlowCSP) | - |
+| [**Molecular representation shapes the balance between target fidelity and exploration in flow based polymer generation**](https://arxiv.org/abs/2609.16028) | arXiv 2026 | 2026.09.10 | - | - |
+| ![Star](https://img.shields.io/github/stars/FERMat-ML/OMatG.svg?style=social&label=Star)<br>[**OMatG-flash: An All-Atom Flow Map with Reinforce Adjoint Matching for Scalable Materials Discovery**](https://arxiv.org/abs/2609.26402) | AI4Mat-NeurIPS 2026 | 2026.09.22 | [Code](https://github.com/FERMat-ML/OMatG) | - |
+| [**Topology-Stratified Materials Discovery with A Flow-Based Generative Model**](https://arxiv.org/abs/2609.26547) | arXiv 2026 | 2026.09.22 | - | - |
+| ![Star](https://img.shields.io/github/stars/WENDI-CAI/SALA.svg?style=social&label=Star)<br>[**Symmetry-Aware Flow Matching for End-to-end Molecular Crystal Generation**](https://arxiv.org/abs/2609.34690) | arXiv 2026 | 2026.09.28 | [Code](https://github.com/WENDI-CAI/SALA) | - |
+| ![Star](https://img.shields.io/github/stars/HaCTang/CrystAF.svg?style=social&label=Star)<br>[**Where Should Physics Enter a Molecular Crystal Generator?**](https://arxiv.org/abs/2609.36398) | arXiv 2026 | 2026.09.28 | [Code](https://github.com/HaCTang/CrystAF) | [Models](https://huggingface.co/Haocheng1/CrystAF) |
+| [**Riemannian Flow Models with Reinforcement Learning for Molecular Crystal Structure Prediction**](https://arxiv.org/abs/2609.39773) | AI4Mat-NeurIPS 2026 | 2026.09.30 | - | - |
+| [**EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations**](https://arxiv.org/abs/2610.01315) | arXiv 2026 | 2026.10.01 | - | - |
+| ![Star](https://img.shields.io/github/stars/paprakash/OMatGRPO.svg?style=social&label=Star)<br>[**Reinforcement Learning on the Discrete Composition Channel of a Crystal Generator: Validated Gains and Reward Hacking**](https://arxiv.org/abs/2610.03880) | arXiv 2026 | 2026.10.02 | [Code](https://github.com/paprakash/OMatGRPO) | [Models](https://huggingface.co/paprakash/OMatGRPO) |
+| ![Star](https://img.shields.io/github/stars/qzhu2017/CellNet-prototype.svg?style=social&label=Star)<br>[**Molecular Crystal Structure Prediction from Conditional Flow on the Unit Cells**](https://arxiv.org/abs/2610.04193) | arXiv 2026 | 2026.10.03 | [Code](https://github.com/qzhu2017/CellNet-prototype) | - |
+| ![Star](https://img.shields.io/github/stars/DawidLipin/Flow_APDs.svg?style=social&label=Star)<br>[**$C_4$-Equivariant Flow Matching on Anisotropic Power-Diagram Graphs for Microstructure Generation**](https://arxiv.org/abs/2610.11549) | NeurIPS 2026 Workshops | 2026.10.08 | [Code](https://github.com/DawidLipin/Flow_APDs) | - |
+| [**Framework-Conditional Open Materials Generation**](https://arxiv.org/abs/2610.40443) | arXiv 2026 | 2026.10.29 | - | - |
+| [**Generative Inverse Design of Shell Metamaterials through Continuous-Latent Conditional Flow Matching**](https://www.researchsquare.com/article/rs-11234832/v1) | Research Square 2026 | 2026.11.02 | - | - |
+| [**Generative molecular dynamics of Li-ion electrolytes conditioned on force-field energy and force**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012074/v1) | ChemRxiv 2026 | 2026.11.12 | - | - |
+| ![Star](https://img.shields.io/github/stars/hhw11/FamilySpace.svg?style=social&label=Star)<br>[**FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation**](https://arxiv.org/abs/2611.25452) | arXiv 2026 | 2026.11.19 | [Code](https://github.com/hhw11/FamilySpace) | - |
+| ![Star](https://img.shields.io/github/stars/Mesbah-Lab-UCB/GEM-x.svg?style=social&label=Star)<br>[**GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning**](https://arxiv.org/abs/2611.35567) | arXiv 2026 | 2026.11.26 | [Code](https://github.com/Mesbah-Lab-UCB/GEM-x) | - |
 
 ### Bayesian & Generative Flow Networks
 
@@ -284,6 +345,11 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**Generating Symmetric Materials using Latent Flow Matching**](https://arxiv.org/abs/2605.10115) | arXiv 2026 | 2026.05.11 | - | - |
 | [**DynaCrys: Crystal Generation with Dynamic Space-Group Diffusion**](https://arxiv.org/abs/2608.07401) | arXiv 2026 | 2026.08.07 | - | - |
 | [**Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion**](https://arxiv.org/abs/2608.13457) | arXiv 2026 | 2026.08.13 | - | - |
+| [**Symmetry- and Property-Aware Crystal Generation with Reinforcement Learning for Inverse Materials Design**](https://arxiv.org/abs/2609.13468) | arXiv 2026 | 2026.09.11 | - | - |
+| [**GEODE: Symmetry-Preserving Cartesian Diffusion for Crystal Generation**](https://arxiv.org/abs/2610.01898) | arXiv 2026 | 2026.10.01 | - | - |
+| [**CrystalAR: Autoregressive Modeling for Symmetric Crystal Generation**](https://arxiv.org/abs/2610.27762) | arXiv 2026 | 2026.10.20 | - | [Project](https://crssbl.github.io/Project-CrystalAR/) |
+| ![Star](https://img.shields.io/github/stars/stases/orbitol.svg?style=social&label=Star)<br>[**Orbitol: Crystal Generation on Wyckoff Orbits**](https://arxiv.org/abs/2610.30086) | arXiv 2026 | 2026.10.21 | [Code](https://github.com/stases/orbitol) | [Models](https://huggingface.co/stases/orbitol) |
+| [**Site-orbit masked twin-branch Transformer for symmetry-constrained crystal generation**](https://arxiv.org/abs/2611.02906) | arXiv 2026 | 2026.11.02 | - | - |
 
 ### Autoencoder & VAE Models
 
@@ -301,6 +367,8 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**MagGen: A Graph-Aided Deep Generative Model for Inverse Design of Permanent Magnets**](https://pubs.acs.org/doi/10.1021/acs.jpclett.4c00068) | The Journal of Physical Chemistry Letters 2024 | 2024.03.14 | [GitHub](https://github.com/SouravMal/MagGen) | - |
 | [**QUBO-Compatible Active Learning for Inverse Design of High-Entropy Alloys**](https://arxiv.org/abs/2608.28239) | arXiv 2026 | 2026.08.28 | - | - |
 | [**Fourier Neural Operators for Composition-Driven Crystal Structure Discovery**](https://arxiv.org/abs/2609.00900) | arXiv 2026 | 2026.09.01 | - | - |
+| [**Conditional latent distillation enables controllable molecular generation in data-limited soft materials**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010751/v1) | ChemRxiv 2026 | 2026.10.21 | - | - |
+| [**Magnetic crystal generation with site-resolved magnetic moments via Gaussian-mixture retargeting and finite-budget yield prediction**](https://arxiv.org/abs/2610.37222) | arXiv 2026 | 2026.10.27 | - | - |
 
 ### MOF & Porous Materials
 
@@ -316,6 +384,7 @@ This section is limited to work whose primary contribution is a model, algorithm
 | ![Star](https://img.shields.io/github/stars/nayoung10/AtomMOF.svg?style=social&label=Star)<br>[**AtomMOF: All-Atom Flow Matching for MOF-Adsorbate Structure Prediction**](https://arxiv.org/abs/2602.07351) | arXiv 2026 | 2026.02.07 | [GitHub](https://github.com/nayoung10/AtomMOF) | - |
 | [**L^2M^3OF: A Large Language Multimodal Model for Metal-Organic Frameworks**](https://arxiv.org/abs/2510.20976) | arXiv 2025 | 2025.10.23 | - | - |
 | ![Star](https://img.shields.io/github/stars/SatyaK-0/MatCreatioNN.svg?style=social&label=Star)<br>[**MatCreatioNN: Machine learning-guided computational discovery of photocatalysts for environmental applications**](https://arxiv.org/abs/2607.27295) | Catalysis Today 2026 | 2026.07.29 | [GitHub](https://github.com/SatyaK-0/MatCreatioNN) · [Data](https://doi.org/10.5281/zenodo.17581148) | - |
+| ![Star](https://img.shields.io/github/stars/henk789/glass.svg?style=social&label=Star)<br>[**GLASS: Global Latent Aggregation with Slot-based Set Decoding for Scalable All-Atom Crystal Generation**](https://arxiv.org/abs/2609.37158) | arXiv 2026 | 2026.09.29 | [Code](https://github.com/henk789/glass) | - |
 
 ### Representation & Pretraining
 
@@ -341,6 +410,9 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**mCGCNN: A Dual-Stream Crystal Graph Convolutional Neural Network for the Efficient Prediction of Magnetic Properties of Crystalline Materials**](https://arxiv.org/abs/2606.28458) | arXiv 2026 | 2026.06.26 | [GitHub](https://github.com/SouravMal/mCGCNN) | - |
 | [**ED-DiT: Physics-Guided Diffusion Pretraining for Transferable Molecular Representations from Electron Density**](https://arxiv.org/abs/2608.03260) | arXiv 2026 | 2026.08.04 | - | - |
 | [**How Molecular Generative Models Organize Molecular Identity**](https://arxiv.org/abs/2608.06956) | arXiv 2026 | 2026.08.07 | - | - |
+| ![Star](https://img.shields.io/github/stars/Zatom-AI/nucleus.svg?style=social&label=Star)<br>[**Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains**](https://arxiv.org/abs/2610.11454) | arXiv 2026 | 2026.10.08 | [Code](https://github.com/Zatom-AI/nucleus) | [Project](https://zatom-ai.github.io/nucleus) |
+| ![Star](https://img.shields.io/github/stars/schwallergroup/MOFJSON.svg?style=social&label=Star)<br>[**MOFjson: An Explicit Topological Representation of Metal-Organic Frameworks for Language Models**](https://arxiv.org/abs/2610.34549) | arXiv 2026 | 2026.10.25 | [Code](https://github.com/schwallergroup/MOFJSON) | - |
+| [**Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction**](https://arxiv.org/abs/2611.22140) | AI4Mat-NeurIPS 2026 | 2026.11.17 | - | - |
 
 
 ### Multi-Modal Training & Learning
@@ -362,12 +434,18 @@ This section is limited to work whose primary contribution is a model, algorithm
 | [**SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction**](https://arxiv.org/abs/2607.22271) | arXiv 2026 | 2026.07.24 | - | - |
 | [**Multimodal Flow Matching for Laboratory-Aware Harmonization of Multi-Source Nanomaterials Synthesis Data Extracted from the Literature**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006977/v1) | ChemRxiv 2026 | 2026.08.03 | - | - |
 | [**Large-scale in silico spectral library supplies scalable structural priors for de novo molecular generation**](https://www.researchsquare.com/article/rs-10484307/v1) | Research Square 2026 | 2026.08.13 | - | - |
+| [**Choosing the Right Representations: Task-Aware Fusion for Multimodal Materials Language Models**](https://arxiv.org/abs/2611.24641) | AI4Mat-NeurIPS 2026 | 2026.11.18 | - | - |
+| [**MatVerse: A Foundation Model for Materials Science**](https://arxiv.org/abs/2611.25651) | arXiv 2026 | 2026.11.19 | - | - |
 
 ### Other Generative Methods
 
 | Title | Venue | Date | Code | Demo |
 | - | - | - | - | - |
 | [**Atomistic Structure Generation and Neural-Network Screening of Hard Carbons to Identify High-Capacity Sodium Storage**](https://arxiv.org/abs/2608.17716) | arXiv 2026 | 2026.08.18 | - | - |
+| [**HiPoly: a hierarchical polymer-native AI framework for property prediction and generative design**](https://arxiv.org/abs/2609.02746) | arXiv 2026 | 2026.09.02 | - | - |
+| [**Generative crystallographic phasing through invariant relationships**](https://arxiv.org/abs/2609.28987) | arXiv 2026 | 2026.09.24 | - | - |
+| [**AtomSteer: Test-Time Constraint Steering for Atomistic Generative Models**](https://arxiv.org/abs/2610.38517) | arXiv 2026 | 2026.10.28 | - | - |
+| ![Star](https://img.shields.io/github/stars/Mesbah-Lab-UCB/GCRL-for-InvDes-of-Colloidal-Crystals.svg?style=social&label=Star)<br>[**From Disorder to Crystal: Goal-Conditioned Reinforcement Learning for Inverse Design of Binary Colloidal Structures**](https://arxiv.org/abs/2612.00425) | arXiv 2026 | 2026.11.30 | [Code](https://github.com/Mesbah-Lab-UCB/GCRL-for-InvDes-of-Colloidal-Crystals) | - |
 
 ## Awesome Surveys, Datasets, Benchmarks & Toolkits
 
@@ -400,6 +478,15 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**Polymer Genome in the Age of Artificial Intelligence**](https://arxiv.org/abs/2608.20979) | arXiv 2026 | 2026.08.21 | - | - |
 | [**Evaluating LLM-based AI agents integrated with materials synthesis tools: the case of atomic layer deposition**](https://arxiv.org/abs/2608.29309) | arXiv 2026 | 2026.08.29 | - | - |
 | [**Workflow design as a research variable in computational materials discovery**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008076/v1) | ChemRxiv 2026 | 2026.08.31 | - | - |
+| [**Large Language Models in Chemistry and Materials Science: A Comprehensive Survey**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009184/v1) | ChemRxiv 2026 | 2026.09.21 | - | - |
+| [**Polymer Informatics in the Era of Foundation Models: From Representation to Autonomous Design**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009334/v1) | ChemRxiv 2026 | 2026.09.23 | - | - |
+| [**Topology-aware AI for porous materials: from structural representation to counterfactual testing and inverse design**](https://www.researchsquare.com/article/rs-10932955/v1) | Research Square 2026 | 2026.09.28 | - | - |
+| [**From Automated Simulation to Autonomous Discovery: A Hierarchical Framework for Agentic Computational Materials Science**](https://arxiv.org/abs/2609.36469) | arXiv 2026 | 2026.09.29 | - | - |
+| [**A review on foundation models for polymer informatics**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009949/v1) | ChemRxiv 2026 | 2026.10.05 | - | - |
+| [**AI Agents as supporting infrastructure for all-solid-state battery development**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15011728/v1) | ChemRxiv 2026 | 2026.11.05 | - | - |
+| [**What should AI agents know? Explicit knowledge for trustworthy, sustainable materials research**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012070/v1) | ChemRxiv 2026 | 2026.11.12 | - | - |
+| [**Crystal Structure Prediction from Search to Learning: A 30-Year Expedition**](https://arxiv.org/abs/2611.17670) | arXiv 2026 | 2026.11.13 | [Companion repository](https://github.com/usccolumbia/awesome-crystal-structure-prediction) | - |
+| [**A unified perspective on AI for secure, safe, and sustainable molecules and materials discovery**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012861/v1) | ChemRxiv 2026 | 2026.11.26 | - | - |
 
 ### Datasets
 
@@ -419,6 +506,7 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | [**Unlocking the Visual Record of Materials Science: A Large-Scale Multimodal Dataset from Scientific Literature**](https://arxiv.org/abs/2606.29667) | arXiv 2026 | 2026.06.29 | [MaterialScope](https://huggingface.co/datasets/CMEG-IITR/MaterialScope) | [MatMMExtract](https://github.com/CMEG-IITR/matmmextract) |
 | [**The Precursor Genome: A Pairwise Reaction Dataset for Solid-State Synthesis**](https://arxiv.org/abs/2607.09903) | arXiv 2026 | 2026.07.10 | Precursor Genome | - |
 | [**uMOF: A Universal Database, Benchmark, and Machine Learning Interatomic Potentials for Metal-Organic Frameworks**](https://arxiv.org/abs/2608.28100) | arXiv 2026 | 2026.08.28 | [uMOF data & models](https://doi.org/10.6084/m9.figshare.33311829) | [Benchmark pipeline](https://github.com/ddmms/ml-peg) |
+| [**Probing the limits of materials design via a comprehensive crystal database of 14.6 million structures with 140 properties**](https://arxiv.org/abs/2610.32678) | arXiv 2026 | 2026.10.23 | [MateriaViva-Open](https://huggingface.co/datasets/AI4QC/MateriaViva-Open) | [Code](https://github.com/AI4QC/materia-viva) |
 
 ### Benchmarks
 
@@ -448,6 +536,19 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | ![Star](https://img.shields.io/github/stars/asadmaterials/rescuable-stagnation.svg?style=social&label=Star)<br>[**Rescuable Stagnation: A Diagnostic for Benchmark Suitability in LLM-Guided Materials Optimization**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007890/v1) | ChemRxiv 2026 | 2026.08.26 | [Code & data](https://github.com/asadmaterials/rescuable-stagnation) | - |
 | [**AutoXRD: Autonomous LLM Agents and Comprehensive Evaluation for Powder Diffraction Analysis**](https://arxiv.org/abs/2609.00070) | arXiv 2026 | 2026.08.30 | - | - |
 | ![Star](https://img.shields.io/github/stars/KurbanIntelligenceLab/render-ceiling.svg?style=social&label=Star)<br>[**Separating perception from reasoning in vision-language models: a model-free render ceiling for crystal structures**](https://arxiv.org/abs/2609.00663) | arXiv 2026 | 2026.09.01 | [Code & data](https://github.com/KurbanIntelligenceLab/render-ceiling) | - |
+| ![Star](https://img.shields.io/github/stars/usccolumbia/benchmark_deep_csp.svg?style=social&label=Star)<br>[**Deep Generative Crystal Structure Prediction: A Benchmark Study and a Controlled Test of Prototype Dependence**](https://arxiv.org/abs/2609.26502) | arXiv 2026 | 2026.09.22 | [Code & data](https://github.com/usccolumbia/benchmark_deep_csp) | - |
+| [**ElectrolyteMD-Bench: How Well Do AI Agents Conduct Molecular Dynamics Studies across Electrolyte Solvation Regimes?**](https://arxiv.org/abs/2609.31743) | arXiv 2026 | 2026.09.23 | - | - |
+| [**Language-model-derived training data for polymer glass transition prediction: a controlled benchmark**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009353/v1) | ChemRxiv 2026 | 2026.09.23 | - | - |
+| [**CARAT: Do Materials LLMs Reason or Recite?**](https://arxiv.org/abs/2609.38340) | arXiv 2026 | 2026.09.29 | - | - |
+| ![Star](https://img.shields.io/github/stars/meiwu5/MatToolBench.svg?style=social&label=Star)<br>[**MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows**](https://arxiv.org/abs/2609.37053) | arXiv 2026 | 2026.09.29 | [Code & data](https://github.com/meiwu5/MatToolBench) | [Project](https://mattoolbench.github.io/) |
+| ![Star](https://img.shields.io/github/stars/cz2014/CompMat-Bench.svg?style=social&label=Star)<br>[**CompMat-Bench: Benchmarking AI Agents for Computational Materials Science**](https://arxiv.org/abs/2610.00636) | arXiv 2026 | 2026.09.30 | [Code & data](https://github.com/cz2014/CompMat-Bench) | - |
+| [**Necessary conditions for benchmarking next-generation AI in materials discovery**](https://arxiv.org/abs/2610.13885) | arXiv 2026 | 2026.10.09 | - | - |
+| ![Star](https://img.shields.io/github/stars/dongyeop3813/PXRD-Bench.svg?style=social&label=Star)<br>[**PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?**](https://arxiv.org/abs/2610.16480) | arXiv 2026 | 2026.10.12 | [Code & data](https://github.com/dongyeop3813/PXRD-Bench) | - |
+| [**FrontierMat: Benchmarking Language Models at the Frontier of Materials R&D**](https://arxiv.org/abs/2610.41162) | arXiv 2026 | 2026.10.30 | - | - |
+| ![Star](https://img.shields.io/github/stars/BCV-Uniandes/OPAL.svg?style=social&label=Star)<br>[**Quantitative Assessment of Crystal Structure Prediction**](https://arxiv.org/abs/2611.10380) | NeurIPS 2026 Datasets & Benchmarks | 2026.11.07 | [Code & data](https://github.com/BCV-Uniandes/OPAL) | - |
+| [**Benchmarking language models and agents for scientific reasoning in evolving materials laboratories**](https://arxiv.org/abs/2611.12014) | arXiv 2026 | 2026.11.09 | - | - |
+| ![Star](https://img.shields.io/github/stars/Btwestyo/sciresearch-eval.svg?style=social&label=Star)<br>[**SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents**](https://arxiv.org/abs/2611.21541) | arXiv 2026 | 2026.11.16 | [Code & data](https://github.com/Btwestyo/sciresearch-eval) | - |
+| [**What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses**](https://arxiv.org/abs/2611.22623) | AI4Mat-NeurIPS 2026 | 2026.11.17 | - | - |
 
 ### Toolkits
 
@@ -469,6 +570,9 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | ![Star](https://img.shields.io/github/stars/sukritimanna/AutoMOOSE.svg?style=social&label=Star)<br>[**AutoMOOSE: Use Case and Logical Views of Agentic Phase-Field Simulation Software**](https://arxiv.org/abs/2608.20571) | arXiv 2026 | 2026.08.20 | [GitHub](https://github.com/sukritimanna/AutoMOOSE) | [Docs](https://automoose.readthedocs.io/) |
 | ![Star](https://img.shields.io/github/stars/boriskiefer/oxidation-state-atlas.svg?style=social&label=Star)<br>[**Wyckoff-Resolved Oxidation-State Atlas and Anion-Conditioned Priors for Materials Discovery**](https://arxiv.org/abs/2608.28492) | arXiv 2026 | 2026.08.28 | [Oxidation-state atlas](https://github.com/boriskiefer/oxidation-state-atlas) | - |
 | ![Star](https://img.shields.io/github/stars/lcmd-epfl/AutomaticMolCraft.svg?style=social&label=Star)<br>[**AutomaticMolCraft: A Web Interface for 3D Molecular Generation, Dataset Curation, and Structure–Property Analysis**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008080/v1) | ChemRxiv 2026 | 2026.08.31 | [GitHub](https://github.com/lcmd-epfl/AutomaticMolCraft) | [Docs](https://preghosh.github.io/MolCraftDiffusion/) |
+| [**YB_Mol Studio: an agent-integrated visual editing platform for molecular and materials design**](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010106/v1) | ChemRxiv 2026 | 2026.10.08 | [Windows preview](https://github.com/yanbo-mol/YB_Mol_agent/releases) | - |
+| ![Star](https://img.shields.io/github/stars/DingyangLyu/MatOS.svg?style=social&label=Star)<br>[**MatOS: An Agent Operating System for Materials Research**](https://arxiv.org/abs/2610.34203) | arXiv 2026 | 2026.10.25 | [MatOS](https://github.com/DingyangLyu/MatOS) | - |
+| ![Star](https://img.shields.io/github/stars/phanakata/kirismiles.svg?style=social&label=Star)<br>[**KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents**](https://arxiv.org/abs/2612.00034) | arXiv 2026 | 2026.11.24 | [KiriSMILES](https://github.com/phanakata/kirismiles) | - |
 
 ## TODO
 
