@@ -23,6 +23,46 @@ export const origins = {
 
 export const topicLabels = new Map(topics.map(([id, label]) => [id, label]));
 
+// Each method gets one home by its main output. Application tags remain independent.
+export const methods = [
+  ["representation", "Representation Learning & Pretraining", "Represent materials as descriptors, embeddings, graphs, or tokens for reuse."],
+  ["prediction", "Property Prediction & Screening", "Predict properties, stability, or candidate rankings from a supplied material."],
+  ["generation", "Generative Modeling", "Propose new structures, compositions, microstructures, or recipes."],
+  ["simulation", "Learned Simulation & Surrogate Physics", "Model forces, energies, dynamics, or process physics."],
+  ["optimization", "Search, Optimization & Experiment Control", "Choose designs, experiments, or actions to reach an objective."],
+  ["perception", "Characterization & Information Extraction", "Recover measurements, structures, or facts from images, spectra, or text."],
+  ["assessment", "Evaluation, Uncertainty & Other Methods", "Study reliability, calibration, generalization, or cross-cutting methodology."],
+];
+
+export const shortTopics = {
+  prediction: "Prediction", simulation: "Simulation", generation: "Generation", design: "Design",
+  synthesis: "Synthesis", experiments: "Experiments", characterization: "Characterization",
+  knowledge: "Knowledge extraction", evaluation: "Evaluation",
+};
+
+export function primaryMethod(work) {
+  const t = work.title;
+  const has = (tag) => work.questions.includes(tag);
+  const matchedLegacy = (rx) => work.categories.some((category) => rx.test(category));
+  if (/uncertainty quantif|calibrat|reproducib|comparison of|comparative|replication|performance assessment|evaluating|benchmarking/i.test(t) &&
+      !/self.driving|automat.*laborator/i.test(t)) return "assessment";
+  if (/literature mining|text mining|information extract|named entity|entity extraction|optical micrographs?|microstructure segmentation|identif.*diffraction|diffraction pattern.*index/i.test(t)) return "perception";
+  if (/interatomic potential|interaction potential|force fields?|potential.energy surface|molecular dynamics|cluster expansion|coarse.grain|phase.field|surrogate (?:model|approach)|atomistic (?:simulat|model)/i.test(t)) return "simulation";
+  if (/representation learning|data representation|material.{0,14} embeddings?|tokeniz|foundation model|pre.train|descriptor|contrastive learn|latent representation/i.test(t) &&
+      !/generat|inverse design|automat.*lab|property prediction|property predictions/i.test(t)) return "representation";
+  if (/self.driving|autonomous (?:lab|experiment|synthesis)|experimental design|bayesian optim|active learn|expert system|materials selection|closed.loop|experiment control/i.test(t)) return "optimization";
+  if (/generat(?:e|es|ing|ion|ive)|\bvaes?\b|normalizing flow|diffusion model|flow.matching|autoregress|de novo/i.test(t) ||
+      matchedLegacy(/GAN Models|Diffusion Models|Flow Matching Models|Autoencoder & VAE Models|Wyckoff Generation/)) return "generation";
+  if (/inverse design|optimiza|optimisa|candidat.*search|agentic|\bagents?\b|synthesis planning|precursor select/i.test(t)) return "optimization";
+  if (has("characterization") || has("knowledge")) return "perception";
+  if (has("simulation")) return "simulation";
+  if (has("prediction")) return "prediction";
+  if (has("generation")) return "generation";
+  if (has("design") || has("experiments") || has("synthesis")) return "optimization";
+  if (matchedLegacy(/Representation|Pretraining|Multi-Modal/)) return "representation";
+  return "assessment";
+}
+
 export function inferTopics(title, category, type) {
   const result = new Set(topics.filter(([, , rx]) => rx.test(title)).map(([id]) => id));
   if (type === "Benchmarks") result.add("evaluation");

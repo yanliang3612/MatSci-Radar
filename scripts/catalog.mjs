@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { editorial } from "./catalog-editorial.mjs";
-import { inferTopics, materials, origins, topicLabels, topics, types } from "./catalog-taxonomy.mjs";
+import { paperLinks } from "./paper-links.mjs";
+import { inferTopics, materials, methods, origins, primaryMethod, shortTopics, topicLabels, topics, types } from "./catalog-taxonomy.mjs";
 
 const root = new URL("../", import.meta.url);
 const file = (path) => new URL(path, root);
@@ -119,7 +120,7 @@ function merge(rows) {
       for (const field of ["questions", "materials", "origins", "categories"]) target[field] = unique([...target[field], ...row[field]]);
       target.links = [...new Map([...target.links, ...row.links].map((link) => [link.url, link])).values()];
       if (row.url !== target.url && !target.links.some((link) => link.url === row.url)) {
-        target.links.push({ label: row.identifier || "Other version", url: row.url });
+        target.links.push({ label: row.identifier || "Other version", type: "Paper", url: row.url });
       }
       if (!target.summary && row.summary) target.summary = row.summary;
     } else results.push(row);
@@ -129,7 +130,8 @@ function merge(rows) {
   return results.sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "") || a.title.localeCompare(b.title, "en"));
 }
 
-const legacy = parseLegacy(content);
+const legacySource = await read("catalog/legacy.md");
+const legacy = parseLegacy(legacySource);
 const lines = (rows) => rows.map((row) => JSON.stringify(row)).join("\n") + "\n";
 const parseLines = (text) => text.split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line));
 if (command === "import-atlas") {
@@ -161,9 +163,20 @@ assert.equal(meta.records, imported.length, "Atlas snapshot count mismatch");
 assert(validDate(meta.through) && meta.through <= updated && meta.url === atlasURL, "Invalid Atlas snapshot metadata");
 assert(imported.every((paper) => paper.date === null || paper.date <= meta.through), "Future-dated Atlas record");
 const contributed = parseLines(await optionalRead("catalog/contributions.jsonl"));
+const { additions: verified, omit } = JSON.parse(await read("catalog/verified-links.json"));
 const papers = merge([...legacy, ...contributed.map((work) => ({ ...work, origins: ["contributor"] })), ...imported])
-  .map((paper) => editorial[paper.id] ? normalize({ ...paper, ...editorial[paper.id] }) : paper);
+  .map((paper) => normalize({
+    ...paper,
+    ...editorial[paper.id],
+    links: [...new Map([...paper.links, ...(verified[paper.id] ?? [])]
+      .filter((link) => !Object.hasOwn(omit, webUrl(link.url).href)).map((link) => [link.url, link])).values()],
+  }));
 assert.equal(new Set(papers.map((paper) => paper.id)).size, papers.length, "Repeated work ID");
+for (const id of Object.keys(verified)) assert(papers.some((paper) => paper.id === id), "Unknown work in verified-links.json: " + id);
+assert.deepEqual(paperLinks(papers.find(({ id }) => id === "arxiv:2302.14231")).map(({ label }) => label),
+  ["Paper", "arXiv", "Code", "Project Page"]);
+assert.deepEqual(paperLinks({ url: "https://www.biorxiv.org/content/10.1101/test" }).map(({ label }) => label), ["bioRxiv"]);
+assert.deepEqual(paperLinks({ url: "https://doi.org/10.26434/chemrxiv.example" }).map(({ label }) => label), ["ChemRxiv"]);
 
 const md = (text) => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
   .replaceAll("\\", "\\\\").replaceAll("|", "\\|").replaceAll("[", "\\[").replaceAll("]", "\\]").replaceAll("*", "\\*")
@@ -180,6 +193,65 @@ const fullRow = (p) => [formatDate(p), titleLink(p), md(p.identifier || "—"), 
 const topicRow = (p) => [formatDate(p), titleLink(p), md(p.venue || "—"), md(p.types.join("; ")), md(sourceLabel(p)),
   p.links.map(({ label, url }) => "[" + md(label) + "](" + href(url) + ")").join(" · ") || "—"];
 const topicsHeader = ["Date", "Work", "Venue", "Type", "Source", "Companion links"];
+const slug = (heading) => heading.toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, "").trim().replace(/\s/g, "-");
+const stripComments = (markdown) => markdown.replace(/<!--[\s\S]*?-->/g, "");
+const primaryResource = (work) => work.types.find((type) => type !== "Algorithms");
+
+function replaceBlock(text, start, end, body) {
+  const i = text.indexOf(start);
+  const j = text.indexOf(end, i + start.length);
+  assert(i >= 0 && j > i && text.indexOf(start, i + 1) < 0, "Missing or ambiguous marker: " + start);
+  return text.slice(0, i) + start + "\n" + body.trimEnd() + "\n" + text.slice(j);
+}
+
+function renderReadme() {
+  const methodGroups = new Map(methods.map(([id]) => [id, []]));
+  const resourceGroups = new Map(types.slice(1).map((type) => [type, []]));
+  for (const paper of papers) {
+    const resource = primaryResource(paper);
+    if (resource) resourceGroups.get(resource).push(paper);
+    else methodGroups.get(editorial[paper.id]?.method ?? primaryMethod(paper)).push(paper);
+  }
+  const groups = [...methodGroups.values(), ...resourceGroups.values()];
+  assert.equal(new Set(groups.flat().map((work) => work.id)).size, papers.length, "README must list each work exactly once");
+
+  const readmeHeaders = ["Work", "Date", "Venue", "Topics & source", "Links"];
+  function row(work) {
+    const tags = work.questions.map((id) => shortTopics[id]).join(" · ");
+    const provenance = "<sub>" + md(sourceLabel(work)) + "</sub>";
+    return [
+      titleLink(work) + (work.identifier ? "<br><sub>" + md(work.identifier) + "</sub>" : ""),
+      formatDate(work),
+      md(work.venue || "—"),
+      tags ? md(tags) + "<br>" + provenance : provenance,
+      paperLinks(work).map(({ label, url }) => "[" + md(label) + "](" + href(url) + ")").join(" · "),
+    ];
+  }
+  const table = (group) => makeTable(readmeHeaders, group.map(row));
+  const back = "[Back to catalog contents](#full-literature-catalog)";
+  const nav = makeTable(["Section", "Primary contribution", "Works"],
+    methods.map(([id, label, description]) => ["[" + label + "](#" + slug(label) + ")", description, String(methodGroups.get(id).length)]));
+  const resourceNav = [...resourceGroups].map(([type, group]) => "[" + type + "](#" + slug(type) + ") (" + group.length + ")").join(" · ");
+
+  const visible = "## Full literature catalog\n\n"
+    + "**" + papers.length + " works**, shown below from newest to oldest within each section. Use your browser's Find command to search by title, DOI, arXiv ID, venue, or topic.\n\n"
+    + "Methods are grouped by what they primarily do. Surveys, datasets, benchmarks, and toolkits are grouped by the resource they release. Each work has one home; the topic column records overlapping research questions. **Paper** links to a published version; preprints use the platform name. Code and project links appear when available.\n\n"
+    + nav + "\n**Research resources:** " + resourceNav + "\n\n"
+    + "See the [catalog guide](catalog/README.md) for source labels and inclusion criteria, the [chronological index](catalog/INDEX.md) for a year-first view, or the [web Atlas](https://sci-genai.github.io/materials-atlas/) for interactive filters.\n\n"
+    + "## Methods\n\n"
+    + methods.map(([id, label, description]) => "### " + label + "\n\n" + description + " " + back + "\n\n" + table(methodGroups.get(id))).join("\n")
+    + "\n## Research resources\n\n"
+    + [...resourceGroups].map(([type, group]) => "### " + type + "\n\n" + back + "\n\n" + table(group)).join("\n");
+  const withVisible = replaceBlock(content, "<!-- BEGIN GENERATED CATALOG -->", "<!-- END GENERATED CATALOG -->", visible);
+  assert(!legacySource.includes("-->"), "Unexpected comment terminator in compatibility input");
+  const rendered = replaceBlock(withVisible, "<!-- BEGIN ATLAS COMPATIBILITY FEED", "END ATLAS COMPATIBILITY FEED -->", legacySource);
+  // Atlas still reads the original two Markdown headings from raw README text.
+  // Keep its input byte-for-byte without displaying a second copy of these works.
+  assert.deepEqual(parseLegacy(rendered), legacy, "The Materials Atlas raw README contract changed");
+  assert(Buffer.byteLength(rendered) < 500 * 1024, "GitHub truncates README files beyond 500 KiB");
+  return rendered;
+}
+
 const yearGroups = new Map();
 for (const p of papers) {
   const year = p.date?.slice(0, 4) ?? "Undated";
@@ -187,6 +259,7 @@ for (const p of papers) {
   yearGroups.get(year).push(p);
 }
 const output = new Map();
+output.set("README.md", renderReadme());
 output.set("catalog/works.jsonl", lines(papers));
 output.set("catalog/INDEX.md", auto + "# All works\n\n[Catalog guide](README.md) · [Surveys, datasets, benchmarks & toolkits](RESOURCES.md) · [JSONL export](works.jsonl)\n\n"
   + papers.length + " distinct works. Use your browser’s find command to search for a title, DOI, arXiv ID, or venue. Dates have the precision reported by the source.\n\n"
@@ -213,12 +286,11 @@ for (const [path, value] of output) {
 }
 
 function anchors(markdown) {
-  return new Set([...markdown.matchAll(/^#{1,6}\s+(.+)$/gm)].map(([, heading]) => heading.toLowerCase()
-    .replace(/[^\p{L}\p{N}\s_-]/gu, "").trim().replace(/\s/g, "-")));
+  return new Set([...stripComments(markdown).matchAll(/^#{1,6}\s+(.+)$/gm)].map(([, heading]) => slug(heading)));
 }
-const guides = ["README.md", "catalog/README.md", ...[...output.keys()].filter((name) => name.endsWith(".md"))];
+const guides = ["catalog/README.md", ...[...output.keys()].filter((name) => name.endsWith(".md"))];
 for (const path of guides) {
-  const markdown = output.get(path) ?? await read(path);
+  const markdown = stripComments(output.get(path) ?? await read(path));
   for (const hit of markdown.matchAll(/\]\(([^()<>\s]+)\)|\bhref="([^"]+)"/g)) {
     const value = hit[1] ?? hit[2];
     if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(value)) continue;

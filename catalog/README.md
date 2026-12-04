@@ -1,6 +1,6 @@
 # MatSci Radar catalog
 
-[Repository home](../README.md) · [All works by year](INDEX.md) · [Resources by type](RESOURCES.md) · [Interactive Materials Atlas](https://sci-genai.github.io/materials-atlas/)
+[Full catalog in the README](../README.md#full-literature-catalog) · [All works by year](INDEX.md) · [Resources by type](RESOURCES.md) · [Interactive Materials Atlas](https://sci-genai.github.io/materials-atlas/)
 
 ## How to browse
 
@@ -17,13 +17,13 @@
 | [Evaluation](topics/evaluation.md) | Reliability, uncertainty, novelty, comparisons |
 | [Cross-cutting and untagged](topics/uncategorized.md) | Other works and works awaiting a topic |
 
-Use the [chronological index](INDEX.md) for a known title, DOI, arXiv ID, or venue. Open the [resource index](RESOURCES.md) if you need a survey to get started, a dataset to train on, a benchmark to evaluate with, or a toolkit to use. The [web Atlas](https://sci-genai.github.io/materials-atlas/) lets you filter by material family as well as research question. A work can address multiple questions; cross-listing does not duplicate its catalog record.
+The [main README](../README.md#full-literature-catalog) displays every work once, grouping methods by primary output and resources by type. The secondary views here allow overlapping research-question tags and a [chronological view](INDEX.md). The [web Atlas](https://sci-genai.github.io/materials-atlas/) also lets you filter by material family.
 
 ## Scope and sources
 
 We include AI and machine learning work when a concrete materials task is central to the contribution. The scope is not restricted by model, material family, venue, or year. Preprints are welcome and keep their source labels. General AI, chemistry, or physics papers without a specific materials contribution are out of scope.
 
-- **Radar collection:** entries from the original curated [method and resource tables](../README.md#original-generative-ai-collection).
+- **Radar collection:** entries from the original curated [method and resource tables](legacy.md).
 - **Atlas selection / OpenReview:** hand-selected milestones or workshop work from the [Materials Atlas](https://github.com/Sci-GenAI/materials-atlas).
 - **Crossref · screened / arXiv · screened:** metadata imported from Atlas discovery snapshots after its relevance screen. These labels do not imply individual editorial endorsement or peer review.
 - **Radar contribution:** additional or corrected metadata submitted directly to Radar.
@@ -34,7 +34,7 @@ Resource types describe the main contribution, not a word in the title or a supp
 
 ## Maintain the catalog
 
-Source files are the original tables in the repository README, the [Atlas supplement](atlas-additions.jsonl), and the optional `catalog/contributions.jsonl`. Maintain corrections to imported or legacy classifications in [catalog-editorial.mjs](../scripts/catalog-editorial.mjs), after checking the primary paper. The [full JSONL export](works.jsonl), [all-works index](INDEX.md), resource index and topic pages are generated together. Do not edit generated outputs by hand.
+Source files are the [original tables](legacy.md), the [Atlas supplement](atlas-additions.jsonl), and the optional `catalog/contributions.jsonl`. Maintain corrections to imported or legacy classifications in [catalog-editorial.mjs](../scripts/catalog-editorial.mjs), and add confirmed publication, code, and project URLs to [verified-links.json](verified-links.json). The main README's catalog section, [full JSONL export](works.jsonl), [all-works index](INDEX.md), resource index and topic pages are generated together. The raw README also carries an invisible compatibility block for the existing Atlas reader. Do not edit generated sections by hand.
 
 For a new contribution, first search the index. Open an issue with the title, primary link and suggested topic, or submit a pull request adding one JSON object per line to `catalog/contributions.jsonl`. Include `title`, `url`, `venue`, `date` (ISO or `null`), `types` and `questions` (IDs from the table links). Optional fields include `datePrecision` (`day`, `month`, `year`), `summary`, and `links` (objects with `label` and `url`). For example, a force-field paper addressing atomic trajectories is an `Algorithms` entry with the `simulation` question tag.
 
@@ -46,3 +46,5 @@ node scripts/catalog.mjs check
 ```
 
 To import new Atlas literature, verify the source cutoff and update the README's `Last updated` date if needed, then run `node scripts/catalog.mjs import-atlas`. Review the generated diff, particularly inferred resource types, new sources and possible preprint–journal pairs. Include the source changes and regenerated views in the same PR.
+
+Run `node scripts/check-resource-links.mjs` to check the currently listed Code and Project Page targets. A timeout or bot challenge needs manual verification; a successful response establishes reachability, not authorship. Confirm new destinations against the paper or the authors' official project. Record obsolete destinations in `verified-links.json` so the README and Atlas both omit them.

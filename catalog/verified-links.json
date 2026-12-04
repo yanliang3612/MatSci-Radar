@@ -1,0 +1,147 @@
+{
+  "omit": {
+    "https://github.com/shambhubandari/Agentic-Workflow": "Repository returned 404; no public replacement verified.",
+    "https://labs.google.com/science/interested/": "Sign-in form, not a public project page.",
+    "https://github.com/Xiao-Yan-Li-group/MOF2Text": "Both the original and the author's alternate MOF2Text repository returned 404. The distinct MOFClassifier2 repository is still available.",
+    "https://open-dac.github.io/": "Previous project page returned 404.",
+    "http://lego-crystal.onrender.com/": "Demo could not be confirmed; publisher-linked source code remains available.",
+    "https://doi.org/10.17188/2009989": "Dataset DOI, not a project page; use the author-maintained public dataset link."
+  },
+  "additions": {
+    "arxiv:1710.10324": [
+      {
+        "type": "Paper",
+        "label": "Journal version",
+        "url": "https://doi.org/10.1103/PhysRevLett.120.145301"
+      },
+      {
+        "type": "Code",
+        "label": "Official CGCNN code",
+        "url": "https://github.com/txie-93/cgcnn"
+      }
+    ],
+    "nature.com/articles/s41524-020-00406-3": [
+      {
+        "type": "arXiv",
+        "label": "Matbench preprint",
+        "url": "https://arxiv.org/abs/2005.00707"
+      }
+    ],
+    "arxiv:2105.07485": [
+      {
+        "type": "Paper",
+        "label": "Journal version",
+        "url": "https://doi.org/10.1038/s42256-022-00555-8"
+      },
+      {
+        "type": "Code",
+        "label": "Official AtomAI code",
+        "url": "https://github.com/pycroscopy/atomai"
+      },
+      {
+        "type": "Docs",
+        "label": "Official AtomAI documentation",
+        "url": "https://atomai.readthedocs.io/"
+      }
+    ],
+    "arxiv:2109.15290": [
+      {
+        "type": "Paper",
+        "label": "Journal version",
+        "url": "https://doi.org/10.1038/s41524-022-00784-w"
+      },
+      {
+        "type": "Code",
+        "label": "Official MatSciBERT code",
+        "url": "https://github.com/M3RG-IITD/MatSciBERT"
+      }
+    ],
+    "arxiv:2302.14231": [
+      {
+        "type": "Paper",
+        "label": "Journal version",
+        "url": "https://doi.org/10.1038/s42256-023-00716-3"
+      },
+      {
+        "type": "Code",
+        "label": "Official CHGNet code",
+        "url": "https://github.com/CederGroupHub/chgnet"
+      },
+      {
+        "type": "Project",
+        "label": "CHGNet project site",
+        "url": "https://chgnet.lbl.gov/"
+      }
+    ],
+    "arxiv:2308.14920": [
+      {
+        "type": "Paper",
+        "label": "Journal version",
+        "url": "https://doi.org/10.1038/s42256-025-01055-1"
+      },
+      {
+        "type": "Code",
+        "label": "Matbench Discovery code",
+        "url": "https://github.com/janosh/matbench-discovery"
+      },
+      {
+        "type": "Project",
+        "label": "Matbench Discovery project site",
+        "url": "https://matbench-discovery.materialsproject.org/"
+      }
+    ],
+    "arxiv:2401.00096": [
+      {
+        "type": "Code",
+        "label": "Official MACE code",
+        "url": "https://github.com/ACEsuit/mace"
+      },
+      {
+        "type": "Models",
+        "label": "MACE foundation models",
+        "url": "https://github.com/ACEsuit/mace-foundations"
+      }
+    ],
+    "arxiv:2508.03162": [
+      {
+        "type": "Paper",
+        "label": "Nature Chemical Engineering publication",
+        "url": "https://doi.org/10.1038/s44286-026-00445-5"
+      },
+      {
+        "type": "Project",
+        "label": "OpenDAC25 project announcement",
+        "url": "https://cusp.ai/blog/opendac-2025-the-largest-open-dataset-for-direct-air-capture/"
+      },
+      {
+        "type": "Data",
+        "label": "ODAC25 dataset",
+        "url": "https://huggingface.co/facebook/ODAC25"
+      },
+      {
+        "type": "Code",
+        "label": "FAIR-Chem repository linked by the authors",
+        "url": "https://github.com/facebookresearch/fairchem"
+      }
+    ],
+    "nature.com/articles/s41524-025-01931-9": [
+      {
+        "type": "Code",
+        "label": "Publisher-linked LEGO-xtal code",
+        "url": "https://github.com/MaterSim/LEGO-xtal"
+      }
+    ],
+    "nature.com/articles/s41586-023-06735-9": [
+      {
+        "type": "Project",
+        "label": "GNoME project by Google DeepMind",
+        "url": "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/"
+      },
+      {
+        "type": "Data",
+        "label": "Author-maintained GNoME dataset",
+        "url": "https://github.com/google-deepmind/materials_discovery"
+      }
+    ]
+  }
+}
