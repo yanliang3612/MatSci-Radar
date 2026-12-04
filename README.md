@@ -1,7 +1,7 @@
-<h1 align="center">Awesome Generative AI for Material Discovery</h1>
+<h1 align="center">MatSci Radar</h1>
 
 <p align="center">
-  <a href="https://github.com/yanliang3612/Awesome-Generative-AI-for-Material-Discovery"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <a href="https://github.com/yanliang3612/MatSci-Radar"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://zhuanlan.zhihu.com/p/2058955167744136801"><img src="https://img.shields.io/badge/Zhihu-Blog-0084FF?logo=zhihu&logoColor=white" alt="Zhihu Blog"></a>
   <a href="https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg"><img src="assets/slack-join-badge.svg" alt="Join SciGenAI on Slack"></a>
   <a href="#join-the-wechat-group"><img src="https://img.shields.io/badge/WeChat-Join-07C160?logo=wechat&logoColor=white" alt="Join MatDiscoverAI on WeChat"></a>
@@ -13,11 +13,19 @@
 </p>
 
 <p align="center">
-  <strong>A curated collection of algorithms, surveys, datasets, benchmarks, and toolkits for generative AI in material discovery.</strong><br>
+  <strong>A literature and resources radar for AI in materials science.</strong><br>
   <em>If this saves you even one night of paper-hunting, give us a ⭐ — it's cheaper than a GPU hour, needs no DFT convergence, and finishes in one click.</em><br>
   <a href="#community">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=18&amp;pause=1200&amp;color=C56A4A&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Join+the+SciGenAI+Community+on+Slack+%26+WeChat;Weekly+paper+drops+%E2%80%A2+benchmarks+%E2%80%A2+open-source+projects" alt="Join the SciGenAI Community on Slack and WeChat">
   </a>
+</p>
+
+<p align="center">
+  <a href="catalog/INDEX.md"><strong>Search the catalog</strong></a>
+  · <a href="#browse-by-research-question">Browse topics</a>
+  · <a href="catalog/RESOURCES.md">Surveys &amp; resources</a>
+  · <a href="https://sci-genai.github.io/materials-atlas/">Interactive Atlas</a>
+  · <a href="#community">Community</a>
 </p>
 
 <table align="center">
@@ -37,58 +45,35 @@
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/yanliang3612/Awesome-Generative-AI-for-Material-Discovery">Project Page</a>
-  |
-  <a href="https://zhuanlan.zhihu.com/p/2058955167744136801">Zhihu Blog</a>
-  |
-  <a href="#community">Community</a>
-  |
-  <a href="#awesome-algorithms">Algorithms</a>
-  |
-  <a href="#awesome-surveys-datasets-benchmarks--toolkits">Surveys & Resources</a>
-  |
-  <a href="#citation">Citation</a>
-</p>
-
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ---
 
-## Table of Contents
+## Browse by research question
 
-- [Overview](#overview)
-- [Awesome Algorithms](#awesome-algorithms)
-  - [Large Language Models](#large-language-models)
-  - [Agentic Materials Discovery](#agentic-materials-discovery)
-  - [GAN Models](#gan-models)
-  - [Diffusion Models](#diffusion-models)
-  - [Flow Matching Models](#flow-matching-models)
-  - [Bayesian & Generative Flow Networks](#bayesian--generative-flow-networks)
-  - [Symmetry-Aware & Wyckoff Generation](#symmetry-aware--wyckoff-generation)
-  - [Autoencoder & VAE Models](#autoencoder--vae-models)
-  - [MOF & Porous Materials](#mof--porous-materials)
-  - [Representation & Pretraining](#representation--pretraining)
-  - [Multi-Modal Training & Learning](#multi-modal-training--learning)
-  - [Other Generative Methods](#other-generative-methods)
-- [Awesome Surveys, Datasets, Benchmarks & Toolkits](#awesome-surveys-datasets-benchmarks--toolkits)
-  - [Surveys](#surveys)
-  - [Datasets](#datasets)
-  - [Benchmarks](#benchmarks)
-  - [Toolkits](#toolkits)
-- [TODO](#todo)
-- [Acknowledgements](#acknowledgements)
-- [Community](#community)
-- [Citation](#citation)
-- [Contact](#contact)
+MatSci Radar covers AI and machine learning applied to materials science, from early expert systems to modern foundation models. Work from any year, publication venue, model family, or material system is eligible when it addresses a concrete materials problem.
 
----
+| If you want to… | Browse |
+| --- | --- |
+| Predict a property or screen for stability | [Property & stability prediction](catalog/topics/prediction.md) |
+| Simulate atoms or develop more accurate potentials | [Atomistic modeling & simulation](catalog/topics/simulation.md) |
+| Generate a structure or design for a target | [Structure generation](catalog/topics/generation.md) · [Inverse design & optimization](catalog/topics/design.md) |
+| Decide how to make a material or run the next experiment | [Synthesis & processing](catalog/topics/synthesis.md) · [Labs, agents & automation](catalog/topics/experiments.md) |
+| Learn from measurements or the literature | [Imaging & characterization](catalog/topics/characterization.md) · [Literature & knowledge extraction](catalog/topics/knowledge.md) |
+| Compare performance, reliability, or novelty | [Evaluation & uncertainty](catalog/topics/evaluation.md) |
 
-## Overview
+The [all-works index](catalog/INDEX.md) is grouped by year. Search it for a title, DOI, arXiv ID, or venue, or use the [interactive Atlas](https://sci-genai.github.io/materials-atlas/) to cross-filter research questions and material families.
 
-This repository tracks progress in generative AI for materials, including language-model-based crystal generation, adversarial, diffusion and flow-matching models, Bayesian and generative flow networks, VAE-style generators, multimodal materials learning, agentic discovery workflows, foundation models, and evaluation resources.
+**Resources:** [Surveys](catalog/RESOURCES.md#surveys) · [Datasets](catalog/RESOURCES.md#datasets) · [Benchmarks](catalog/RESOURCES.md#benchmarks) · [Toolkits](catalog/RESOURCES.md#toolkits). Papers are listed by their actual titles. Resource lists are separate from research-topic tags.
 
-**Legend:** In `Awesome Algorithms`, `Code` links to implementations or official repositories and `Demo` links to project pages, web apps, or documentation. Resource sections use type-specific columns for companion material, data, evaluation suites, and software.
+**Coverage:** The [catalog guide](catalog/README.md) explains inclusion criteria, sources, and how to contribute. The first expanded snapshot covers historical work through December 3, 2026; it is an evolving bibliography, not a count of every publication in the field.
+
+## Original Generative AI collection
+
+<details>
+<summary><strong>Expand method tables and resource links</strong></summary>
+
+These original tables are preserved for their method-level categories and existing links. Their entries are included in the all-works index. Code links point to implementations; demo links point to project pages, applications, or documentation.
 
 ## Awesome Algorithms
 
@@ -574,6 +559,8 @@ This section contains non-algorithm resources. `Surveys` covers reviews, perspec
 | ![Star](https://img.shields.io/github/stars/DingyangLyu/MatOS.svg?style=social&label=Star)<br>[**MatOS: An Agent Operating System for Materials Research**](https://arxiv.org/abs/2610.34203) | arXiv 2026 | 2026.10.25 | [MatOS](https://github.com/DingyangLyu/MatOS) | - |
 | ![Star](https://img.shields.io/github/stars/phanakata/kirismiles.svg?style=social&label=Star)<br>[**KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents**](https://arxiv.org/abs/2612.00034) | arXiv 2026 | 2026.11.24 | [KiriSMILES](https://github.com/phanakata/kirismiles) | - |
 
+</details>
+
 ## TODO
 
 - [ ] Add a Xiaohongshu (小红书) blog
@@ -598,7 +585,7 @@ For Chinese-language project introductions and updates, visit our [Zhihu Blog](h
 
 ### Join the SciGenAI Slack
 
-SciGenAI is a generative AI for science community where researchers, students, engineers, and practitioners can discuss ideas, share work, and find collaborators across AI4Science. The workspace hosts channels for several AI4Science projects, including a dedicated channel for **Awesome Generative AI for Material Discovery**.
+SciGenAI is a generative AI for science community where researchers, students, engineers, and practitioners can discuss ideas, share work, and find collaborators across AI4Science. The workspace hosts channels for several AI4Science projects, including a dedicated materials channel for **MatSci Radar**.
 
 In the materials channel, you can ask questions and get timely help, discuss papers and code, and coordinate issues, commits, and pull requests with project contributors.
 
@@ -627,10 +614,10 @@ If you find this repository useful for your research, please consider citing it:
 ```bibtex
 @misc{yan2025awesomegenerativeai,
   author       = {Yan, Liang},
-  title        = {Awesome Generative {AI} for Material Discovery},
+  title        = {{MatSci Radar}: A Literature Catalog for {AI} in Materials Science},
   year         = {2025},
-  howpublished = {\url{https://github.com/yanliang3612/Awesome-Generative-AI-for-Material-Discovery}},
-  note         = {GitHub repository, accessed 2026-07-10}
+  howpublished = {\url{https://github.com/yanliang3612/MatSci-Radar}},
+  note         = {GitHub repository}
 }
 ```
 
