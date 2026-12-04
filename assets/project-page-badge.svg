@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 54" width="228" height="54">
+  <title>Project Page: Materials Discovery Atlas</title>
+  <rect x=".5" y=".5" width="227" height="53" rx="11" fill="#182522" stroke="#445c55"/>
+  <rect x="12" y="11" width="32" height="32" rx="8" fill="#253b34"/>
+  <g fill="none" stroke="#a4d5c5" stroke-width="1.35" transform="translate(28 27)">
+    <circle r="9"/>
+    <circle r="5"/>
+    <path d="M0 0 6.4-6.4" stroke="#ecab91" stroke-linecap="round" stroke-width="1.7"/>
+  </g>
+  <circle cx="34.4" cy="20.6" r="1.6" fill="#ecab91"/>
+  <text x="55" y="23" fill="#fff8ed" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Project Page</text>
+  <text x="55" y="39" fill="#b4d2c8" font-family="system-ui, sans-serif" font-size="11.5" font-weight="500">Materials Discovery Atlas</text>
+</svg>

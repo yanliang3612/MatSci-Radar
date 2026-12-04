@@ -1,49 +1,34 @@
 <h1 align="center">MatSci Radar</h1>
 
 <p align="center">
-  <a href="https://github.com/yanliang3612/MatSci-Radar"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="https://zhuanlan.zhihu.com/p/2058955167744136801"><img src="https://img.shields.io/badge/Zhihu-Blog-0084FF?logo=zhihu&logoColor=white" alt="Zhihu Blog"></a>
-  <a href="https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg"><img src="assets/slack-join-badge.svg" alt="Join SciGenAI on Slack"></a>
-  <a href="#join-the-wechat-group"><img src="https://img.shields.io/badge/WeChat-Join-07C160?logo=wechat&logoColor=white" alt="Join MatDiscoverAI on WeChat"></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
+  <strong>Follow AI research across materials science.</strong><br>
+  Browse papers, code, datasets, and benchmarks, from early expert systems to today’s foundation models.
 </p>
 
 <p align="center">
-  <img src="assets/generative-ai-materials-story-labeled.gif" alt="Animated Generative AI for Material Discovery logo showing labeled scenes for algorithms, crystal generation, porous materials, property validation, and closed-loop discovery" width="240">
+  <img src="assets/generative-ai-materials-story-labeled.gif" alt="Animated materials research illustrations" width="220">
 </p>
 
 <p align="center">
-  <strong>A literature and resources radar for AI in materials science.</strong><br>
-  <em>If this saves you even one night of paper-hunting, give us a ⭐ — it's cheaper than a GPU hour, needs no DFT convergence, and finishes in one click.</em><br>
-  <a href="#community">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=18&amp;pause=1200&amp;color=C56A4A&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Join+the+SciGenAI+Community+on+Slack+%26+WeChat;Weekly+paper+drops+%E2%80%A2+benchmarks+%E2%80%A2+open-source+projects" alt="Join the SciGenAI Community on Slack and WeChat">
-  </a>
+  <a href="https://sci-genai.github.io/materials-atlas/"><img src="assets/project-page-badge.svg" width="228" height="54" alt="Project Page — Materials Discovery Atlas"></a>
 </p>
 
 <p align="center">
-  <a href="catalog/INDEX.md"><strong>Search the catalog</strong></a>
-  · <a href="#browse-by-research-question">Browse topics</a>
-  · <a href="catalog/RESOURCES.md">Surveys &amp; resources</a>
-  · <a href="https://sci-genai.github.io/materials-atlas/">Interactive Atlas</a>
+  <a href="catalog/INDEX.md"><strong>All papers by year</strong></a>
+  · <a href="#browse-by-research-question">Research topics</a>
+  · <a href="catalog/RESOURCES.md">Resources by type</a>
   · <a href="#community">Community</a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg">
-        <img src="assets/matdiscoverai-slack-qr.png" alt="QR code to join the SciGenAI Slack community" width="180">
-      </a>
-      <br>
-      <strong>SciGenAI Slack</strong>
-    </td>
-    <td align="center">
-      <img src="assets/matdiscover_ai_wechat_eng.png" alt="QR code to join the MatDiscoverAI WeChat group" width="180">
-      <br>
-      <strong>WeChat Group</strong>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/yanliang3612/MatSci-Radar"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <a href="https://zhuanlan.zhihu.com/p/2058955167744136801"><img src="https://img.shields.io/badge/Zhihu-Blog-0084FF?logo=zhihu&amp;logoColor=white" alt="Zhihu Blog"></a>
+  <a href="https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg"><img src="assets/slack-join-badge.svg" alt="Join SciGenAI on Slack"></a>
+  <a href="#join-the-wechat-group"><img src="https://img.shields.io/badge/WeChat-Join-07C160?logo=wechat&amp;logoColor=white" alt="Join the WeChat group"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
+</p>
+
+<p align="center"><em>If this saves you a night of paper-hunting, give us a ⭐. It needs no DFT convergence.</em></p>
 
 Last updated: 2026-12-03
 
@@ -579,6 +564,10 @@ We are also grateful to contributors who have helped maintain and improve the pr
 
 ## Community
 
+<p>
+  <a href="#join-the-scigenai-slack"><img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=18&amp;pause=1200&amp;color=C56A4A&amp;width=610&amp;lines=Join+the+SciGenAI+Community+on+Slack+%26+WeChat;Paper+discussions+%E2%80%A2+benchmarks+%E2%80%A2+open-source+projects" alt="Join the SciGenAI community on Slack and WeChat"></a>
+</p>
+
 ### Zhihu Blog
 
 For Chinese-language project introductions and updates, visit our [Zhihu Blog](https://zhuanlan.zhihu.com/p/2058955167744136801).
@@ -589,23 +578,18 @@ SciGenAI is a generative AI for science community where researchers, students, e
 
 In the materials channel, you can ask questions and get timely help, discuss papers and code, and coordinate issues, commits, and pull requests with project contributors.
 
-**Option 1 — Invitation link:** [Join the SciGenAI Slack community](https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg)
+**[Join SciGenAI on Slack](https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg)**
 
-**Option 2 — QR code:** Scan the code below with your phone. The QR image is also clickable.
-
-<p align="center">
-  <a href="https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg">
-    <img src="assets/matdiscoverai-slack-qr.png" alt="QR code to join the SciGenAI Slack community" width="220">
-  </a>
+<details>
+<summary>Show the Slack invitation QR code</summary>
+<p>
+  <a href="https://join.slack.com/t/matdiscoverai/shared_invite/zt-32kktcuk0-XaaJT2P9qZTfNdaCzJUGAg"><img src="assets/matdiscoverai-slack-qr.png" alt="QR code to join SciGenAI on Slack" width="192"></a>
 </p>
+</details>
 
 ### Join the WeChat Group
 
-We also have a WeChat group for Chinese-language discussions and weekly update syncs. Scan the QR code below with WeChat to join.
-
-<p align="center">
-  <img src="assets/matdiscover_ai_wechat_eng.png" alt="QR code to join the MatDiscoverAI WeChat group" width="300">
-</p>
+Our WeChat group is for Chinese-language paper discussions and catalog updates. WeChat invitation QR codes expire, so [email Liang for a current invitation](mailto:yanliangfdu@gmail.com?subject=MatSci%20Radar%20WeChat%20invitation).
 
 ## Citation
 
