@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#full-literature-catalog"><strong>Full literature catalog</strong></a>
+  <a href="#table-of-contents"><strong>Table of Contents</strong></a>
   · <a href="#methods">Methods</a>
   · <a href="#research-resources">Datasets, benchmarks &amp; more</a>
   · <a href="#community">Community</a>
@@ -35,13 +35,11 @@ Last updated: 2026-12-03
 ---
 
 <!-- BEGIN GENERATED CATALOG -->
-## Full literature catalog
+## Table of Contents
 
-**805 works**, shown below from newest to oldest within each section. Use your browser's Find command to search by title, DOI, arXiv ID, venue, or topic.
+[Full literature catalog](#full-literature-catalog) · [Methods](#methods) · [Research resources](#research-resources)
 
-Methods are grouped by what they primarily do. Surveys, datasets, benchmarks, and toolkits are grouped by the resource they release. Each work has one home; the topic column records overlapping research questions. **Paper** links to a published version; preprints use the platform name. Code and project links appear when available.
-
-|Section | Primary contribution | Works|
+|Method | Primary contribution | Works|
 | --- | --- | --- |
 | [Representation Learning & Pretraining](#representation-learning--pretraining) | Represent materials as descriptors, embeddings, graphs, or tokens for reuse. | 15 |
 | [Property Prediction & Screening](#property-prediction--screening) | Predict properties, stability, or candidate rankings from a supplied material. | 67 |
@@ -53,13 +51,21 @@ Methods are grouped by what they primarily do. Surveys, datasets, benchmarks, an
 
 **Research resources:** [Surveys](#surveys) (41) · [Datasets](#datasets) (28) · [Benchmarks](#benchmarks) (67) · [Toolkits](#toolkits) (21)
 
+**Project:** [Community](#community) · [Citation](#citation) · [Contact](#contact) · [Acknowledgements](#acknowledgements) · [TODO](#todo)
+
+## Full literature catalog
+
+**805 works**, shown below from newest to oldest within each section. Use your browser's Find command to search by title, DOI, arXiv ID, venue, or topic.
+
+Methods are grouped by what they primarily do. Surveys, datasets, benchmarks, and toolkits are grouped by the resource they release. Each work has one home; the topic column records overlapping research questions. **Paper** links to a published version; preprints use the platform name. Code and project links appear when available.
+
 See the [catalog guide](catalog/README.md) for source labels and inclusion criteria, the [chronological index](catalog/INDEX.md) for a year-first view, or the [web Atlas](https://sci-genai.github.io/materials-atlas/) for interactive filters.
 
 ## Methods
 
 ### Representation Learning & Pretraining
 
-Represent materials as descriptors, embeddings, graphs, or tokens for reuse. [Back to catalog contents](#full-literature-catalog)
+Represent materials as descriptors, embeddings, graphs, or tokens for reuse. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -81,7 +87,7 @@ Represent materials as descriptors, embeddings, graphs, or tokens for reuse. [Ba
 
 ### Property Prediction & Screening
 
-Predict properties, stability, or candidate rankings from a supplied material. [Back to catalog contents](#full-literature-catalog)
+Predict properties, stability, or candidate rankings from a supplied material. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -155,7 +161,7 @@ Predict properties, stability, or candidate rankings from a supplied material. [
 
 ### Generative Modeling
 
-Propose new structures, compositions, microstructures, or recipes. [Back to catalog contents](#full-literature-catalog)
+Propose new structures, compositions, microstructures, or recipes. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -358,7 +364,7 @@ Propose new structures, compositions, microstructures, or recipes. [Back to cata
 
 ### Learned Simulation & Surrogate Physics
 
-Model forces, energies, dynamics, or process physics. [Back to catalog contents](#full-literature-catalog)
+Model forces, energies, dynamics, or process physics. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -455,7 +461,7 @@ Model forces, energies, dynamics, or process physics. [Back to catalog contents]
 
 ### Search, Optimization & Experiment Control
 
-Choose designs, experiments, or actions to reach an objective. [Back to catalog contents](#full-literature-catalog)
+Choose designs, experiments, or actions to reach an objective. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -632,7 +638,7 @@ Choose designs, experiments, or actions to reach an objective. [Back to catalog 
 
 ### Characterization & Information Extraction
 
-Recover measurements, structures, or facts from images, spectra, or text. [Back to catalog contents](#full-literature-catalog)
+Recover measurements, structures, or facts from images, spectra, or text. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -727,7 +733,7 @@ Recover measurements, structures, or facts from images, spectra, or text. [Back 
 
 ### Evaluation, Uncertainty & Other Methods
 
-Study reliability, calibration, generalization, or cross-cutting methodology. [Back to catalog contents](#full-literature-catalog)
+Study reliability, calibration, generalization, or cross-cutting methodology. [Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -758,7 +764,7 @@ Study reliability, calibration, generalization, or cross-cutting methodology. [B
 
 ### Surveys
 
-[Back to catalog contents](#full-literature-catalog)
+[Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -806,7 +812,7 @@ Study reliability, calibration, generalization, or cross-cutting methodology. [B
 
 ### Datasets
 
-[Back to catalog contents](#full-literature-catalog)
+[Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -841,7 +847,7 @@ Study reliability, calibration, generalization, or cross-cutting methodology. [B
 
 ### Benchmarks
 
-[Back to catalog contents](#full-literature-catalog)
+[Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |
@@ -915,7 +921,7 @@ Study reliability, calibration, generalization, or cross-cutting methodology. [B
 
 ### Toolkits
 
-[Back to catalog contents](#full-literature-catalog)
+[Back to contents](#table-of-contents)
 
 |Work | Date | Venue | Topics & source | Links|
 | --- | --- | --- | --- | --- |

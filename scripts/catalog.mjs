@@ -228,15 +228,18 @@ function renderReadme() {
     ];
   }
   const table = (group) => makeTable(readmeHeaders, group.map(row));
-  const back = "[Back to catalog contents](#full-literature-catalog)";
-  const nav = makeTable(["Section", "Primary contribution", "Works"],
+  const back = "[Back to contents](#table-of-contents)";
+  const nav = makeTable(["Method", "Primary contribution", "Works"],
     methods.map(([id, label, description]) => ["[" + label + "](#" + slug(label) + ")", description, String(methodGroups.get(id).length)]));
   const resourceNav = [...resourceGroups].map(([type, group]) => "[" + type + "](#" + slug(type) + ") (" + group.length + ")").join(" · ");
 
-  const visible = "## Full literature catalog\n\n"
+  const visible = "## Table of Contents\n\n"
+    + "[Full literature catalog](#full-literature-catalog) · [Methods](#methods) · [Research resources](#research-resources)\n\n"
+    + nav + "\n**Research resources:** " + resourceNav + "\n\n"
+    + "**Project:** [Community](#community) · [Citation](#citation) · [Contact](#contact) · [Acknowledgements](#acknowledgements) · [TODO](#todo)\n\n"
+    + "## Full literature catalog\n\n"
     + "**" + papers.length + " works**, shown below from newest to oldest within each section. Use your browser's Find command to search by title, DOI, arXiv ID, venue, or topic.\n\n"
     + "Methods are grouped by what they primarily do. Surveys, datasets, benchmarks, and toolkits are grouped by the resource they release. Each work has one home; the topic column records overlapping research questions. **Paper** links to a published version; preprints use the platform name. Code and project links appear when available.\n\n"
-    + nav + "\n**Research resources:** " + resourceNav + "\n\n"
     + "See the [catalog guide](catalog/README.md) for source labels and inclusion criteria, the [chronological index](catalog/INDEX.md) for a year-first view, or the [web Atlas](https://sci-genai.github.io/materials-atlas/) for interactive filters.\n\n"
     + "## Methods\n\n"
     + methods.map(([id, label, description]) => "### " + label + "\n\n" + description + " " + back + "\n\n" + table(methodGroups.get(id))).join("\n")
