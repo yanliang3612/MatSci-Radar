@@ -10,6 +10,9 @@
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](https://arxiv.org/abs/2612.27911) | arXiv | Surveys | Radar contribution | — |
+| 2026-12-01 | [Artificial intelligence methods, databases, and future research directions for materials discovery in renewable energy applications](https://doi.org/10.1007/s43939-026-01049-9) | Discover Materials | Surveys | Radar contribution | — |
+| 2026-12 | [Computational materials science in the age of artificial intelligence: From physics-based computation to autonomous discovery](https://doi.org/10.1016/j.mtphys.2026.102329) | Materials Today Physics | Surveys | Radar contribution | — |
 | 2026-11-30 | [A snapshot review on foundation models in materials science: From specialists to reusable priors](https://doi.org/10.1557/s43580-026-01836-9) | MRS Communications | Surveys | Atlas selection | — |
 | 2026-11-26 | [A unified perspective on AI for secure, safe, and sustainable molecules and materials discovery](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012861/v1) | ChemRxiv 2026 | Surveys | Radar collection | — |
 | 2026-11-13 | [Crystal Structure Prediction from Search to Learning: A 30-Year Expedition](https://arxiv.org/abs/2611.17670) | arXiv 2026 | Surveys | Radar collection | [Companion repository](https://github.com/usccolumbia/awesome-crystal-structure-prediction) |
@@ -33,6 +36,7 @@
 | 2026-07-08 | [From screening to generative design in nucleic acid delivery](https://doi.org/10.1038/s41578-026-00944-0) | Nature Reviews Materials 2026 | Surveys | Radar collection | — |
 | 2026-07-08 | [Managing autonomous materials labs with multi-agent AI and its implications for the science of science](https://doi.org/10.1038/s43246-026-01219-5) | Communications Materials 2026 | Surveys | Radar collection | — |
 | 2026-07-03 | [Physics adapted generative AI for metal insulator transition materials under label scarcity](https://arxiv.org/abs/2607.03578) | arXiv 2026 | Surveys | Radar collection | — |
+| 2026-06 | [Data-driven approaches for functional ceramics](https://doi.org/10.1016/j.mser.2026.101213) | Materials Science and Engineering: R: Reports | Surveys | Radar contribution | — |
 | 2026-03-30 | [Multi-fidelity learning in materials informatics: methodologies, applications, and outlook](https://doi.org/10.20517/jmi.2025.85) | Journal of Materials Informatics | Surveys | Crossref · screened | — |
 | 2026-02-26 | [Generative Models for Crystalline Materials](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202523620) | Advanced Materials 2026 | Surveys | Radar collection | — |
 | 2025-12-06 | [Generative AI for crystal structures: a review](https://www.nature.com/articles/s41524-025-01881-2) | npj Computational Materials 2025 | Surveys | Radar collection | — |
@@ -45,17 +49,23 @@
 | 2024-04-23 | [Artificial Intelligence Driving Materials Discovery? Perspective on the Article: Scaling Deep Learning for Materials Discovery](https://pubs.acs.org/doi/10.1021/acs.chemmater.4c00643) | Chemistry of Materials 2024 | Surveys | Radar collection | — |
 | 2024-01-18 | [ChatGPT in the Material Design: Selected Case Studies to Assess the Potential of ChatGPT](https://pubs.acs.org/doi/10.1021/acs.jcim.3c01702) | Journal of Chemical Information and Modeling 2024 | Surveys | Radar collection | — |
 | 2023 | [Generative Models for Materials Science — Conceptual Capabilities and Scientific Limits: A Review Study](https://doi.org/10.68159/p645628026) | Journal of Artificial Intelligence for Materials Science | Surveys | Crossref · screened | — |
+| 2022-12-02 | [Recent advances and challenges in experiment-oriented polymer informatics](https://doi.org/10.1038/s41428-022-00734-9) | Polymer Journal | Surveys | Radar contribution | — |
 | 2022-07-24 | [A Generative Approach to Materials Discovery, Design, and Optimization](https://pubs.acs.org/doi/10.1021/acsomega.2c03264) | ACS Omega 2022 | Surveys | Radar collection | — |
 | 2022-06-11 | [Inverse design with deep generative models: next step in materials discovery](https://academic.oup.com/nsr/article/9/8/nwac111/6605930) | National Science Review 2022 | Surveys | Radar collection | — |
 | 2022-03-22 | [Deep Generative Models for Materials Discovery and Machine Learning-Accelerated Innovation](https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2022.865270/full) | Frontiers in Materials 2022 | Surveys | Radar collection | — |
 | 2022-01 | [Machine learning and materials informatics approaches in the analysis of physical properties of carbon nanotubes: A review](https://doi.org/10.1016/j.commatsci.2021.110939) | Computational Materials Science | Surveys | Crossref · screened | — |
+| 2020-06-10 | [Big-Data Science in Porous Materials: Materials Genomics and Machine Learning](https://doi.org/10.1021/acs.chemrev.0c00004) | Chemical Reviews | Surveys | Radar contribution | — |
 | 2019-05-15 | [A Review of the Application of Machine Learning and Data Mining Approaches in Continuum Materials Mechanics](https://doi.org/10.3389/fmats.2019.00110) | Frontiers in Materials | Surveys | Crossref · screened | — |
+| 2016-06-27 | [Theory-Guided Machine Learning in Materials Science](https://doi.org/10.3389/fmats.2016.00028) | Frontiers in Materials | Surveys | Radar contribution | — |
 | 1999-10-15 | [Neural Networks in Materials Science](https://doi.org/10.2355/isijinternational.39.966) | ISIJ International | Surveys | Atlas selection | — |
 
 ## Datasets
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](https://arxiv.org/abs/2612.35441) | arXiv | Datasets; Benchmarks | Radar contribution | — |
+| 2026-12-14 | [A Literature-Derived, Process-Resolved Dataset of Steel Mechanical Properties with per-Value Provenance](https://arxiv.org/abs/2612.21805) | arXiv | Datasets | Radar contribution | — |
+| 2026-12-09 | [A large language model mined database of defect levels in semiconductors](https://arxiv.org/abs/2612.14243) | arXiv | Datasets | Radar contribution | — |
 | 2026-11-09 | [UniHam: A Large-Scale SOC-Complete Dataset and Benchmark for Hamiltonian Learning in Materials](https://arxiv.org/abs/2611.12509) | arXiv | Datasets; Benchmarks | arXiv · screened | — |
 | 2026-10-28 | [Crystoria: A Large-Scale Crystal Dataset Linking Thermodynamic and Dynamical Stability for Materials AI](https://arxiv.org/abs/2610.38195) | arXiv | Datasets | arXiv · screened | — |
 | 2026-10-23 | [Probing the limits of materials design via a comprehensive crystal database of 14.6 million structures with 140 properties](https://arxiv.org/abs/2610.32678) | arXiv 2026 | Datasets | Radar collection | [MateriaViva-Open](https://huggingface.co/datasets/AI4QC/MateriaViva-Open) · [Code](https://github.com/AI4QC/materia-viva) |
@@ -71,24 +81,33 @@
 | 2025-09-01 | [MatPROV: A Provenance Graph Dataset of Material Synthesis Extracted from Scientific Literature](https://arxiv.org/abs/2509.01042) | arXiv | Datasets | arXiv · screened | — |
 | 2025-08-28 | [LeMat-Traj: A Scalable and Unified Dataset of Materials Trajectories for Atomistic Modeling](https://arxiv.org/abs/2508.20875) | arXiv 2025 | Datasets | Radar collection | [LeMat-Traj](https://huggingface.co/datasets/LeMaterial/LeMat-Traj) · [Fetcher](https://github.com/LeMaterial/lematerial-fetcher) |
 | 2025-08-05 | [The Open DAC 2025 Dataset for Sorbent Discovery in Direct Air Capture](https://arxiv.org/abs/2508.03162) | arXiv 2025 | Datasets | Radar collection | [ODAC25 dataset](https://huggingface.co/facebook/ODAC25) · [Nature Chemical Engineering publication](https://doi.org/10.1038/s44286-026-00445-5) · [OpenDAC25 project announcement](https://cusp.ai/blog/opendac-2025-the-largest-open-dataset-for-direct-air-capture/) · [FAIR-Chem repository linked by the authors](https://github.com/facebookresearch/fairchem) |
+| 2025-03-06 | [A Foundational Potential Energy Surface Dataset for Materials](https://arxiv.org/abs/2503.04070) | arXiv | Datasets | Radar contribution | [Code](https://github.com/materialyzeai/matpes) · [Data](https://huggingface.co/datasets/materialyze/matpes) |
 | 2025-03-03 | [LeMat-Bulk: aggregating, and de-duplicating quantum chemistry materials databases](https://openreview.net/forum?id=w0AsJpgwKq) | AI4Mat-ICLR 2025 | Datasets | Radar collection | [LeMat-Bulk](https://huggingface.co/datasets/LeMaterial/LeMat-Bulk) · [Hasher](https://github.com/LeMaterial/lematerial-hasher) |
 | 2024-10-16 | [Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models](https://arxiv.org/abs/2410.12771) | arXiv | Datasets; Algorithms | Atlas selection | — |
 | 2024-08-05 | [MaterioMiner -- An ontology-based text mining dataset for extraction of process-structure-property entities](https://arxiv.org/abs/2408.04661) | arXiv | Datasets | arXiv · screened | — |
 | 2023-12-06 | [A generative model for inorganic materials design](https://www.nature.com/articles/s41586-025-08628-5) | Nature 2025 | Datasets | Radar collection | [Alex-MP-20](https://github.com/microsoft/mattergen/tree/main/data-release) · [MatterGen](https://github.com/microsoft/mattergen) |
 | 2023-11-29 | [Scaling deep learning for materials discovery](https://www.nature.com/articles/s41586-023-06735-9) | Nature 2023 | Datasets | Radar collection | [Author-maintained GNoME dataset](https://github.com/google-deepmind/materials_discovery) · [GNoME project by Google DeepMind](https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/) |
 | 2023-01-20 | [ARC-MOF: A Diverse Database of Metal-Organic Frameworks with DFT-Derived Partial Atomic Charges and Descriptors for Machine Learning](https://pubs.acs.org/doi/10.1021/acs.chemmater.2c02485) | Chemistry of Materials 2023 | Datasets | Radar collection | [ARC-MOF](https://doi.org/10.5281/zenodo.6908727) · [Latest release](https://zenodo.org/records/16802743) |
+| 2022-10-22 | [A thermoelectric materials database auto-generated from the scientific literature using ChemDataExtractor](https://doi.org/10.1038/s41597-022-01752-1) | Scientific Data | Datasets | Radar contribution | — |
 | 2022-10-22 | [PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text](https://arxiv.org/abs/2210.12401) | arXiv | Datasets | arXiv · screened | — |
+| 2022-10-08 | [A public database of thermoelectric materials and system-identified material representation for data-driven discovery](https://doi.org/10.1038/s41524-022-00897-2) | npj Computational Materials | Datasets | Radar contribution | — |
 | 2022-09-19 | [Microstructure segmentation with deep learning encoders pre-trained on a large microscopy dataset](https://doi.org/10.1038/s41524-022-00878-5) | npj Computational Materials | Algorithms; Datasets | Atlas selection; Crossref · screened | — |
 | 2021-11-21 | [Dataset of Solution-based Inorganic Materials Synthesis Recipes Extracted from the Scientific Literature](https://arxiv.org/abs/2111.10874) | arXiv | Datasets | arXiv · screened | — |
 | 2021-10-21 | [Crystal Diffusion Variational Autoencoder for Periodic Material Generation](https://arxiv.org/abs/2110.06197) | ICLR 2022 | Algorithms; Datasets | Radar collection | [CDVAE](https://github.com/txie-93/cdvae) · [MP-20 · Perov-5 · Carbon-24](https://github.com/txie-93/cdvae#data) |
 | 2021-05-05 | [Machine learning the quantum-chemical properties of metal-organic frameworks for accelerated materials discovery](https://doi.org/10.1016/j.matt.2021.02.015) | Matter 2021 | Datasets | Radar collection | [QMOF Database](https://figshare.com/articles/dataset/QMOF_Database/13147324) · [GitHub](https://github.com/Andrew-S-Rosen/QMOF) |
 | 2020-10-20 | [The Open Catalyst 2020 (OC20) Dataset and Community Challenges](https://arxiv.org/abs/2010.09990) | arXiv | Datasets; Benchmarks | Atlas selection | — |
 | 2020-05 | [Adaptive characterization of microstructure dataset using a two stage machine learning approach](https://doi.org/10.1016/j.commatsci.2020.109593) | Computational Materials Science | Datasets | Crossref · screened | — |
+| 2019-10-15 | [Text-mined dataset of inorganic materials synthesis recipes](https://doi.org/10.1038/s41597-019-0224-1) | Scientific Data | Datasets | Radar contribution | — |
+| 2013-09-28 | [Materials Design and Discovery with High-Throughput Density Functional Theory: The Open Quantum Materials Database (OQMD)](https://doi.org/10.1007/s11837-013-0755-4) | JOM | Datasets | Radar contribution | — |
+| 2013-07-01 | [Commentary: The Materials Project: A materials genome approach to accelerating materials innovation](https://doi.org/10.1063/1.4812323) | APL Materials | Datasets | Radar contribution | [Materials Project documentation](https://docs.materialsproject.org/) |
 
 ## Benchmarks
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](https://arxiv.org/abs/2612.35441) | arXiv | Datasets; Benchmarks | Radar contribution | — |
+| 2026-12-14 | [CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://arxiv.org/abs/2612.22296) | arXiv | Benchmarks | Radar contribution | — |
+| 2026-12-10 | [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](https://arxiv.org/abs/2612.17756) | arXiv | Benchmarks | Radar contribution | [Data](https://huggingface.co/datasets/kookil/spectranet) |
 | 2026-11-30 | [MatCalc: A Workflow Harness for Materials Property Calculation and Benchmarking](https://arxiv.org/abs/2611.40407) | arXiv | Toolkits; Benchmarks | arXiv · screened | — |
 | 2026-11-17 | [What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses](https://arxiv.org/abs/2611.22623) | AI4Mat-NeurIPS 2026 | Benchmarks | Radar collection | — |
 | 2026-11-16 | [SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents](https://arxiv.org/abs/2611.21541) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/Btwestyo/sciresearch-eval) |
@@ -98,6 +117,7 @@
 | 2026-11-07 | [Quantitative Assessment of Crystal Structure Prediction](https://arxiv.org/abs/2611.10380) | NeurIPS 2026 Datasets &amp; Benchmarks | Benchmarks | Radar collection | [Code &amp; data](https://github.com/BCV-Uniandes/OPAL) |
 | 2026-11-02 | [Quantifying out-of-distribution data severity with Wasserstein distances: benchmarking large language models for alloy property prediction](https://arxiv.org/abs/2611.03767) | arXiv | Benchmarks | arXiv · screened | — |
 | 2026-10-30 | [FrontierMat: Benchmarking Language Models at the Frontier of Materials R&amp;D](https://arxiv.org/abs/2610.41162) | arXiv 2026 | Benchmarks | Radar collection | — |
+| 2026-10-20 | [Benchmarking database-grounded language-model agents for atomistic structure identification](https://arxiv.org/abs/2612.25234) | arXiv | Benchmarks | Radar contribution | — |
 | 2026-10-12 | [PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?](https://arxiv.org/abs/2610.16480) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/dongyeop3813/PXRD-Bench) |
 | 2026-10-09 | [Necessary conditions for benchmarking next-generation AI in materials discovery](https://arxiv.org/abs/2610.13885) | arXiv 2026 | Benchmarks | Radar collection | — |
 | 2026-10 | [Machine learning benchmark for compositional materials screening: Feature redundancy, cross-property generalization, and standalone executable deployment](https://doi.org/10.1016/j.nxmate.2026.103756) | Next Materials | Benchmarks | Crossref · screened | — |
@@ -109,6 +129,7 @@
 | 2026-09-23 | [Language-model-derived training data for polymer glass transition prediction: a controlled benchmark](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009353/v1) | ChemRxiv 2026 | Benchmarks | Radar collection | — |
 | 2026-09-22 | [An open benchmark for machine learning-based polymer property prediction](https://arxiv.org/abs/2609.27036) | arXiv | Benchmarks | arXiv · screened | — |
 | 2026-09-22 | [Deep Generative Crystal Structure Prediction: A Benchmark Study and a Controlled Test of Prototype Dependence](https://arxiv.org/abs/2609.26502) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/usccolumbia/benchmark_deep_csp) |
+| 2026-09-01 | [MatSciBench: A flexible benchmarking platform for machine learning in condensed matter science](https://doi.org/10.1088/1674-1056/ae88e3) | Chinese Physics B | Benchmarks | Radar contribution | — |
 | 2026-09-01 | [Separating perception from reasoning in vision-language models: a model-free render ceiling for crystal structures](https://arxiv.org/abs/2609.00663) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/KurbanIntelligenceLab/render-ceiling) |
 | 2026-08-30 | [AutoXRD: Autonomous LLM Agents and Comprehensive Evaluation for Powder Diffraction Analysis](https://arxiv.org/abs/2609.00070) | arXiv 2026 | Benchmarks | Radar collection | — |
 | 2026-08-26 | [Rescuable Stagnation: A Diagnostic for Benchmark Suitability in LLM-Guided Materials Optimization](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007890/v1) | ChemRxiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/asadmaterials/rescuable-stagnation) |
@@ -157,6 +178,7 @@
 | 2023-08-28 | [Matbench Discovery -- A framework to evaluate machine learning crystal stability predictions](https://arxiv.org/abs/2308.14920) | arXiv | Benchmarks | Atlas selection | [Journal version](https://doi.org/10.1038/s42256-025-01055-1) · [Matbench Discovery code](https://github.com/janosh/matbench-discovery) · [Matbench Discovery project site](https://matbench-discovery.materialsproject.org/) |
 | 2023-06-14 | [M²Hub: Unlocking the Potential of Machine Learning for Materials Discovery](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f43380ca3f86cd989f3269583c3c8b55-Abstract-Datasets_and_Benchmarks.html) | NeurIPS 2023 Datasets &amp; Benchmarks | Benchmarks; Toolkits | Radar collection | [M²Hub](https://github.com/yuanqidu/M2Hub) |
 | 2023-03-10 | [An Ecosystem for Digital Reticular Chemistry](https://doi.org/10.1021/acscentsci.2c01177) | ACS Central Science 2023 | Benchmarks | Radar collection | [MOFBench](https://github.com/lamalab-org/mofdscribe) · [Docs](https://mofdscribe.readthedocs.io/en/latest/api/bench.html) |
+| 2021-11-18 | [Benchmarking the performance of Bayesian optimization across multiple experimental materials science domains](https://doi.org/10.1038/s41524-021-00656-9) | npj Computational Materials | Benchmarks | Radar contribution | — |
 | 2020-10-20 | [The Open Catalyst 2020 (OC20) Dataset and Community Challenges](https://arxiv.org/abs/2010.09990) | arXiv | Datasets; Benchmarks | Atlas selection | — |
 | 2020-09-15 | [Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm](https://www.nature.com/articles/s41524-020-00406-3) | npj Computational Materials 2020 | Benchmarks | Radar collection | [GitHub](https://github.com/materialsproject/matbench) · [Leaderboard](https://matbench.materialsproject.org/) · [Matbench preprint](https://arxiv.org/abs/2005.00707) |
 
@@ -164,6 +186,8 @@
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 | [auto-MLWFs: an agent skill for automated construction of maximally localized Wannier functions from VASP calculations](https://arxiv.org/abs/2612.32965) | arXiv | Toolkits | Radar contribution | — |
+| 2026-12-04 | [InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421) | arXiv | Toolkits | Radar contribution | [Code](https://pypi.org/project/InvDesTool/0.3.0/) |
 | 2026-11-30 | [MatCalc: A Workflow Harness for Materials Property Calculation and Benchmarking](https://arxiv.org/abs/2611.40407) | arXiv | Toolkits; Benchmarks | arXiv · screened | — |
 | 2026-11-24 | [KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents](https://arxiv.org/abs/2612.00034) | arXiv 2026 | Toolkits | Radar collection | [KiriSMILES](https://github.com/phanakata/kirismiles) |
 | 2026-11-10 | [Orchestr.AI: A Unified Workflow for Training and Benchmarking of Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2611.13898) | arXiv | Toolkits | arXiv · screened | — |
@@ -186,4 +210,7 @@
 | 2023-05-01 | [Accelerating material design with the generative toolkit for scientific discovery](https://www.nature.com/articles/s41524-023-01028-1) | npj Computational Materials 2023 | Toolkits | Radar collection | [GT4SD](https://github.com/GT4SD/gt4sd-core) · [Docs](https://gt4sd.github.io/gt4sd-core/) |
 | 2021-05-16 | [AtomAI: A Deep Learning Framework for Analysis of Image and Spectroscopy Data in (Scanning) Transmission Electron Microscopy and Beyond](https://arxiv.org/abs/2105.07485) | arXiv | Toolkits | Atlas selection | [Journal version](https://doi.org/10.1038/s42256-022-00555-8) · [Official AtomAI code](https://github.com/pycroscopy/atomai) · [Official AtomAI documentation](https://atomai.readthedocs.io/) |
 | 2020-11-12 | [The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design](https://www.nature.com/articles/s41524-020-00440-1) | npj Computational Materials 2020 | Toolkits | Radar collection | [JARVIS-Tools](https://github.com/usnistgov/jarvis) · [Docs](https://pages.nist.gov/jarvis/) |
+| 2018-11-27 | [SchNetPack: A Deep Learning Toolbox For Atomistic Systems](https://doi.org/10.1021/acs.jctc.8b00908) | Journal of Chemical Theory and Computation | Toolkits | Radar contribution | [Code](https://github.com/atomistic-machine-learning/schnetpack) |
+| 2018-09 | [Matminer: An open source toolkit for materials data mining](https://doi.org/10.1016/j.commatsci.2018.05.018) | Computational Materials Science | Toolkits | Radar contribution | [Code](https://github.com/hackingmaterials/matminer) · [Project Page](https://hackingmaterials.lbl.gov/matminer/index.html) |
+| 2018-07-13 | [Polymer Genome: A Data-Powered Polymer Informatics Platform for Property Predictions](https://doi.org/10.1021/acs.jpcc.8b02913) | The Journal of Physical Chemistry C | Toolkits | Radar contribution | — |
 | 2016-06 | [COMBO: An efficient Bayesian optimization library for materials science](https://doi.org/10.1016/j.md.2016.04.001) | Materials Discovery | Toolkits | Crossref · screened | — |

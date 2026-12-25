@@ -4,16 +4,27 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-74 works tagged for this research question. Topic tags can overlap.
+99 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | [Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy](https://arxiv.org/abs/2612.38313) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-21 | [Agentic Nanoindentation](https://arxiv.org/abs/2612.35516) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-21 | [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](https://arxiv.org/abs/2612.35441) | arXiv | Datasets; Benchmarks | Radar contribution | — |
+| 2026-12-18 | [ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing](https://arxiv.org/abs/2612.30273) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-16 | [Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning](https://arxiv.org/abs/2612.26868) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](https://arxiv.org/abs/2612.17756) | arXiv | Benchmarks | Radar contribution | [Data](https://huggingface.co/datasets/kookil/spectranet) |
+| 2026-12-07 | [Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework](https://arxiv.org/abs/2612.11138) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-02 | [Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-$\\Delta$PDFs)](https://arxiv.org/abs/2612.04650) | arXiv | Algorithms | Radar contribution | — |
 | 2026-11-30 | [Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel](https://arxiv.org/abs/2611.41545) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-11-28 | [Precise, Fast, and Robust Porosity Determination for Sintered Silver and Copper Die‐Attach in Power Electronics Packaging by Scanning Electron Microscopy Imaging and Deep‐Learning Semantic Segmentation](https://doi.org/10.1002/adem.71437) | Advanced Engineering Materials | Algorithms | Crossref · screened | — |
+| 2026-11-22 | [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787) | arXiv | Algorithms | Radar contribution | — |
 | 2026-11-18 | [Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials](https://arxiv.org/abs/2611.23760) | arXiv | Algorithms | arXiv · screened | — |
+| 2026-10-20 | [Benchmarking database-grounded language-model agents for atomistic structure identification](https://arxiv.org/abs/2612.25234) | arXiv | Benchmarks | Radar contribution | — |
 | 2026-10-12 | [PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?](https://arxiv.org/abs/2610.16480) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/dongyeop3813/PXRD-Bench) |
 | 2026-10-07 | [Deep learning driven framework for optimization of polycrystalline microstructures under competing strength requirements](https://arxiv.org/abs/2610.09461) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-10 | [Deep learning segmentation with quality control for γ/γ' microstructure quantitative characterization in Ni₃Al-based single-crystal superalloys](https://doi.org/10.1016/j.matchar.2026.117010) | Materials Characterization | Algorithms | Crossref · screened | — |
+| 2026-09-30 | [Generative design of high-fidelity microstructures using physics-aware machine learning](https://doi.org/10.1038/s41467-026-78118-3) | Nature Communications | Algorithms | Radar contribution | — |
 | 2026-09-24 | [X2SBench: an open benchmark for evaluating crystal structure determination from powder diffraction](https://arxiv.org/abs/2609.29751) | arXiv | Benchmarks | arXiv · screened | — |
 | 2026-09-23 | [Leakage-Safe Machine Learning for Hydrogen Embrittlement Detection in 316L Stainless Steel: A Region-Held-Out Evaluation of Texture and Deep Features in SEM Micrographs](https://arxiv.org/abs/2609.28567) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-09-18 | [Machine learning magnetic interactions from neutron powder diffraction data](https://arxiv.org/abs/2609.21970) | arXiv | Algorithms | arXiv · screened | — |
@@ -70,6 +81,7 @@
 | 2024-03-05 | [Deep learning for three-dimensional segmentation of electron microscopy images of complex ceramic materials](https://doi.org/10.1038/s41524-024-01226-5) | npj Computational Materials | Algorithms | Crossref · screened | — |
 | 2023-09 | [3D microstructure characterization of Cu 25Cr solid state sintered alloy using X-ray computed tomography and machine learning assisted segmentation](https://doi.org/10.1016/j.matchar.2023.113107) | Materials Characterization | Algorithms | Crossref · screened | — |
 | 2023-08-02 | [Reimagining Carbon Nanomaterial Analysis: Empowering Transfer Learning and Machine Vision in Scanning Electron Microscopy for High-Fidelity Identification](https://doi.org/10.3390/ma16155426) | Materials | Algorithms | Crossref · screened | — |
+| 2023-03-02 | [Adaptively driven X-ray diffraction guided by machine learning for autonomous phase identification](https://doi.org/10.1038/s41524-023-00984-y) | npj Computational Materials | Algorithms | Radar contribution | — |
 | 2022-09-19 | [Microstructure segmentation with deep learning encoders pre-trained on a large microscopy dataset](https://doi.org/10.1038/s41524-022-00878-5) | npj Computational Materials | Algorithms; Datasets | Atlas selection; Crossref · screened | — |
 | 2022-08 | [Combining polarized light microscopy with machine learning to map crystallographic textures on cubic metals](https://doi.org/10.1016/j.matchar.2022.112082) | Materials Characterization | Algorithms | Crossref · screened | — |
 | 2022-05 | [Fast characterization framework for creep microstructure of a nickel-based SX superalloy with high-throughput experiments and deep learning methods](https://doi.org/10.1016/j.matchar.2022.111857) | Materials Characterization | Algorithms | Crossref · screened | — |
@@ -77,8 +89,21 @@
 | 2021-05-16 | [AtomAI: A Deep Learning Framework for Analysis of Image and Spectroscopy Data in (Scanning) Transmission Electron Microscopy and Beyond](https://arxiv.org/abs/2105.07485) | arXiv | Toolkits | Atlas selection | [Journal version](https://doi.org/10.1038/s42256-022-00555-8) · [Official AtomAI code](https://github.com/pycroscopy/atomai) · [Official AtomAI documentation](https://atomai.readthedocs.io/) |
 | 2021-03 | [Dielectric properties of polymer nanocomposite interphases from electrostatic force microscopy using machine learning](https://doi.org/10.1016/j.matchar.2021.110909) | Materials Characterization | Algorithms | Crossref · screened | — |
 | 2021-01 | [Comparison of segmentation algorithms for FIB-SEM tomography of porous polymers: Importance of image contrast for machine learning segmentation](https://doi.org/10.1016/j.matchar.2020.110806) | Materials Characterization | Algorithms | Crossref · screened | — |
+| 2020-12-11 | [Symmetry prediction and knowledge discovery from X-ray diffraction patterns using an interpretable machine learning approach](https://doi.org/10.1038/s41598-020-77474-4) | Scientific Reports | Algorithms | Radar contribution | — |
 | 2020-07-29 | [Understanding important features of deep learning models for segmentation of high-resolution transmission electron microscopy images](https://doi.org/10.1038/s41524-020-00363-x) | npj Computational Materials | Algorithms | Crossref · screened | — |
 | 2020-05 | [Adaptive characterization of microstructure dataset using a two stage machine learning approach](https://doi.org/10.1016/j.commatsci.2020.109593) | Computational Materials Science | Datasets | Crossref · screened | — |
 | 2020-03-23 | [Infrared spectroscopy data- and physics-driven machine learning for characterizing surface microstructure of complex materials](https://doi.org/10.1038/s41467-020-15340-7) | Nature Communications | Algorithms | Crossref · screened | — |
 | 2020-03-10 | [A Study on Establishing a Microstructure-Related Hardness Model with Precipitate Segmentation Using Deep Learning Method](https://doi.org/10.3390/ma13051256) | Materials | Algorithms | Crossref · screened | — |
+| 2020-01-03 | [A deep-learning technique for phase identification in multiphase inorganic compounds using synthetic XRD powder patterns](https://doi.org/10.1038/s41467-019-13749-3) | Nature Communications | Algorithms | Radar contribution | — |
+| 2019-09-04 | [Deep Learning for Semantic Segmentation of Defects in Advanced STEM Images of Steels](https://doi.org/10.1038/s41598-019-49105-0) | Scientific Reports | Algorithms | Radar contribution | — |
+| 2019-02 | [High Throughput Quantitative Metallography for Complex Microstructures Using Deep Learning: A Case Study in Ultrahigh Carbon Steel](https://doi.org/10.1017/s1431927618015635) | Microscopy and Microanalysis | Algorithms | Radar contribution | — |
 | 2018-08 | [Automated correlative segmentation of large Transmission X-ray Microscopy (TXM) tomograms using deep learning](https://doi.org/10.1016/j.matchar.2018.05.053) | Materials Characterization | Algorithms | Crossref · screened | — |
+| 2017-12-14 | [Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations](https://doi.org/10.1021/acsnano.7b07504) | ACS Nano | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/1801.05860) |
+| 2017-07 | [Exploring the microstructure manifold: Image texture representations applied to ultrahigh carbon steel microstructures](https://doi.org/10.1016/j.actamat.2017.05.014) | Acta Materialia | Algorithms | Radar contribution | — |
+| 2015-12 | [A computer vision approach for automated analysis and classification of microstructural image data](https://doi.org/10.1016/j.commatsci.2015.08.011) | Computational Materials Science | Algorithms | Radar contribution | — |
+| 2004-04 | [An improved automated ultrasonic NDE system by wavelet and neuron networks](https://doi.org/10.1016/j.ultras.2004.01.064) | Ultrasonics | Algorithms | Radar contribution | — |
+| 2002-04 | [Detection of cracks using neural networks and computational mechanics](https://doi.org/10.1016/s0045-7825%2802%2900221-9) | Computer Methods in Applied Mechanics and Engineering | Algorithms | Radar contribution | — |
+| 2002-03 | [Development of an intelligent system for ultrasonic flaw classification in weldments](https://doi.org/10.1016/s0029-5493%2801%2900495-2) | Nuclear Engineering and Design | Algorithms | Radar contribution | — |
+| 2001-12 | [Application of neural networks to laser ultrasonic NDE of bonded structures](https://doi.org/10.1016/s0963-8695%2801%2900015-9) | NDT &amp; E International | Algorithms | Radar contribution | — |
+| 1999-03 | [The use of neural networks in ultrasonic flaw detection](https://doi.org/10.1016/s0263-2241%2898%2900075-x) | Measurement | Algorithms | Radar contribution | — |
+| 1995-05 | [Material classification through neural networks](https://doi.org/10.1016/0041-624x%2894%2900022-h) | Ultrasonics | Algorithms | Radar contribution | — |

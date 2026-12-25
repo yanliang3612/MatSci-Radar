@@ -4,14 +4,84 @@
 
 [Catalog guide](README.md) · [Surveys, datasets, benchmarks & toolkits](RESOURCES.md) · [JSONL export](works.jsonl)
 
-805 distinct works. Use your browser’s find command to search for a title, DOI, arXiv ID, or venue. Dates have the precision reported by the source.
+968 distinct works. Use your browser’s find command to search for a title, DOI, arXiv ID, or venue. Dates have the precision reported by the source.
 
-[2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2018](#2018) · [2017](#2017) · [2016](#2016) · [2015](#2015) · [2014](#2014) · [2013](#2013) · [2012](#2012) · [2010](#2010) · [2009](#2009) · [2007](#2007) · [2006](#2006) · [2005](#2005) · [2003](#2003) · [1999](#1999) · [1998](#1998) · [1995](#1995) · [1992](#1992) · [1988](#1988)
+[2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2018](#2018) · [2017](#2017) · [2016](#2016) · [2015](#2015) · [2014](#2014) · [2013](#2013) · [2012](#2012) · [2010](#2010) · [2009](#2009) · [2007](#2007) · [2006](#2006) · [2005](#2005) · [2004](#2004) · [2003](#2003) · [2002](#2002) · [2001](#2001) · [1999](#1999) · [1998](#1998) · [1995](#1995) · [1993](#1993) · [1992](#1992) · [1991](#1991) · [1990](#1990) · [1988](#1988) · [1986](#1986) · [1975](#1975)
 
 ## 2026
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | [Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy](https://arxiv.org/abs/2612.38313) | arXiv:2612.38313 | arXiv | Algorithms | Radar contribution |
+| 2026-12-23 | [Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design](https://arxiv.org/abs/2612.39015) | arXiv:2612.39015 | arXiv | Algorithms | Radar contribution |
+| 2026-12-23 | [Magnetic structure prediction with E(3)-equivariant graph neural networks](https://arxiv.org/abs/2612.38605) | arXiv:2612.38605 | arXiv | Algorithms | Radar contribution |
+| 2026-12-23 | [Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning](https://arxiv.org/abs/2612.39695) | arXiv:2612.39695 | arXiv | Algorithms | Radar contribution |
+| 2026-12-23 | [Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.38088) | arXiv:2612.38088 | arXiv | Algorithms | Radar contribution |
+| 2026-12-22 | [Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields](https://arxiv.org/abs/2612.37931) | arXiv:2612.37931 | arXiv | Algorithms | Radar contribution |
+| 2026-12-22 | [Boundary Conditions as Architectural Priors for Data-Efficient Neural Surrogate Modeling of Metasurface Near Fields](https://arxiv.org/abs/2612.37340) | arXiv:2612.37340 | arXiv | Algorithms | Radar contribution |
+| 2026-12-22 | [Physics-templated symbolic regression discovers closed-form, differentiable equations for materials property prediction and design](https://doi.org/10.1038/s41524-026-02454-7) | 10.1038/s41524-026-02454-7 | npj Computational Materials | Algorithms | Radar contribution |
+| 2026-12-22 | [Scaling Hessian Interatomic Potentials via Self-Distillation](https://arxiv.org/abs/2612.36853) | arXiv:2612.36853 | arXiv | Algorithms | Radar contribution |
+| 2026-12-21 | [Agentic Nanoindentation](https://arxiv.org/abs/2612.35516) | arXiv:2612.35516 | arXiv | Algorithms | Radar contribution |
+| 2026-12-21 | [Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response](https://arxiv.org/abs/2612.34393) | arXiv:2612.34393 | arXiv | Algorithms | Radar contribution |
+| 2026-12-21 | [MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters](https://arxiv.org/abs/2612.34656) | arXiv:2612.34656 | arXiv | Algorithms | Radar contribution |
+| 2026-12-21 | [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](https://arxiv.org/abs/2612.35441) | arXiv:2612.35441 | arXiv | Datasets; Benchmarks | Radar contribution |
+| 2026-12-20 | [auto-MLWFs: an agent skill for automated construction of maximally localized Wannier functions from VASP calculations](https://arxiv.org/abs/2612.32965) | arXiv:2612.32965 | arXiv | Toolkits | Radar contribution |
+| 2026-12-18 | [Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials](https://arxiv.org/abs/2612.30420) | arXiv:2612.30420 | arXiv | Algorithms | Radar contribution |
+| 2026-12-18 | [Lone-Pair-Driven Phase Transitions in CsGeBr3: Exchange-Correlation Effects via Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2612.31644) | arXiv:2612.31644 | arXiv | Algorithms | Radar contribution |
+| 2026-12-18 | [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](https://arxiv.org/abs/2612.30432) | arXiv:2612.30432 | arXiv | Algorithms | Radar contribution |
+| 2026-12-18 | [PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields](https://arxiv.org/abs/2612.30066) | arXiv:2612.30066 | arXiv | Algorithms | Radar contribution |
+| 2026-12-18 | [ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing](https://arxiv.org/abs/2612.30273) | arXiv:2612.30273 | arXiv | Algorithms | Radar contribution |
+| 2026-12-17 | [A conditional flow matching model for heterogeneous catalyst design](https://arxiv.org/abs/2612.27756) | arXiv:2612.27756 | arXiv | Algorithms | Radar contribution |
+| 2026-12-17 | [Deep machine learning interatomic potential for vanadium oxide](https://arxiv.org/abs/2612.29459) | arXiv:2612.29459 | arXiv | Algorithms | Radar contribution |
+| 2026-12-17 | [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](https://arxiv.org/abs/2612.27911) | arXiv:2612.27911 | arXiv | Surveys | Radar contribution |
+| 2026-12-17 | [Qusager, An Agentic Workflow for Coupled Heat and Charge Transport](https://arxiv.org/abs/2612.29606) | arXiv:2612.29606 | arXiv | Algorithms | Radar contribution |
+| 2026-12-17 | [Tabular foundation models for multi-objective Bayesian optimization in materials design](https://arxiv.org/abs/2612.27987) | arXiv:2612.27987 | arXiv | Algorithms | Radar contribution |
+| 2026-12-16 | [Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets](https://arxiv.org/abs/2612.27597) | arXiv:2612.27597 | arXiv | Algorithms | Radar contribution |
+| 2026-12-16 | [Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces](https://arxiv.org/abs/2612.27316) | arXiv:2612.27316 | arXiv | Algorithms | Radar contribution |
+| 2026-12-16 | [Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning](https://arxiv.org/abs/2612.26868) | arXiv:2612.26868 | arXiv | Algorithms | Radar contribution |
+| 2026-12-15 | [FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces](https://arxiv.org/abs/2612.23832) | arXiv:2612.23832 | arXiv | Algorithms | Radar contribution |
+| 2026-12-15 | [Revisiting delta-learning for reliable adaptation of universal interatomic potentials](https://arxiv.org/abs/2612.23782) | arXiv:2612.23782 | arXiv | Algorithms | Radar contribution |
+| 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](https://arxiv.org/abs/2612.24180) | arXiv:2612.24180 | arXiv | Algorithms | Radar contribution |
+| 2026-12-14 | [A Literature-Derived, Process-Resolved Dataset of Steel Mechanical Properties with per-Value Provenance](https://arxiv.org/abs/2612.21805) | arXiv:2612.21805 | arXiv | Datasets | Radar contribution |
+| 2026-12-14 | [Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials](https://arxiv.org/abs/2612.21444) | arXiv:2612.21444 | arXiv | Algorithms | Radar contribution |
+| 2026-12-14 | [CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis](https://arxiv.org/abs/2612.21401) | arXiv:2612.21401 | arXiv | Algorithms | Radar contribution |
+| 2026-12-14 | [CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://arxiv.org/abs/2612.22296) | arXiv:2612.22296 | arXiv | Benchmarks | Radar contribution |
+| 2026-12-14 | [FUSED: An electron-density foundation model for large-scale materials](https://arxiv.org/abs/2612.22153) | arXiv:2612.22153 | arXiv | Algorithms | Radar contribution |
+| 2026-12-14 | [Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures](https://arxiv.org/abs/2612.22643) | arXiv:2612.22643 | arXiv | Algorithms | Radar contribution |
+| 2026-12-13 | [Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity](https://arxiv.org/abs/2612.20982) | arXiv:2612.20982 | arXiv | Algorithms | Radar contribution |
+| 2026-12-12 | [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](https://arxiv.org/abs/2612.19557) | arXiv:2612.19557 | arXiv | Algorithms | Radar contribution |
+| 2026-12-12 | [Benchmarking Charge-Aware Neuroevolution Potentials for Reactive Molecular Dynamics at Graphite-Electrolyte Interfaces](https://arxiv.org/abs/2612.20012) | arXiv:2612.20012 | arXiv | Algorithms | Radar contribution |
+| 2026-12-11 | [High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon](https://arxiv.org/abs/2612.19205) | arXiv:2612.19205 | arXiv | Algorithms | Radar contribution |
+| 2026-12-11 | [High-order tensor neural network for iteration-free structure relaxation](https://doi.org/10.1038/s41467-026-79929-0) | 10.1038/s41467-026-79929-0 | Nature Communications | Algorithms | Radar contribution |
+| 2026-12-11 | [MLIP Embeddings Predict Extraordinary Material Properties](https://arxiv.org/abs/2612.19415) | arXiv:2612.19415 | arXiv | Algorithms | Radar contribution |
+| 2026-12-10 | [Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF](https://arxiv.org/abs/2612.17575) | arXiv:2612.17575 | arXiv | Algorithms | Radar contribution |
+| 2026-12-10 | [Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier](https://arxiv.org/abs/2612.16718) | arXiv:2612.16718 | arXiv | Algorithms | Radar contribution |
+| 2026-12-10 | [Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics](https://arxiv.org/abs/2612.17754) | arXiv:2612.17754 | arXiv | Algorithms | Radar contribution |
+| 2026-12-10 | [MatterGen2: Inverse design of inorganic materials with up to 100 atoms](https://arxiv.org/abs/2612.17224) | arXiv:2612.17224 | arXiv | Algorithms | Radar contribution |
+| 2026-12-10 | [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](https://arxiv.org/abs/2612.17756) | arXiv:2612.17756 | arXiv | Benchmarks | Radar contribution |
+| 2026-12-10 | [TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials](https://arxiv.org/abs/2612.15932) | arXiv:2612.15932 | arXiv | Algorithms | Radar contribution |
+| 2026-12-09 | [A large language model mined database of defect levels in semiconductors](https://arxiv.org/abs/2612.14243) | arXiv:2612.14243 | arXiv | Datasets | Radar contribution |
+| 2026-12-09 | [Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.14588) | arXiv:2612.14588 | arXiv | Algorithms | Radar contribution |
+| 2026-12-09 | [Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys](https://doi.org/10.1038/s41467-026-80769-1) | 10.1038/s41467-026-80769-1 | Nature Communications | Algorithms | Radar contribution |
+| 2026-12-08 | [An agentic CVD platform for human-AI collaborative investigation of 2D material growth](https://arxiv.org/abs/2612.12292) | arXiv:2612.12292 | arXiv | Algorithms | Radar contribution |
+| 2026-12-08 | [GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties](https://arxiv.org/abs/2612.12825) | arXiv:2612.12825 | arXiv | Algorithms | Radar contribution |
+| 2026-12-08 | [Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction](https://arxiv.org/abs/2612.12548) | arXiv:2612.12548 | arXiv | Algorithms | Radar contribution |
+| 2026-12-08 | [Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning](https://arxiv.org/abs/2612.12839) | arXiv:2612.12839 | arXiv | Algorithms | Radar contribution |
+| 2026-12-07 | [Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction](https://arxiv.org/abs/2612.10687) | arXiv:2612.10687 | arXiv | Algorithms | Radar contribution |
+| 2026-12-07 | [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) | arXiv:2612.11173 | arXiv | Algorithms | Radar contribution |
+| 2026-12-07 | [Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals](https://arxiv.org/abs/2612.11853) | arXiv:2612.11853 | arXiv | Algorithms | Radar contribution |
+| 2026-12-07 | [Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework](https://arxiv.org/abs/2612.11138) | arXiv:2612.11138 | arXiv | Algorithms | Radar contribution |
+| 2026-12-04 | [Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential](https://arxiv.org/abs/2612.07458) | arXiv:2612.07458 | arXiv | Algorithms | Radar contribution |
+| 2026-12-04 | [HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier](https://arxiv.org/abs/2612.07616) | arXiv:2612.07616 | arXiv | Algorithms | Radar contribution |
+| 2026-12-04 | [InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421) | arXiv:2612.07421 | arXiv | Toolkits | Radar contribution |
+| 2026-12-04 | [SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design](https://arxiv.org/abs/2612.07165) | arXiv:2612.07165 | arXiv | Algorithms | Radar contribution |
+| 2026-12-03 | [Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.05888) | arXiv:2612.05888 | arXiv | Algorithms | Radar contribution |
+| 2026-12-03 | [Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms](https://arxiv.org/abs/2612.05566) | arXiv:2612.05566 | arXiv | Algorithms | Radar contribution |
+| 2026-12-02 | [MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation](https://arxiv.org/abs/2612.03341) | arXiv:2612.03341 | arXiv | Algorithms | Radar contribution |
+| 2026-12-02 | [Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-$\\Delta$PDFs)](https://arxiv.org/abs/2612.04650) | arXiv:2612.04650 | arXiv | Algorithms | Radar contribution |
+| 2026-12-01 | [Artificial intelligence methods, databases, and future research directions for materials discovery in renewable energy applications](https://doi.org/10.1007/s43939-026-01049-9) | 10.1007/s43939-026-01049-9 | Discover Materials | Surveys | Radar contribution |
+| 2026-12 | [Computational materials science in the age of artificial intelligence: From physics-based computation to autonomous discovery](https://doi.org/10.1016/j.mtphys.2026.102329) | 10.1016/j.mtphys.2026.102329 | Materials Today Physics | Surveys | Radar contribution |
+| 2026-12 | [Data-efficient discovery, manufacture and analysis of sub-millimetre scale lattices with enhanced strength](https://doi.org/10.1016/j.tws.2026.115439) | 10.1016/j.tws.2026.115439 | Thin-Walled Structures | Algorithms | Radar contribution |
 | 2026-11-30 | [A snapshot review on foundation models in materials science: From specialists to reusable priors](https://doi.org/10.1557/s43580-026-01836-9) | 10.1557/s43580-026-01836-9 | MRS Communications | Surveys | Atlas selection |
 | 2026-11-30 | [Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689) | arXiv:2611.40689 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-11-30 | [Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel](https://arxiv.org/abs/2611.41545) | arXiv:2611.41545 | arXiv | Algorithms | arXiv · screened |
@@ -40,6 +110,7 @@
 | 2026-11-22 | [AmorphGen: A Python package for amorphous structure generation with machine-learning and classical interatomic potentials](https://arxiv.org/abs/2611.29539) | arXiv:2611.29539 | arXiv | Algorithms | arXiv · screened |
 | 2026-11-22 | [CLFF: Automated Framework for Concurrent Learning Force Fields and Material Property Calculations](https://arxiv.org/abs/2611.29187) | arXiv:2611.29187 | arXiv | Algorithms | arXiv · screened |
 | 2026-11-22 | [CrysLDM: Latent Diffusion Model for Crystal Material Generation](https://arxiv.org/abs/2611.29675) | arXiv:2611.29675 | arXiv 2026 | Algorithms | Radar collection |
+| 2026-11-22 | [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787) | arXiv:2612.11787 | arXiv | Algorithms | Radar contribution |
 | 2026-11-20 | [E2Former-V3: Atom-Role-Aware Equivariant Interatomic Potentials](https://arxiv.org/abs/2611.27111) | arXiv:2611.27111 | arXiv | Algorithms | arXiv · screened |
 | 2026-11-20 | [MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science](https://arxiv.org/abs/2611.28324) | arXiv:2611.28324 | AI4Mat-NeurIPS 2026 | Algorithms | Radar collection |
 | 2026-11-19 | [Emergent Fatigue Dynamics from Foundational Interatomic Potentials](https://arxiv.org/abs/2611.26533) | arXiv:2611.26533 | arXiv | Algorithms | arXiv · screened |
@@ -116,12 +187,15 @@
 | 2026-10-25 | [MatOS: An Agent Operating System for Materials Research](https://arxiv.org/abs/2610.34203) | arXiv:2610.34203 | arXiv 2026 | Toolkits | Radar collection |
 | 2026-10-25 | [MOFjson: An Explicit Topological Representation of Metal-Organic Frameworks for Language Models](https://arxiv.org/abs/2610.34549) | arXiv:2610.34549 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-10-23 | [Probing the limits of materials design via a comprehensive crystal database of 14.6 million structures with 140 properties](https://arxiv.org/abs/2610.32678) | arXiv:2610.32678 | arXiv 2026 | Datasets | Radar collection |
+| 2026-10-23 | [Reusable density control for inverse materials design with materials language models](https://arxiv.org/abs/2612.25489) | arXiv:2612.25489 | arXiv | Algorithms | Radar contribution |
 | 2026-10-21 | [Conditional latent distillation enables controllable molecular generation in data-limited soft materials](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010751/v1) | 10.26434/chemrxiv.15010751 | ChemRxiv 2026 | Algorithms | Radar collection |
 | 2026-10-21 | [Microstructural Generative Inverse Models for Additive Manufacturing Digital Twins](https://arxiv.org/abs/2610.30404) | arXiv:2610.30404 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-10-21 | [Orbitol: Crystal Generation on Wyckoff Orbits](https://arxiv.org/abs/2610.30086) | arXiv:2610.30086 | arXiv 2026 | Algorithms | Radar collection |
+| 2026-10-20 | [Benchmarking database-grounded language-model agents for atomistic structure identification](https://arxiv.org/abs/2612.25234) | arXiv:2612.25234 | arXiv | Benchmarks | Radar contribution |
 | 2026-10-20 | [CrystalAR: Autoregressive Modeling for Symmetric Crystal Generation](https://arxiv.org/abs/2610.27762) | arXiv:2610.27762 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-10-20 | [RaspAssistant as an Agentic Framework for Automating Adsorption Simulation Research in Porous Materials](https://arxiv.org/abs/2610.27572) | arXiv:2610.27572 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-10-19 | [Point2Acoustic: Efficient Room Acoustic Parameter Estimation from 3D Geometry and Material Properties](https://arxiv.org/abs/2610.27023) | arXiv:2610.27023 | arXiv | Algorithms | arXiv · screened |
+| 2026-10-17 | [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) | arXiv:2612.25217 | arXiv | Algorithms | Radar contribution |
 | 2026-10-17 | [Multi-property Feynman-Kac Steering of Crystal Diffusion Models](https://arxiv.org/abs/2610.24828) | arXiv:2610.24828 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-10-13 | [A quantum-assisted latent surrogate model for Bayesian inversion of heterogeneous material properties on NISQ hardware](https://arxiv.org/abs/2610.18942) | arXiv:2610.18942 | arXiv | Algorithms | arXiv · screened |
 | 2026-10-13 | [Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design](https://arxiv.org/abs/2610.17832) | arXiv:2610.17832 | arXiv 2026 | Algorithms | Radar collection |
@@ -130,6 +204,7 @@
 | 2026-10-10 | [DiffGA: Steering Frozen Diffusion Models for Materials Design via Evolutionary Search](https://arxiv.org/abs/2610.14999) | arXiv:2610.14999 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-10-09 | [Atoms that Matter: Largest Materials Datasets Are 99% Redundant, and Local Chemistry Can Guide the Required 1%](https://arxiv.org/abs/2610.14392) | arXiv:2610.14392 | arXiv | Algorithms | arXiv · screened |
 | 2026-10-09 | [Generative Inverse Design of Solid-State Fluoride-Ion Electrolyte Candidates in Data-Sparse Chemical Space](https://www.researchsquare.com/article/rs-11026639/v1) | — | Research Square 2026 | Algorithms | Radar collection |
+| 2026-10-09 | [M$^3$Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design](https://arxiv.org/abs/2612.23037) | arXiv:2612.23037 | arXiv | Algorithms | Radar contribution |
 | 2026-10-09 | [Necessary conditions for benchmarking next-generation AI in materials discovery](https://arxiv.org/abs/2610.13885) | arXiv:2610.13885 | arXiv 2026 | Benchmarks | Radar collection |
 | 2026-10-08 | [$C\_4$-Equivariant Flow Matching on Anisotropic Power-Diagram Graphs for Microstructure Generation](https://arxiv.org/abs/2610.11549) | arXiv:2610.11549 | NeurIPS 2026 Workshops | Algorithms | Radar collection |
 | 2026-10-08 | [YB\_Mol Studio: an agent-integrated visual editing platform for molecular and materials design](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010106/v1) | 10.26434/chemrxiv.15010106 | ChemRxiv 2026 | Toolkits | Radar collection |
@@ -155,6 +230,7 @@
 | 2026-10 | [Self-driving laboratories for sustainable materials discovery: Autonomous experimentation and AI-driven optimization](https://doi.org/10.1016/j.nxmate.2026.103218) | 10.1016/j.nxmate.2026.103218 | Next Materials | Algorithms | Crossref · screened |
 | 2026-10 | [SLUSCHI-UP: A web infrastructure for SLUSCHI melting-temperature calculations using universal machine-learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2026.115108) | 10.1016/j.commatsci.2026.115108 | Computational Materials Science | Toolkits | Crossref · screened |
 | 2026-09-30 | [CompMat-Bench: Benchmarking AI Agents for Computational Materials Science](https://arxiv.org/abs/2610.00636) | arXiv:2610.00636 | arXiv 2026 | Benchmarks | Radar collection |
+| 2026-09-30 | [Generative design of high-fidelity microstructures using physics-aware machine learning](https://doi.org/10.1038/s41467-026-78118-3) | 10.1038/s41467-026-78118-3 | Nature Communications | Algorithms | Radar contribution |
 | 2026-09-30 | [MatLoom: Layered Text-to-Material Generation in a Compact Program Space](https://arxiv.org/abs/2609.40322) | arXiv:2609.40322 | arXiv | Algorithms | arXiv · screened |
 | 2026-09-30 | [Riemannian Flow Models with Reinforcement Learning for Molecular Crystal Structure Prediction](https://arxiv.org/abs/2609.39773) | arXiv:2609.39773 | AI4Mat-NeurIPS 2026 | Algorithms | Radar collection |
 | 2026-09-29 | [CARAT: Do Materials LLMs Reason or Recite?](https://arxiv.org/abs/2609.38340) | arXiv:2609.38340 | arXiv 2026 | Benchmarks | Radar collection |
@@ -209,6 +285,7 @@
 | 2026-09-01 | [Autonomous discovery of new structure-plausibility laws for explainable and rapid crystal diagnosis and screening](https://arxiv.org/abs/2609.01209) | arXiv:2609.01209 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-09-01 | [Fourier Neural Operators for Composition-Driven Crystal Structure Discovery](https://arxiv.org/abs/2609.00900) | arXiv:2609.00900 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-09 | [Generative Bayesian machine learning framework for inverse alloy designing of lightweight high entropy alloy with target density and experimental validation](https://doi.org/10.1016/j.matdes.2026.116632) | 10.1016/j.matdes.2026.116632 | Materials &amp; Design | Algorithms | Crossref · screened |
+| 2026-09-01 | [MatSciBench: A flexible benchmarking platform for machine learning in condensed matter science](https://doi.org/10.1088/1674-1056/ae88e3) | 10.1088/1674-1056/ae88e3 | Chinese Physics B | Benchmarks | Radar contribution |
 | 2026-09-01 | [Separating perception from reasoning in vision-language models: a model-free render ceiling for crystal structures](https://arxiv.org/abs/2609.00663) | arXiv:2609.00663 | arXiv 2026 | Benchmarks | Radar collection |
 | 2026-09 | [Statistical evaluation of phase fractions in a MoSiBTiC alloy by machine-learning-assisted segmentation of scanning electron microscopy images](https://doi.org/10.1016/j.jmrt.2026.07.282) | 10.1016/j.jmrt.2026.07.282 | Journal of Materials Research and Technology | Algorithms | Crossref · screened |
 | 2026-09-01 | [Text-guided flow matching enables sample-efficient crystal structure generation](https://arxiv.org/abs/2609.01076) | arXiv:2609.01076 | arXiv 2026 | Algorithms | Radar collection |
@@ -232,8 +309,10 @@
 | 2026-08-27 | [Packora: Systematic Design for Generative Molecular Crystal Structure Prediction](https://arxiv.org/abs/2608.26962) | arXiv:2608.26962 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-08-26 | [Bayesian Optimization for Self-Driving Materials Laboratories: From Algorithms to Physics-Informed Workflows](https://arxiv.org/abs/2608.26016) | arXiv:2608.26016 | arXiv | Algorithms | arXiv · screened |
 | 2026-08-26 | [Interpretable physics-informed retrieval-augmented generation language model for end-to-end inorganic crystal synthesis planning](https://arxiv.org/abs/2608.25392) | arXiv:2608.25392 | arXiv 2026 | Algorithms | Radar collection |
+| 2026-08-26 | [Knowledge-informed graph attention networks enable defect-free alloy design for laser additive manufacturing](https://doi.org/10.1038/s41467-026-77119-6) | 10.1038/s41467-026-77119-6 | Nature Communications | Algorithms | Radar contribution |
 | 2026-08-26 | [Rescuable Stagnation: A Diagnostic for Benchmark Suitability in LLM-Guided Materials Optimization](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007890/v1) | 10.26434/chemrxiv.15007890 | ChemRxiv 2026 | Benchmarks | Radar collection |
 | 2026-08-25 | [Machine Learning for Structural Steels: Materials Design, Property Prediction, Durability, and Future Directions](https://doi.org/10.3390/ma19173612) | 10.3390/ma19173612 | Materials | Algorithms | Crossref · screened |
+| 2026-08-22 | [AI‐driven discovery of feasible 3D printing configurations for metal alloys](https://doi.org/10.1002/aaai.70069) | 10.1002/aaai.70069 | AI Magazine | Algorithms | Radar contribution |
 | 2026-08-22 | [Machine Learning‐Triggered Auto‐Discovery and Promotion of Luminescent Materials: From Predictive Modeling to Autonomous Laboratories](https://doi.org/10.1002/adom.202503353) | 10.1002/adom.202503353 | Advanced Optical Materials | Algorithms | Crossref · screened |
 | 2026-08-21 | [Polymer Genome in the Age of Artificial Intelligence](https://arxiv.org/abs/2608.20979) | arXiv:2608.20979 | arXiv 2026 | Surveys | Radar collection |
 | 2026-08-21 | [ReCurveflow: A Flow Matching Framework that Learns Curved Reaction Trajectories to Predict Transition State Geometries](https://arxiv.org/abs/2608.20869) | arXiv:2608.20869 | arXiv 2026 | Algorithms | Radar collection |
@@ -339,6 +418,7 @@
 | 2026-07 | [Glass transition temperature prediction in lignin polyurethanes using machine learning on small experimental dataset](https://doi.org/10.1016/j.matdes.2026.116265) | 10.1016/j.matdes.2026.116265 | Materials &amp; Design | Datasets | Crossref · screened |
 | 2026-06-30 | [Kinetic Monte Carlo-Ising Machine Optimization for Atomistic Inverse Design of Solid Electrolytes](https://arxiv.org/abs/2606.31261) | arXiv:2606.31261 | arXiv | Algorithms | arXiv · screened |
 | 2026-06-29 | [MatMMExtract: An Open-Source Pipeline for Panel-Level Extraction of Grounded Image-Text Pairs from Materials Science Literature](https://arxiv.org/abs/2606.29667) | arXiv:2606.29667 | arXiv 2026 | Datasets; Toolkits | Radar collection |
+| 2026-06-27 | [Machine-learned interatomic potential for large-scale simulations of the CrCoNi medium-entropy alloys](https://doi.org/10.1038/s43246-026-01245-3) | 10.1038/s43246-026-01245-3 | Communications Materials | Algorithms | Radar contribution |
 | 2026-06-26 | [Continuous SUN (stable, unique, and novel) metric for generative modeling of inorganic crystals](https://doi.org/10.1088/2632-2153/ae7d85) | 10.1088/2632-2153/ae7d85 | Machine Learning: Science and Technology 2026 | Benchmarks | Radar collection |
 | 2026-06-26 | [mCGCNN: A Dual-Stream Crystal Graph Convolutional Neural Network for the Efficient Prediction of Magnetic Properties of Crystalline Materials](https://arxiv.org/abs/2606.28458) | arXiv:2606.28458 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-06-20 | [Bridging Phase-Field Model and Deep Learning for Predicting 2D and 3D Microstructure Evolution in Ternary Alloys](https://arxiv.org/abs/2606.22152) | arXiv:2606.22152 | arXiv | Algorithms | arXiv · screened |
@@ -357,6 +437,7 @@
 | 2026-06-02 | [The Open Materials 2024 (OMat24) inorganic materials dataset and models](https://www.nature.com/articles/s43588-026-00996-w) | — | Nature Computational Science 2026 | Datasets | Radar collection |
 | 2026-06 | [Accelerating the design of resorbable magnesium alloys: a machine learning approach to property prediction](https://doi.org/10.1016/j.matdes.2026.116060) | 10.1016/j.matdes.2026.116060 | Materials &amp; Design | Algorithms | Crossref · screened |
 | 2026-06 | [Benchmark of machine learning force fields for silica zeolites](https://doi.org/10.1016/j.micromeso.2026.114157) | 10.1016/j.micromeso.2026.114157 | Microporous and Mesoporous Materials | Benchmarks | Crossref · screened |
+| 2026-06 | [Data-driven approaches for functional ceramics](https://doi.org/10.1016/j.mser.2026.101213) | 10.1016/j.mser.2026.101213 | Materials Science and Engineering: R: Reports | Surveys | Radar contribution |
 | 2026-06-01 | [DPA4: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with EMFA SO(2) Convolution](https://arxiv.org/abs/2606.02419) | arXiv:2606.02419 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-06 | [Inverse design of high-entropy superalloys using machine learning and generative artificial Intelligence](https://doi.org/10.1016/j.matdes.2026.116097) | 10.1016/j.matdes.2026.116097 | Materials &amp; Design | Algorithms | Crossref · screened |
 | 2026-06 | [Machine-learning prediction of tensile strength in friction stir welding of aluminum alloys](https://doi.org/10.1016/j.matlet.2026.140382) | 10.1016/j.matlet.2026.140382 | Materials Letters | Algorithms | Crossref · screened |
@@ -406,6 +487,7 @@
 | 2026-03-22 | [Inverse design of heterodeformations for strain soliton networks in bilayer 2D materials](https://arxiv.org/abs/2603.21446) | arXiv:2603.21446 | arXiv | Algorithms | arXiv · screened |
 | 2026-03-18 | [Benchmarking Cross-Scale Perception Ability of Large Multimodal Models in Material Science](https://arxiv.org/abs/2603.19327) | arXiv:2603.19327 | arXiv | Benchmarks | arXiv · screened |
 | 2026-03-17 | [Accelerating Structure–Property Relationship Discovery with Multimodal Machine Learning and Self-Driving Microscopy](https://doi.org/10.1021/acsnano.6c04715) | 10.1021/acsnano.6c04715 | ACS Nano | Algorithms | Crossref · screened; arXiv · screened |
+| 2026-03-17 | [CLOUD: A Scalable and Physics-Informed Foundation Model for Crystal Representation Learning](https://doi.org/10.1038/s41467-026-70467-3) | 10.1038/s41467-026-70467-3 | Nature Communications | Algorithms | Radar contribution |
 | 2026-03-17 | [Physics-guided diffusion models for inverse design of disordered metamaterials](https://arxiv.org/abs/2603.16209) | arXiv:2603.16209 | arXiv | Algorithms | arXiv · screened |
 | 2026-03-14 | [CrystalDiT: Simple Diffusion Transformers for Crystal Generation](https://ojs.aaai.org/index.php/AAAI/article/view/37121) | — | AAAI 2026 | Algorithms | Radar collection |
 | 2026-03-14 | [Digital Hydrogen Platform (DigHyd): A Rigorously Curated Database for Hydrogen Storage Materials Empowered by AI-Assisted Literature Mining](https://arxiv.org/abs/2603.14139) | arXiv:2603.14139 | arXiv | Datasets | arXiv · screened |
@@ -415,6 +497,7 @@
 | 2026-03-12 | [MaterialFigBENCH: benchmark dataset with figures for evaluating college-level materials science problem-solving abilities of multimodal large language models](https://arxiv.org/abs/2603.11414) | arXiv:2603.11414 | arXiv | Benchmarks | arXiv · screened |
 | 2026-03-12 | [optimade-maker: Automated generation of interoperable materials APIs from static datasets](https://arxiv.org/abs/2603.23536) | arXiv:2603.23536 | arXiv | Algorithms | arXiv · screened |
 | 2026-03-12 | [Unlocking nanoscale microstructural detail in aluminium alloys through differential phase contrast segmentation in STEM](https://arxiv.org/abs/2603.11643) | arXiv:2603.11643 | arXiv | Algorithms | arXiv · screened |
+| 2026-03-03 | [POLYT5: an encoder-decoder foundation chemical language model for generative polymer design](https://doi.org/10.1038/s44387-026-00087-1) | 10.1038/s44387-026-00087-1 | npj Artificial Intelligence | Algorithms | Radar contribution |
 | 2026-03-02 | [MatRIS: Toward Reliable and Efficient Pretrained Machine Learning Interaction Potentials](https://arxiv.org/abs/2603.02002) | arXiv:2603.02002 | arXiv 2026 | Algorithms | Radar collection |
 | 2026-03-02 | [Open Materials Generation with Inference-Time Reinforcement Learning](https://openreview.net/forum?id=82lQk0jw0c) | OpenReview:82lQk0jw0c | AI4Mat-ICLR 2026 Spotlight | Algorithms | Radar collection |
 | 2026-03-02 | [Reasoning-to-Simulation: An Agentic Framework for Discovery of Electrolyte Materials](https://openreview.net/forum?id=MEXl18VhBL) | OpenReview:MEXl18VhBL | AI4Mat-ICLR 2026 | Algorithms | Radar collection |
@@ -534,6 +617,7 @@
 | 2025-08-05 | [The Open DAC 2025 Dataset for Sorbent Discovery in Direct Air Capture](https://arxiv.org/abs/2508.03162) | arXiv:2508.03162 | arXiv 2025 | Datasets | Radar collection |
 | 2025-08-03 | [Deep Learning-Driven Prediction of Microstructure Evolution via Latent Space Interpolation](https://arxiv.org/abs/2508.01822) | arXiv:2508.01822 | arXiv | Algorithms | arXiv · screened |
 | 2025-08 | [Discovery of multi-metal-layered double hydroxides for decontamination of iodate by machine learning-assisted experiments](https://doi.org/10.1016/j.jhazmat.2025.138735) | 10.1016/j.jhazmat.2025.138735 | Journal of Hazardous Materials | Algorithms | Crossref · screened |
+| 2025-08 | [Interpretable machine learning for predicting properties of multi-component oxide glasses and experimental validation](https://doi.org/10.1016/j.ceramint.2025.04.254) | 10.1016/j.ceramint.2025.04.254 | Ceramics International | Algorithms | Radar contribution |
 | 2025-08 | [Machine learning-driven property prediction for materials in data-scarcity scenarios: Ensemble of experts approach](https://doi.org/10.1016/j.commatsci.2025.114092) | 10.1016/j.commatsci.2025.114092 | Computational Materials Science | Algorithms | Crossref · screened |
 | 2025-07-31 | [MS25: Materials Science-Focused Benchmark Data Set for Machine Learning Interatomic Potentials](https://doi.org/10.1021/acs.jcim.5c01262) | 10.1021/acs.jcim.5c01262 | Journal of Chemical Information and Modeling | Benchmarks | Crossref · screened |
 | 2025-07-29 | [Unified machine-learning framework for property prediction and time-evolution simulation of strained alloy microstructure](https://arxiv.org/abs/2507.21760) | arXiv:2507.21760 | arXiv | Algorithms | arXiv · screened |
@@ -576,6 +660,7 @@
 | 2025-04-02 | [Accelerating the discovery of high-performance nonlinear optical materials using active learning and high-throughput screening](https://arxiv.org/abs/2504.01526) | arXiv:2504.01526 | arXiv | Algorithms | arXiv · screened |
 | 2025-03-27 | [Confidence Adjusted Surprise Measure for Active Resourceful Trials (CA-SMART): A Data-driven Active Learning Framework for Accelerating Material Discovery under Resource Constraints](https://arxiv.org/abs/2503.21095) | arXiv:2503.21095 | arXiv | Algorithms | arXiv · screened |
 | 2025-03-26 | [Active Learning of a Neural Network Potential for Large-Scale Atomistic Simulations of Polymer Electrolyte Membranes](https://arxiv.org/abs/2503.20412) | arXiv:2503.20412 | arXiv | Algorithms | arXiv · screened |
+| 2025-03-06 | [A Foundational Potential Energy Surface Dataset for Materials](https://arxiv.org/abs/2503.04070) | arXiv:2503.04070 | arXiv | Datasets | Radar contribution |
 | 2025-03-05 | [All-atom Diffusion Transformers: Unified generative modelling of molecules and materials](https://arxiv.org/abs/2503.03965) | arXiv:2503.03965 | ICML 2025 | Algorithms | Radar collection |
 | 2025-03-03 | [CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning](https://openreview.net/forum?id=RykFbDm5SU) | OpenReview:RykFbDm5SU | AI4Mat-ICLR 2025 Spotlight | Benchmarks | Radar collection |
 | 2025-03-03 | [LeMat-Bulk: aggregating, and de-duplicating quantum chemistry materials databases](https://openreview.net/forum?id=w0AsJpgwKq) | OpenReview:w0AsJpgwKq | AI4Mat-ICLR 2025 | Datasets | Radar collection |
@@ -620,6 +705,7 @@
 | 2024-10-16 | [Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models](https://arxiv.org/abs/2410.12771) | arXiv:2410.12771 | arXiv | Datasets; Algorithms | Atlas selection |
 | 2024-10-10 | [Adaptive AI-Driven Material Synthesis: Towards Autonomous 2D Materials Growth](https://arxiv.org/abs/2410.10885) | arXiv:2410.10885 | arXiv | Algorithms | arXiv · screened |
 | 2024-09-18 | [Accelerating the Training and Improving the Reliability of Machine-Learned Interatomic Potentials for Strongly Anharmonic Materials through Active Learning](https://arxiv.org/abs/2409.11808) | arXiv:2409.11808 | arXiv | Algorithms | arXiv · screened |
+| 2024-09-18 | [Interpretable machine learning for understanding compositional and testing condition effects on refractive index, density, dielectric constant, and loss tangent of inorganic melts and glasses](https://doi.org/10.3389/fmats.2024.1412701) | 10.3389/fmats.2024.1412701 | Frontiers in Materials | Algorithms | Radar contribution |
 | 2024-09-10 | [GenMS: Generative Hierarchical Materials Search](https://arxiv.org/abs/2409.06762) | arXiv:2409.06762 | NeurIPS 2024 | Algorithms | Radar collection |
 | 2024-09 | [Composition-Structure-Property links in rocksalt AgMnGeSbTe high-entropy alloys: Insights from experiments and deep learning potential atomic simulations](https://doi.org/10.1016/j.commatsci.2024.113160) | 10.1016/j.commatsci.2024.113160 | Computational Materials Science | Algorithms | Crossref · screened |
 | 2024-09 | [Performance Comparisons of NequIP and DPMD Machine Learning Interatomic Potentials for Tobermorites](https://doi.org/10.1016/j.commatsci.2024.113212) | 10.1016/j.commatsci.2024.113212 | Computational Materials Science | Algorithms | Crossref · screened |
@@ -719,6 +805,7 @@
 | 2023-04-03 | [Navigating phase diagram complexity to guide robotic inorganic materials synthesis](https://arxiv.org/abs/2304.00743) | arXiv:2304.00743 | arXiv | Algorithms | arXiv · screened |
 | 2023-03-21 | [Modernist Materials Synthesis: Finding Thermodynamic Shortcuts with Hyperdimensional Chemistry](https://arxiv.org/abs/2303.11915) | arXiv:2303.11915 | arXiv | Algorithms | arXiv · screened |
 | 2023-03-10 | [An Ecosystem for Digital Reticular Chemistry](https://doi.org/10.1021/acscentsci.2c01177) | 10.1021/acscentsci.2c01177 | ACS Central Science 2023 | Benchmarks | Radar collection |
+| 2023-03-02 | [Adaptively driven X-ray diffraction guided by machine learning for autonomous phase identification](https://doi.org/10.1038/s41524-023-00984-y) | 10.1038/s41524-023-00984-y | npj Computational Materials | Algorithms | Radar contribution |
 | 2023-02-28 | [CHGNet: Pretrained universal neural network potential for charge-informed atomistic modeling](https://arxiv.org/abs/2302.14231) | arXiv:2302.14231 | arXiv | Algorithms | Atlas selection |
 | 2023-02-17 | [Phase selection in aluminum rare-earth metallic alloys by molecular dynamics simulations using machine learning interatomic potentials](https://doi.org/10.1103/physrevmaterials.7.025601) | 10.1103/physrevmaterials.7.025601 | Physical Review Materials | Algorithms | Crossref · screened |
 | 2023-02-11 | [MatKB: Semantic Search for Polycrystalline Materials Synthesis Procedures](https://arxiv.org/abs/2302.05597) | arXiv:2302.05597 | arXiv | Algorithms | arXiv · screened |
@@ -732,11 +819,14 @@
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
 | 2022-12-10 | [Structured information extraction from complex scientific text with fine-tuned large language models](https://arxiv.org/abs/2212.05238) | arXiv:2212.05238 | arXiv | Algorithms | arXiv · screened |
+| 2022-12-02 | [Recent advances and challenges in experiment-oriented polymer informatics](https://doi.org/10.1038/s41428-022-00734-9) | 10.1038/s41428-022-00734-9 | Polymer Journal | Surveys | Radar contribution |
 | 2022-12 | [Machine learning and materials informatics approaches for predicting transverse mechanical properties of unidirectional CFRP composites with microvoids](https://doi.org/10.1016/j.matdes.2022.111340) | 10.1016/j.matdes.2022.111340 | Materials &amp; Design | Algorithms | Crossref · screened |
 | 2022-11-30 | [Capturing long-range interaction with reciprocal space neural network](https://arxiv.org/abs/2211.16684) | arXiv:2211.16684 | arXiv 2022 | Algorithms | Radar collection |
 | 2022-11-28 | [Resolving the data ambiguity for periodic crystals](https://openreview.net/forum?id=4wrB7Mo9_OQ) | OpenReview:4wrB7Mo9\_OQ | NeurIPS 2022 | Algorithms | Radar collection |
 | 2022-10-31 | [MatKG: The Largest Knowledge Graph in Materials Science -- Entities, Relations, and Link Prediction through Graph Representation Learning](https://arxiv.org/abs/2210.17340) | arXiv:2210.17340 | arXiv | Algorithms | arXiv · screened |
+| 2022-10-22 | [A thermoelectric materials database auto-generated from the scientific literature using ChemDataExtractor](https://doi.org/10.1038/s41597-022-01752-1) | 10.1038/s41597-022-01752-1 | Scientific Data | Datasets | Radar contribution |
 | 2022-10-22 | [PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text](https://arxiv.org/abs/2210.12401) | arXiv:2210.12401 | arXiv | Datasets | arXiv · screened |
+| 2022-10-08 | [A public database of thermoelectric materials and system-identified material representation for data-driven discovery](https://doi.org/10.1038/s41524-022-00897-2) | 10.1038/s41524-022-00897-2 | npj Computational Materials | Datasets | Radar contribution |
 | 2022-09-23 | [Periodic Graph Transformers for Crystal Material Property Prediction](https://arxiv.org/abs/2209.11807) | arXiv:2209.11807 | NeurIPS 2022 | Algorithms | Radar collection |
 | 2022-09-19 | [Microstructure segmentation with deep learning encoders pre-trained on a large microscopy dataset](https://doi.org/10.1038/s41524-022-00878-5) | 10.1038/s41524-022-00878-5 | npj Computational Materials | Algorithms; Datasets | Atlas selection; Crossref · screened |
 | 2022-08-16 | [Quantum Machine Learning for Material Synthesis and Hardware Security](https://arxiv.org/abs/2208.08273) | arXiv:2208.08273 | arXiv | Algorithms | arXiv · screened |
@@ -748,11 +838,13 @@
 | 2022-06-27 | [Material Transformers: Deep Learning Language Models for Generative Materials Design](https://arxiv.org/abs/2206.13578) | arXiv:2206.13578 | Machine Learning: Science and Technology 2023 | Algorithms | Radar collection |
 | 2022-06-15 | [Machine vision for vial positioning detection toward the safe automation of material synthesis](https://arxiv.org/abs/2206.07272) | arXiv:2206.07272 | arXiv | Algorithms | arXiv · screened |
 | 2022-06-11 | [Inverse design with deep generative models: next step in materials discovery](https://academic.oup.com/nsr/article/9/8/nwac111/6605930) | — | National Science Review 2022 | Surveys | Radar collection |
+| 2022-05-04 | [E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials](https://doi.org/10.1038/s41467-022-29939-5) | 10.1038/s41467-022-29939-5 | Nature Communications | Algorithms | Radar contribution |
 | 2022-05 | [Fast characterization framework for creep microstructure of a nickel-based SX superalloy with high-throughput experiments and deep learning methods](https://doi.org/10.1016/j.matchar.2022.111857) | 10.1016/j.matchar.2022.111857 | Materials Characterization | Algorithms | Crossref · screened |
 | 2022-04-25 | [Crystal Transformer: Self-learning neural language model for Generative and Tinkering Design of Materials](https://arxiv.org/abs/2204.11953) | arXiv:2204.11953 | arXiv 2022 | Algorithms | Radar collection |
 | 2022-03-27 | [Physics Guided Deep Learning for Generative Design of Crystal Materials with Symmetry Constraints](https://arxiv.org/abs/2203.14352) | arXiv:2203.14352 | npj Computational Materials 2023 | Algorithms | Radar collection |
 | 2022-03-22 | [Deep Generative Models for Materials Discovery and Machine Learning-Accelerated Innovation](https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2022.865270/full) | 10.3389/fmats.2022.865270/full | Frontiers in Materials 2022 | Surveys | Radar collection |
 | 2022-03 | [Predicting the property contour-map and optimum composition of Cu-Co-Si alloys via machine learning](https://doi.org/10.1016/j.mtcomm.2022.103138) | 10.1016/j.mtcomm.2022.103138 | Materials Today Communications | Algorithms | Crossref · screened |
+| 2022-02-22 | [A self-driving laboratory advances the Pareto front for material properties](https://doi.org/10.1038/s41467-022-28580-6) | 10.1038/s41467-022-28580-6 | Nature Communications | Algorithms | Radar contribution |
 | 2022-02-05 | [A Universal Graph Deep Learning Interatomic Potential for the Periodic Table](https://arxiv.org/abs/2202.02450) | arXiv:2202.02450 | arXiv | Algorithms | Atlas selection |
 | 2022 | [Automated machine learning structure-composition-property relationships of perovskite materials for energy conversion and storage](https://doi.org/10.20517/energymater.2021.10) | 10.20517/energymater.2021.10 | Energy Materials | Algorithms | Crossref · screened |
 | 2022-01 | [Machine learning and materials informatics approaches in the analysis of physical properties of carbon nanotubes: A review](https://doi.org/10.1016/j.commatsci.2021.110939) | 10.1016/j.commatsci.2021.110939 | Computational Materials Science | Surveys | Crossref · screened |
@@ -762,9 +854,12 @@
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
 | 2021-12-21 | [Data-Centric Architecture for Self-Driving Laboratories with Autonomous Discovery of New Nanomaterials](https://doi.org/10.3390/nano12010012) | 10.3390/nano12010012 | Nanomaterials | Algorithms | Crossref · screened |
+| 2021-12-17 | [Autonomous materials synthesis via hierarchical active learning of nonequilibrium phase diagrams](https://doi.org/10.1126/sciadv.abg4930) | 10.1126/sciadv.abg4930 | Science Advances | Algorithms | Radar contribution |
 | 2021-11-21 | [Dataset of Solution-based Inorganic Materials Synthesis Recipes Extracted from the Scientific Literature](https://arxiv.org/abs/2111.10874) | arXiv:2111.10874 | arXiv | Datasets | arXiv · screened |
+| 2021-11-18 | [Benchmarking the performance of Bayesian optimization across multiple experimental materials science domains](https://doi.org/10.1038/s41524-021-00656-9) | 10.1038/s41524-021-00656-9 | npj Computational Materials | Benchmarks | Radar contribution |
 | 2021-11-17 | [Rapid and flexible segmentation of electron microscopy data using few-shot machine learning](https://doi.org/10.1038/s41524-021-00652-z) | 10.1038/s41524-021-00652-z | npj Computational Materials | Algorithms | Crossref · screened |
 | 2021-11-16 | [Molecular dynamics simulation of metallic Al–Ce liquids using a neural network machine learning interatomic potential](https://doi.org/10.1063/5.0066061) | 10.1063/5.0066061 | The Journal of Chemical Physics | Algorithms | Crossref · screened |
+| 2021-10-26 | [Through the eyes of a descriptor: Constructing complete, invertible descriptions of atomic environments](https://doi.org/10.1103/physrevb.104.144110) | 10.1103/physrevb.104.144110 | Physical Review B | Algorithms | Radar contribution |
 | 2021-10-21 | [Crystal Diffusion Variational Autoencoder for Periodic Material Generation](https://arxiv.org/abs/2110.06197) | arXiv:2110.06197 | ICLR 2022 | Algorithms; Datasets | Radar collection |
 | 2021-10-12 | [Experimental investigation and optimization of quality characteristics during friction stir welding of Al- and Zn-based magnesium alloy using artificial intelligence](https://doi.org/10.1177/14644207211044805) | 10.1177/14644207211044805 | Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications | Algorithms | Crossref · screened |
 | 2021-09-30 | [MatSciBERT: A Materials Domain Language Model for Text Mining and Information Extraction](https://arxiv.org/abs/2109.15290) | arXiv:2109.15290 | arXiv | Algorithms | Atlas selection |
@@ -779,6 +874,7 @@
 | 2021-03 | [Dielectric properties of polymer nanocomposite interphases from electrostatic force microscopy using machine learning](https://doi.org/10.1016/j.matchar.2021.110909) | 10.1016/j.matchar.2021.110909 | Materials Characterization | Algorithms | Crossref · screened |
 | 2021-03 | [Text mining of hypereutectic Al-Si alloys literature based on active learning](https://doi.org/10.1016/j.mtcomm.2021.102032) | 10.1016/j.mtcomm.2021.102032 | Materials Today Communications | Algorithms | Crossref · screened |
 | 2021-02-03 | [High-throughput discovery of novel cubic crystal materials using deep generative neural networks](https://arxiv.org/abs/2102.01880) | arXiv:2102.01880 | Advanced Science 2021 | Algorithms | Radar collection |
+| 2021-01-14 | [Learning properties of ordered and disordered materials from multi-fidelity data](https://doi.org/10.1038/s43588-020-00002-x) | 10.1038/s43588-020-00002-x | Nature Computational Science | Algorithms | Radar contribution |
 | 2021-01 | [Comparison of segmentation algorithms for FIB-SEM tomography of porous polymers: Importance of image contrast for machine learning segmentation](https://doi.org/10.1016/j.matchar.2020.110806) | 10.1016/j.matchar.2020.110806 | Materials Characterization | Algorithms | Crossref · screened |
 | 2021 | [Taking materials dynamics to new extremes using machine learning interatomic potentials](https://doi.org/10.20517/jmi.2021.001) | 10.20517/jmi.2021.001 | Journal of Materials Informatics | Algorithms | Crossref · screened |
 
@@ -786,9 +882,12 @@
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2020-12-11 | [Symmetry prediction and knowledge discovery from X-ray diffraction patterns using an interpretable machine learning approach](https://doi.org/10.1038/s41598-020-77474-4) | 10.1038/s41598-020-77474-4 | Scientific Reports | Algorithms | Radar contribution |
+| 2020-11-24 | [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) | 10.1038/s41467-020-19597-w | Nature Communications | Algorithms | Radar contribution |
 | 2020-11-19 | [Development of a general-purpose machine-learning interatomic potential for aluminum by the physically informed neural network method](https://doi.org/10.1103/physrevmaterials.4.113807) | 10.1103/physrevmaterials.4.113807 | Physical Review Materials | Algorithms | Crossref · screened |
 | 2020-11-18 | [Machine Learning-Enabled Uncertainty Quantification for Modeling Structure–Property Linkages for Fatigue Critical Engineering Alloys Using an ICME Workflow](https://doi.org/10.1007/s40192-020-00192-2) | 10.1007/s40192-020-00192-2 | Integrating Materials and Manufacturing Innovation | Algorithms | Crossref · screened |
 | 2020-11-12 | [The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design](https://www.nature.com/articles/s41524-020-00440-1) | — | npj Computational Materials 2020 | Toolkits | Radar collection |
+| 2020-11-06 | [Machine learning property prediction for organic photovoltaic devices](https://doi.org/10.1038/s41524-020-00429-w) | 10.1038/s41524-020-00429-w | npj Computational Materials | Algorithms | Radar contribution |
 | 2020-10-20 | [The Open Catalyst 2020 (OC20) Dataset and Community Challenges](https://arxiv.org/abs/2010.09990) | arXiv:2010.09990 | arXiv | Datasets; Benchmarks | Atlas selection |
 | 2020-09-15 | [Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm](https://www.nature.com/articles/s41524-020-00406-3) | — | npj Computational Materials 2020 | Benchmarks | Radar collection |
 | 2020-09 | [Exploring phononic properties of two-dimensional materials using machine learning interatomic potentials](https://doi.org/10.1016/j.apmt.2020.100685) | 10.1016/j.apmt.2020.100685 | Applied Materials Today | Algorithms | Crossref · screened |
@@ -796,8 +895,10 @@
 | 2020-07-29 | [Understanding important features of deep learning models for segmentation of high-resolution transmission electron microscopy images](https://doi.org/10.1038/s41524-020-00363-x) | 10.1038/s41524-020-00363-x | npj Computational Materials | Algorithms | Crossref · screened |
 | 2020-07-22 | [Constrained crystals deep convolutional generative adversarial network for the inverse design of crystal structures](https://arxiv.org/abs/2007.11228) | arXiv:2007.11228 | npj Computational Materials 2021 | Algorithms | Radar collection |
 | 2020-07-10 | [Generative Adversarial Networks for Crystal Structure Prediction](https://pubs.acs.org/doi/10.1021/acscentsci.0c00426) | 10.1021/acscentsci.0c00426 | ACS Central Science 2020 | Algorithms | Radar collection |
+| 2020-07-08 | [A mobile robotic chemist](https://doi.org/10.1038/s41586-020-2442-2) | 10.1038/s41586-020-2442-2 | Nature | Algorithms | Radar contribution |
 | 2020-06-28 | [Application of variational policy gradient to atomic-scale materials synthesis](https://arxiv.org/abs/2006.15644) | arXiv:2006.15644 | arXiv | Algorithms | arXiv · screened |
 | 2020-06-26 | [Generative adversarial networks (GAN) based efficient sampling of chemical composition space for inverse design of inorganic materials](https://www.nature.com/articles/s41524-020-00352-0) | — | npj Computational Materials 2020 | Algorithms | Radar collection |
+| 2020-06-10 | [Big-Data Science in Porous Materials: Materials Genomics and Machine Learning](https://doi.org/10.1021/acs.chemrev.0c00004) | 10.1021/acs.chemrev.0c00004 | Chemical Reviews | Surveys | Radar contribution |
 | 2020-05-15 | [An invertible crystallographic representation for general inverse design of inorganic crystals with targeted properties](https://arxiv.org/abs/2005.07609) | arXiv:2005.07609 | Matter 2022 | Algorithms | Radar collection |
 | 2020-05-08 | [Optimization of Ferrite Stainless Steel Mechanical Properties Prediction with artificial Intelligence Algorithms](https://doi.org/10.24425/amm.2020.132815) | 10.24425/amm.2020.132815 | Archives of Metallurgy and Materials | Algorithms | Crossref · screened |
 | 2020-05 | [Adaptive characterization of microstructure dataset using a two stage machine learning approach](https://doi.org/10.1016/j.commatsci.2020.109593) | 10.1016/j.commatsci.2020.109593 | Computational Materials Science | Datasets | Crossref · screened |
@@ -806,8 +907,10 @@
 | 2020-03-23 | [Infrared spectroscopy data- and physics-driven machine learning for characterizing surface microstructure of complex materials](https://doi.org/10.1038/s41467-020-15340-7) | 10.1038/s41467-020-15340-7 | Nature Communications | Algorithms | Crossref · screened |
 | 2020-03-13 | [Magnetic and superconducting phase diagrams and transition temperatures predicted using text mining and machine learning](https://doi.org/10.1038/s41524-020-0287-8) | 10.1038/s41524-020-0287-8 | npj Computational Materials | Algorithms | Crossref · screened |
 | 2020-03-10 | [A Study on Establishing a Microstructure-Related Hardness Model with Precipitate Segmentation Using Deep Learning Method](https://doi.org/10.3390/ma13051256) | 10.3390/ma13051256 | Materials | Algorithms | Crossref · screened |
+| 2020-02-19 | [Closed-loop optimization of fast-charging protocols for batteries with machine learning](https://doi.org/10.1038/s41586-020-1994-5) | 10.1038/s41586-020-1994-5 | Nature | Algorithms | Radar contribution |
 | 2020-02 | [Lattice dynamics simulation using machine learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2019.109333) | 10.1016/j.commatsci.2019.109333 | Computational Materials Science | Algorithms | Crossref · screened |
 | 2020-02 | [Tensile property prediction by feature engineering guided machine learning in reduced activation ferritic/martensitic steels](https://doi.org/10.1016/j.jnucmat.2019.151823) | 10.1016/j.jnucmat.2019.151823 | Journal of Nuclear Materials | Algorithms | Crossref · screened |
+| 2020-01-03 | [A deep-learning technique for phase identification in multiphase inorganic compounds using synthetic XRD powder patterns](https://doi.org/10.1038/s41467-019-13749-3) | 10.1038/s41467-019-13749-3 | Nature Communications | Algorithms | Radar contribution |
 | 2020-01-03 | [Inverse design of porous materials using artificial neural networks](https://doi.org/10.1126/sciadv.aax9324) | 10.1126/sciadv.aax9324 | Science Advances | Algorithms | Crossref · screened |
 | 2020 | [Cost-effective materials discovery: Bayesian optimization across multiple information sources](https://doi.org/10.1039/d0mh00062k) | 10.1039/d0mh00062k | Materials Horizons | Algorithms | Crossref · screened |
 | 2020 | [Discovery and design of soft polymeric bio-inspired materials with multiscale simulations and artificial intelligence](https://doi.org/10.1039/d0tb00896f) | 10.1039/d0tb00896f | Journal of Materials Chemistry B | Algorithms | Crossref · screened |
@@ -818,65 +921,107 @@
 | --- | --- | --- | --- | --- | --- |
 | 2019-12-20 | [Attribute driven inverse materials design using deep learning Bayesian framework](https://doi.org/10.1038/s41524-019-0263-3) | 10.1038/s41524-019-0263-3 | npj Computational Materials | Algorithms | Crossref · screened |
 | 2019-11-07 | [Prediction of Cyclic Stress–Strain Property of Steels by Crystal Plasticity Simulations and Machine Learning](https://doi.org/10.3390/ma12223668) | 10.3390/ma12223668 | Materials | Algorithms | Crossref · screened |
+| 2019-11 | [Machine learning–assisted molecular design and efficiency prediction for high-performance organic photovoltaic materials](https://doi.org/10.1126/sciadv.aay4275) | 10.1126/sciadv.aay4275 | Science Advances | Algorithms | Radar contribution |
+| 2019-10-15 | [Text-mined dataset of inorganic materials synthesis recipes](https://doi.org/10.1038/s41597-019-0224-1) | 10.1038/s41597-019-0224-1 | Scientific Data | Datasets | Radar contribution |
 | 2019-09-05 | [Machine Learning Interatomic Potentials as Emerging Tools for Materials Science](https://doi.org/10.1002/adma.201902765) | 10.1002/adma.201902765 | Advanced Materials | Algorithms | Crossref · screened |
+| 2019-09-04 | [Deep Learning for Semantic Segmentation of Defects in Advanced STEM Images of Steels](https://doi.org/10.1038/s41598-019-49105-0) | 10.1038/s41598-019-49105-0 | Scientific Reports | Algorithms | Radar contribution |
 | 2019-08-27 | [A property-oriented design strategy for high performance copper alloys via machine learning](https://doi.org/10.1038/s41524-019-0227-7) | 10.1038/s41524-019-0227-7 | npj Computational Materials | Algorithms | Crossref · screened |
+| 2019-07-31 | [Named Entity Recognition and Normalization Applied to Large-Scale Information Extraction from the Materials Science Literature](https://doi.org/10.1021/acs.jcim.9b00470) | 10.1021/acs.jcim.9b00470 | Journal of Chemical Information and Modeling | Algorithms | Radar contribution |
+| 2019-07-08 | [Semi-supervised machine-learning classification of materials synthesis procedures](https://doi.org/10.1038/s41524-019-0204-1) | 10.1038/s41524-019-0204-1 | npj Computational Materials | Algorithms | Radar contribution |
 | 2019-07-03 | [Unsupervised word embeddings capture latent knowledge from materials science literature](https://doi.org/10.1038/s41586-019-1335-8) | 10.1038/s41586-019-1335-8 | Nature | Algorithms | Atlas selection |
 | 2019-07 | [Thermal conductivity of single-layer MoS2(1−x)Se2x alloys from molecular dynamics simulations with a machine-learning-based interatomic potential](https://doi.org/10.1016/j.commatsci.2019.04.025) | 10.1016/j.commatsci.2019.04.025 | Computational Materials Science | Algorithms | Crossref · screened |
 | 2019-05-15 | [A Review of the Application of Machine Learning and Data Mining Approaches in Continuum Materials Mechanics](https://doi.org/10.3389/fmats.2019.00110) | 10.3389/fmats.2019.00110 | Frontiers in Materials | Surveys | Crossref · screened |
+| 2019-04-10 | [Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals](https://doi.org/10.1021/acs.chemmater.9b01294) | 10.1021/acs.chemmater.9b01294 | Chemistry of Materials | Algorithms | Radar contribution |
+| 2019-03-25 | [Data-driven prediction of battery cycle life before capacity degradation](https://doi.org/10.1038/s41560-019-0356-8) | 10.1038/s41560-019-0356-8 | Nature Energy | Algorithms | Radar contribution |
+| 2019-02 | [High Throughput Quantitative Metallography for Complex Microstructures Using Deep Learning: A Case Study in Ultrahigh Carbon Steel](https://doi.org/10.1017/s1431927618015635) | 10.1017/s1431927618015635 | Microscopy and Microanalysis | Algorithms | Radar contribution |
+| 2019-01-08 | [Atomic cluster expansion for accurate and transferable interatomic potentials](https://doi.org/10.1103/physrevb.99.014104) | 10.1103/physrevb.99.014104 | Physical Review B | Algorithms | Radar contribution |
 | 2019-01 | [Property prediction and properties-to-microstructure inverse analysis of steels by a machine-learning approach](https://doi.org/10.1016/j.msea.2018.12.049) | 10.1016/j.msea.2018.12.049 | Materials Science and Engineering: A | Algorithms | Crossref · screened |
 
 ## 2018
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2018-11-27 | [SchNetPack: A Deep Learning Toolbox For Atomistic Systems](https://doi.org/10.1021/acs.jctc.8b00908) | 10.1021/acs.jctc.8b00908 | Journal of Chemical Theory and Computation | Toolkits | Radar contribution |
+| 2018-09 | [Matminer: An open source toolkit for materials data mining](https://doi.org/10.1016/j.commatsci.2018.05.018) | 10.1016/j.commatsci.2018.05.018 | Computational Materials Science | Toolkits | Radar contribution |
+| 2018-08-07 | [SISSO: A compressed-sensing method for identifying the best low-dimensional descriptor in an immensity of offered candidates](https://doi.org/10.1103/physrevmaterials.2.083802) | 10.1103/physrevmaterials.2.083802 | Physical Review Materials | Algorithms | Radar contribution |
 | 2018-08 | [Automated correlative segmentation of large Transmission X-ray Microscopy (TXM) tomograms using deep learning](https://doi.org/10.1016/j.matchar.2018.05.053) | 10.1016/j.matchar.2018.05.053 | Materials Characterization | Algorithms | Crossref · screened |
+| 2018-07-13 | [Polymer Genome: A Data-Powered Polymer Informatics Platform for Property Predictions](https://doi.org/10.1021/acs.jpcc.8b02913) | 10.1021/acs.jpcc.8b02913 | The Journal of Physical Chemistry C | Toolkits | Radar contribution |
+| 2018-06-28 | [Machine learning modeling of superconducting critical temperature](https://doi.org/10.1038/s41524-018-0085-8) | 10.1038/s41524-018-0085-8 | npj Computational Materials | Algorithms | Radar contribution |
+| 2018-03-29 | [SchNet – A deep learning architecture for molecules and materials](https://doi.org/10.1063/1.5019779) | 10.1063/1.5019779 | The Journal of Chemical Physics | Algorithms | Radar contribution |
+| 2018-02-27 | [Multi-objective Optimization for Materials Discovery via Adaptive Design](https://doi.org/10.1038/s41598-018-21936-3) | 10.1038/s41598-018-21936-3 | Scientific Reports | Algorithms | Radar contribution |
 | 2018 | [Automated calculation of thermal rate coefficients using ring polymer molecular dynamics and machine-learning interatomic potentials with active learning](https://doi.org/10.1039/c8cp06037a) | 10.1039/c8cp06037a | Physical Chemistry Chemical Physics | Algorithms | Crossref · screened |
 
 ## 2017
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2017-12-14 | [Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations](https://doi.org/10.1021/acsnano.7b07504) | 10.1021/acsnano.7b07504 | ACS Nano | Algorithms | Radar contribution |
 | 2017-12-13 | [Machine learning in materials informatics: recent applications and prospects](https://doi.org/10.1038/s41524-017-0056-5) | 10.1038/s41524-017-0056-5 | npj Computational Materials | Algorithms | Crossref · screened |
 | 2017-11-03 | [Conceptual and practical bases for the high accuracy of machine learning interatomic potentials: Application to elemental titanium](https://doi.org/10.1103/physrevmaterials.1.063801) | 10.1103/physrevmaterials.1.063801 | Physical Review Materials | Algorithms | Crossref · screened |
 | 2017-10-27 | [Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties](https://arxiv.org/abs/1710.10324) | arXiv:1710.10324 | arXiv | Algorithms | Atlas selection |
 | 2017-10-19 | [Materials Synthesis Insights from Scientific Literature via Text Extraction and Machine Learning](https://doi.org/10.1021/acs.chemmater.7b03500) | 10.1021/acs.chemmater.7b03500 | Chemistry of Materials | Algorithms | Crossref · screened |
+| 2017-07 | [Exploring the microstructure manifold: Image texture representations applied to ultrahigh carbon steel microstructures](https://doi.org/10.1016/j.actamat.2017.05.014) | 10.1016/j.actamat.2017.05.014 | Acta Materialia | Algorithms | Radar contribution |
+| 2017 | [Holistic computational structure screening of more than 12 000 candidates for solid lithium-ion conductor materials](https://doi.org/10.1039/c6ee02697d) | 10.1039/c6ee02697d | Energy &amp; Environmental Science | Algorithms | Radar contribution |
 
 ## 2016
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2016-10-21 | [Autonomy in materials research: a case study in carbon nanotube growth](https://doi.org/10.1038/npjcompumats.2016.31) | 10.1038/npjcompumats.2016.31 | npj Computational Materials | Algorithms | Radar contribution |
+| 2016-10-04 | [High-Throughput Machine-Learning-Driven Synthesis of Full-Heusler Compounds](https://doi.org/10.1021/acs.chemmater.6b02724) | 10.1021/acs.chemmater.6b02724 | Chemistry of Materials | Algorithms | Radar contribution |
+| 2016-10-03 | [A Statistical Learning Framework for Materials Science: Application to Elastic Moduli of k-nary Inorganic Polycrystalline Compounds](https://doi.org/10.1038/srep34256) | 10.1038/srep34256 | Scientific Reports | Algorithms | Radar contribution |
+| 2016-08-26 | [A general-purpose machine learning framework for predicting properties of inorganic materials](https://doi.org/10.1038/npjcompumats.2016.28) | 10.1038/npjcompumats.2016.28 | npj Computational Materials | Algorithms | Radar contribution |
+| 2016-06-27 | [Theory-Guided Machine Learning in Materials Science](https://doi.org/10.3389/fmats.2016.00028) | 10.3389/fmats.2016.00028 | Frontiers in Materials | Surveys | Radar contribution |
 | 2016-06 | [COMBO: An efficient Bayesian optimization library for materials science](https://doi.org/10.1016/j.md.2016.04.001) | 10.1016/j.md.2016.04.001 | Materials Discovery | Toolkits | Crossref · screened |
+| 2016-04-15 | [Accelerated search for materials with targeted properties by adaptive design](https://doi.org/10.1038/ncomms11241) | 10.1038/ncomms11241 | Nature Communications | Algorithms | Radar contribution |
 | 2016-04-01 | [New opportunities for materials informatics: Resources and data mining techniques for uncovering hidden relationships](https://doi.org/10.1557/jmr.2016.80) | 10.1557/jmr.2016.80 | Journal of Materials Research | Algorithms | Crossref · screened |
+| 2016-02-15 | [Machine Learning Strategy for Accelerated Design of Polymer Dielectrics](https://doi.org/10.1038/srep20952) | 10.1038/srep20952 | Scientific Reports | Algorithms | Radar contribution |
+| 2016-01-21 | [Adaptive Strategies for Materials Design using Uncertainties](https://doi.org/10.1038/srep19660) | 10.1038/srep19660 | Scientific Reports | Algorithms | Radar contribution |
+| 2016-01 | [Data mining our way to the next generation of thermoelectrics](https://doi.org/10.1016/j.scriptamat.2015.04.026) | 10.1016/j.scriptamat.2015.04.026 | Scripta Materialia | Algorithms | Radar contribution |
+| 2016-01 | [Moment Tensor Potentials: A Class of Systematically Improvable Interatomic Potentials](https://doi.org/10.1137/15m1054183) | 10.1137/15m1054183 | Multiscale Modeling &amp; Simulation | Algorithms | Radar contribution |
 
 ## 2015
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2015-12-04 | [Machine learning approaches for elastic localization linkages in high-contrast composite materials](https://doi.org/10.1186/s40192-015-0042-z) | 10.1186/s40192-015-0042-z | Integrating Materials and Manufacturing Innovation | Algorithms | Radar contribution |
+| 2015-12 | [A computer vision approach for automated analysis and classification of microstructural image data](https://doi.org/10.1016/j.commatsci.2015.08.011) | 10.1016/j.commatsci.2015.08.011 | Computational Materials Science | Algorithms | Radar contribution |
 | 2015-07-30 | [Interatomic potentials for ionic systems with density functional accuracy based on charge densities obtained by a neural network](https://doi.org/10.1103/physrevb.92.045131) | 10.1103/physrevb.92.045131 | Physical Review B | Algorithms | Crossref · screened |
+| 2015-03-10 | [Big Data of Materials Science: Critical Role of the Descriptor](https://doi.org/10.1103/physrevlett.114.105503) | 10.1103/physrevlett.114.105503 | Physical Review Letters | Algorithms | Radar contribution |
+| 2015-03 | [Spectral neighbor analysis method for automated generation of quantum-accurate interatomic potentials](https://doi.org/10.1016/j.jcp.2014.12.018) | 10.1016/j.jcp.2014.12.018 | Journal of Computational Physics | Algorithms | Radar contribution |
 
 ## 2014
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2014-09-15 | [On-the-fly machine-learning for high-throughput experiments: search for rare-earth-free permanent magnets](https://doi.org/10.1038/srep06367) | 10.1038/srep06367 | Scientific Reports | Algorithms | Radar contribution |
 | 2014-06 | [Automated Metamaterial Design with Computer Model Emulation and Bayesian Optimization](https://doi.org/10.4028/www.scientific.net/amm.575.201) | 10.4028/www.scientific.net/amm.575.201 | Applied Mechanics and Materials | Algorithms | Crossref · screened |
+| 2014-03-14 | [Combinatorial screening for new materials in unconstrained composition space with machine learning](https://doi.org/10.1103/physrevb.89.094104) | 10.1103/physrevb.89.094104 | Physical Review B | Algorithms | Radar contribution |
 
 ## 2013
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
 | 2013-10 | [Data mining and knowledge discovery in materials science and engineering: A polymer nanocomposites case study](https://doi.org/10.1016/j.aei.2013.08.002) | 10.1016/j.aei.2013.08.002 | Advanced Engineering Informatics | Algorithms | Crossref · screened |
+| 2013-09-30 | [Accelerating materials property predictions using machine learning](https://doi.org/10.1038/srep02810) | 10.1038/srep02810 | Scientific Reports | Algorithms | Radar contribution |
+| 2013-09-28 | [Materials Design and Discovery with High-Throughput Density Functional Theory: The Open Quantum Materials Database (OQMD)](https://doi.org/10.1007/s11837-013-0755-4) | 10.1007/s11837-013-0755-4 | JOM | Datasets | Radar contribution |
+| 2013-07-01 | [Commentary: The Materials Project: A materials genome approach to accelerating materials innovation](https://doi.org/10.1063/1.4812323) | 10.1063/1.4812323 | APL Materials | Datasets | Radar contribution |
+| 2013-05-28 | [On representing chemical environments](https://doi.org/10.1103/physrevb.87.184115) | 10.1103/physrevb.87.184115 | Physical Review B | Algorithms | Radar contribution |
 | 2013-04 | [Optimization of mechanical property and shape recovery behavior of Ti-(∼49 at.%) Ni alloy using artificial neural network and genetic algorithm](https://doi.org/10.1016/j.matdes.2012.10.023) | 10.1016/j.matdes.2012.10.023 | Materials &amp; Design (1980-2015) | Algorithms | Crossref · screened |
 
 ## 2012
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2012-11-29 | [Neural network potentials for metals and oxides – First applications to copper clusters at zinc oxide](https://doi.org/10.1002/pssb.201248370) | 10.1002/pssb.201248370 | physica status solidi (b) | Algorithms | Radar contribution |
 | 2012-11 | [Materials informatics](https://doi.org/10.1016/s1369-7021%2812%2970204-3) | 10.1016/s1369-7021(12)70204-3 | Materials Today | Algorithms | Crossref · screened |
+| 2012-01-24 | [High-dimensional neural network potentials for metal surfaces: A prototype study for copper](https://doi.org/10.1103/physrevb.85.045439) | 10.1103/physrevb.85.045439 | Physical Review B | Algorithms | Radar contribution |
 
 ## 2010
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 2010-05-27 | [Finding Nature’s Missing Ternary Oxide Compounds Using Machine Learning and Density Functional Theory](https://doi.org/10.1021/cm100795d) | 10.1021/cm100795d | Chemistry of Materials | Algorithms | Radar contribution |
 | 2010-04-01 | [Gaussian Approximation Potentials: The Accuracy of Quantum Mechanics, without the Electrons](https://doi.org/10.1103/PhysRevLett.104.136403) | 10.1103/physrevlett.104.136403 | Physical Review Letters | Algorithms | Atlas selection |
 
 ## 2009
@@ -886,6 +1031,7 @@
 | 2009-04-01 | [Invited review: Data mining and informatics for crystal chemistry: Establishing measurement techniques for mapping structure–property relationships](https://doi.org/10.1179/174328409x430483) | 10.1179/174328409x430483 | Materials Science and Technology | Algorithms | Crossref · screened |
 | 2009-04-01 | [Materials informatics](https://doi.org/10.1179/174328409x430456) | 10.1179/174328409x430456 | Materials Science and Technology | Algorithms | Crossref · screened |
 | 2009-03-02 | [Composition–Processing–Property Correlation of Cold-Rolled IF Steel Sheets Using Neural Network](https://doi.org/10.1080/10426910802543947) | 10.1080/10426910802543947 | Materials and Manufacturing Processes | Algorithms | Crossref · screened |
+| 2009-03 | [A simplified fuzzy logic approach for materials selection in mechanical engineering design](https://doi.org/10.1016/j.matdes.2008.05.026) | 10.1016/j.matdes.2008.05.026 | Materials &amp; Design | Algorithms | Radar contribution |
 
 ## 2007
 
@@ -906,11 +1052,30 @@
 | 2005-10 | [Materials informatics](https://doi.org/10.1016/s1369-7021%2805%2971123-8) | 10.1016/s1369-7021(05)71123-8 | Materials Today | Algorithms | Crossref · screened |
 | 2005-06 | [Optimization of the processing parameters during internal oxidation of Cu–Al alloy powders using an artificial neural network](https://doi.org/10.1016/j.matdes.2004.06.002) | 10.1016/j.matdes.2004.06.002 | Materials &amp; Design | Algorithms | Crossref · screened |
 
+## 2004
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 2004-04 | [An improved automated ultrasonic NDE system by wavelet and neuron networks](https://doi.org/10.1016/j.ultras.2004.01.064) | 10.1016/j.ultras.2004.01.064 | Ultrasonics | Algorithms | Radar contribution |
+
 ## 2003
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
 | 2003-09-24 | [Predicting Crystal Structures with Data Mining of Quantum Calculations](https://doi.org/10.1103/PhysRevLett.91.135503) | 10.1103/physrevlett.91.135503 | Physical Review Letters | Algorithms | Atlas selection |
+
+## 2002
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 2002-04 | [Detection of cracks using neural networks and computational mechanics](https://doi.org/10.1016/s0045-7825%2802%2900221-9) | 10.1016/s0045-7825(02)00221-9 | Computer Methods in Applied Mechanics and Engineering | Algorithms | Radar contribution |
+| 2002-03 | [Development of an intelligent system for ultrasonic flaw classification in weldments](https://doi.org/10.1016/s0029-5493%2801%2900495-2) | 10.1016/s0029-5493(01)00495-2 | Nuclear Engineering and Design | Algorithms | Radar contribution |
+
+## 2001
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 2001-12 | [Application of neural networks to laser ultrasonic NDE of bonded structures](https://doi.org/10.1016/s0963-8695%2801%2900015-9) | 10.1016/s0963-8695(01)00015-9 | NDT &amp; E International | Algorithms | Radar contribution |
 
 ## 1999
 
@@ -918,18 +1083,32 @@
 | --- | --- | --- | --- | --- | --- |
 | 1999-10-15 | [Neural Networks in Materials Science](https://doi.org/10.2355/isijinternational.39.966) | 10.2355/isijinternational.39.966 | ISIJ International | Surveys | Atlas selection |
 | 1999-06 | [Applications of genetic algorithms and neural networks to interatomic potentials](https://doi.org/10.1016/s0168-583x%2899%2900057-9) | 10.1016/s0168-583x(99)00057-9 | Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms | Algorithms | Crossref · screened |
+| 1999-03 | [The use of neural networks in ultrasonic flaw detection](https://doi.org/10.1016/s0263-2241%2898%2900075-x) | 10.1016/s0263-2241(98)00075-x | Measurement | Algorithms | Radar contribution |
+| 1999-02 | [An example of the use of neural computing techniques in materials science—the modelling of fatigue thresholds in Ni-base superalloys](https://doi.org/10.1016/s0921-5093%2898%2900957-5) | 10.1016/s0921-5093(98)00957-5 | Materials Science and Engineering: A | Algorithms | Radar contribution |
+| 1999 | [Comparison of Artificial Neural Networks with Gaussian Processes to Model the Yield Strength of Nickel-base Superalloys.](https://doi.org/10.2355/isijinternational.39.1020) | 10.2355/isijinternational.39.1020 | ISIJ International | Algorithms | Radar contribution |
 
 ## 1998
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 1998-12 | [Modeling of strength of high-performance concrete using artificial neural networks](https://doi.org/10.1016/s0008-8846%2898%2900165-3) | 10.1016/s0008-8846(98)00165-3 | Cement and Concrete Research | Algorithms | Radar contribution |
 | 1998-10 | [KDPAG expert system applied to materials design and manufacture](https://doi.org/10.1016/s0952-1976%2898%2900032-3) | 10.1016/s0952-1976(98)00032-3 | Engineering Applications of Artificial Intelligence | Algorithms | Crossref · screened |
+| 1998-09 | [Computational materials design using artificial intelligence methods](https://doi.org/10.1016/s0925-8388%2898%2900606-9) | 10.1016/s0925-8388(98)00606-9 | Journal of Alloys and Compounds | Algorithms | Radar contribution |
 
 ## 1995
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
+| 1995-12-01 | [A Fuzzy Approach to Material Selection in Mechanical Design](https://doi.org/10.1177/1063293x9500300403) | 10.1177/1063293x9500300403 | Concurrent Engineering | Algorithms | Radar contribution |
+| 1995-10 | [HPC Strength Prediction Using Artificial Neural Network](https://doi.org/10.1061/%28asce%290887-3801%281995%299:4%28279%29) | 10.1061/(asce)0887-3801(1995)9:4(279) | Journal of Computing in Civil Engineering | Algorithms | Radar contribution |
 | 1995-10 | [Impact toughness of C–Mn steel arc welds – Bayesian neural network analysis](https://doi.org/10.1179/mst.1995.11.10.1046) | 10.1179/mst.1995.11.10.1046 | Materials Science and Technology | Algorithms | Atlas selection |
+| 1995-05 | [Material classification through neural networks](https://doi.org/10.1016/0041-624x%2894%2900022-h) | 10.1016/0041-624x(94)00022-h | Ultrasonics | Algorithms | Radar contribution |
+
+## 1993
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 1993-06 | [A knowledge base for alloy and process selection for casting](https://doi.org/10.1016/0890-6955%2893%2990048-y) | 10.1016/0890-6955(93)90048-y | International Journal of Machine Tools and Manufacture | Algorithms | Radar contribution |
 
 ## 1992
 
@@ -937,8 +1116,32 @@
 | --- | --- | --- | --- | --- | --- |
 | 1992-07 | [AN ARTIFICIAL INTELLIGENCE-BASED DESIGN TOOL FOR THIN FILM COMPOSITE MATERIALS](https://doi.org/10.1080/08839519208949957) | 10.1080/08839519208949957 | Applied Artificial Intelligence | Algorithms | Crossref · screened |
 
+## 1991
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 1991-06 | [Knowledge-based system for material selection for design with new materials](https://doi.org/10.1016/0950-7051%2891%2990013-r) | 10.1016/0950-7051(91)90013-r | Knowledge-Based Systems | Algorithms | Radar contribution |
+
+## 1990
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 1990-08 | [The architecture of ALADIN: a knowledge-based approach to alloy design](https://doi.org/10.1109/64.58022) | 10.1109/64.58022 | IEEE Expert | Algorithms | Radar contribution |
+
 ## 1988
 
 |Date | Work | Identifier | Venue | Type | Source|
 | --- | --- | --- | --- | --- | --- |
 | 1988-07 | [Planning of expert systems for materials selection](https://doi.org/10.1016/0261-3069%2888%2990031-3) | 10.1016/0261-3069(88)90031-3 | Materials &amp; Design | Algorithms | Atlas selection |
+
+## 1986
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 1986-01 | [Development of ALADIN, an Expert System for Aluminum Alloy Design](https://publications.ri.cmu.edu/development-of-aladin-an-expert-system-for-aluminum-alloy-design) | — | Carnegie Mellon University Robotics Institute technical report | Algorithms | Radar contribution |
+
+## 1975
+
+|Date | Work | Identifier | Venue | Type | Source|
+| --- | --- | --- | --- | --- | --- |
+| 1975 | [Heuristics In The Alloy Designing](https://ijcai.org/proceedings/1975/124) | — | IJCAI | Algorithms | Radar contribution |

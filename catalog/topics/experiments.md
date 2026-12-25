@@ -4,16 +4,30 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-123 works tagged for this research question. Topic tags can overlap.
+151 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | [Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy](https://arxiv.org/abs/2612.38313) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-21 | [Agentic Nanoindentation](https://arxiv.org/abs/2612.35516) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-21 | [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](https://arxiv.org/abs/2612.35441) | arXiv | Datasets; Benchmarks | Radar contribution | — |
+| 2026-12-20 | [auto-MLWFs: an agent skill for automated construction of maximally localized Wannier functions from VASP calculations](https://arxiv.org/abs/2612.32965) | arXiv | Toolkits | Radar contribution | — |
+| 2026-12-18 | [PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields](https://arxiv.org/abs/2612.30066) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-17 | [Qusager, An Agentic Workflow for Coupled Heat and Charge Transport](https://arxiv.org/abs/2612.29606) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](https://arxiv.org/abs/2612.24180) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-12 | [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](https://arxiv.org/abs/2612.19557) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-08 | [An agentic CVD platform for human-AI collaborative investigation of 2D material growth](https://arxiv.org/abs/2612.12292) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-08 | [Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning](https://arxiv.org/abs/2612.12839) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-04 | [SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design](https://arxiv.org/abs/2612.07165) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-02 | [MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation](https://arxiv.org/abs/2612.03341) | arXiv | Algorithms | Radar contribution | [Code](https://github.com/ORNL/matsim-agents) |
+| 2026-12 | [Computational materials science in the age of artificial intelligence: From physics-based computation to autonomous discovery](https://doi.org/10.1016/j.mtphys.2026.102329) | Materials Today Physics | Surveys | Radar contribution | — |
 | 2026-11-30 | [Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/AI4QC/FLEX) · [Platform](https://flex.qcatlab.com/) |
 | 2026-11-30 | [Engineering Self‐Driving Labs for Accelerating Reticular Materials Discovery](https://doi.org/10.1002/adfm.79874) | Advanced Functional Materials | Algorithms | Crossref · screened | — |
 | 2026-11-27 | [El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes](https://arxiv.org/abs/2611.37922) | arXiv 2026 | Algorithms | Radar collection | [Interactive atlas](https://igustin-nv.github.io/molecular-qubit-atlas/) |
 | 2026-11-26 | [Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra](https://arxiv.org/abs/2611.36367) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-11-24 | [KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents](https://arxiv.org/abs/2612.00034) | arXiv 2026 | Toolkits | Radar collection | [KiriSMILES](https://github.com/phanakata/kirismiles) |
 | 2026-11-22 | [AgenticMM: A Material-Centered Multi-Agent Architecture for Scalable First-Principles Materials Modeling](https://arxiv.org/abs/2611.29248) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/zy75-prog/AgenticMM) |
+| 2026-11-22 | [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787) | arXiv | Algorithms | Radar contribution | — |
 | 2026-11-20 | [MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science](https://arxiv.org/abs/2611.28324) | AI4Mat-NeurIPS 2026 | Algorithms | Radar collection | [Code](https://github.com/PrentisAI/pippin) |
 | 2026-11-19 | [Fully Automated Discovery of Phase Diagrams Using Agentic Large Language Models](https://arxiv.org/abs/2611.26749) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-11-18 | [A cold-start self-evolving multi-agent intelligence for closed-loop prediction from materials synthesis to performance](https://www.researchsquare.com/article/rs-11771581/v1) | Research Square 2026 | Algorithms | Radar collection | — |
@@ -31,7 +45,9 @@
 | 2026-10-25 | [From Autonomous Knowledge Generation to Generalizable Property Prediction: A Precision-First Pipeline for Electro-Optic Materials Discovery](https://arxiv.org/abs/2610.34628) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-10-25 | [MatOS: An Agent Operating System for Materials Research](https://arxiv.org/abs/2610.34203) | arXiv 2026 | Toolkits | Radar collection | [MatOS](https://github.com/DingyangLyu/MatOS) |
 | 2026-10-20 | [RaspAssistant as an Agentic Framework for Automating Adsorption Simulation Research in Porous Materials](https://arxiv.org/abs/2610.27572) | arXiv 2026 | Algorithms | Radar collection | [Supporting data](https://doi.org/10.5281/zenodo.23462699) |
+| 2026-10-17 | [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217) | arXiv | Algorithms | Radar contribution | — |
 | 2026-10-13 | [Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design](https://arxiv.org/abs/2610.17832) | arXiv 2026 | Algorithms | Radar collection | — |
+| 2026-10-09 | [M$^3$Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design](https://arxiv.org/abs/2612.23037) | arXiv | Algorithms | Radar contribution | — |
 | 2026-10-08 | [YB\_Mol Studio: an agent-integrated visual editing platform for molecular and materials design](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010106/v1) | ChemRxiv 2026 | Toolkits | Radar collection | [Windows preview](https://github.com/yanbo-mol/YB_Mol_agent/releases) |
 | 2026-10-04 | [Phenomenon-first problem formulation with language models in metal-organic frameworks](https://arxiv.org/abs/2610.04866) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-10-02 | [Agentic Resource Allocation for Batch Multi-Objective Bayesian Optimization in Autonomous Materials Discovery](https://arxiv.org/abs/2610.04134) | arXiv | Algorithms | arXiv · screened | — |
@@ -111,6 +127,7 @@
 | 2025-09-29 | [Steering an Active Learning Workflow Towards Novel Materials Discovery via Queue Prioritization](https://arxiv.org/abs/2509.25538) | arXiv | Algorithms | arXiv · screened | — |
 | 2025-08-18 | ["DIVE" into Hydrogen Storage Materials Discovery with AI Agents](https://arxiv.org/abs/2508.13251) | arXiv 2025 | Algorithms | Radar collection | — |
 | 2025-08 | [Discovery of multi-metal-layered double hydroxides for decontamination of iodate by machine learning-assisted experiments](https://doi.org/10.1016/j.jhazmat.2025.138735) | Journal of Hazardous Materials | Algorithms | Crossref · screened | — |
+| 2025-08 | [Interpretable machine learning for predicting properties of multi-component oxide glasses and experimental validation](https://doi.org/10.1016/j.ceramint.2025.04.254) | Ceramics International | Algorithms | Radar contribution | — |
 | 2025-07-27 | [SciToolAgent: A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration](https://arxiv.org/abs/2507.20280) | arXiv | Algorithms | arXiv · screened | — |
 | 2025-07-01 | [Autonomous fabrication of tailored defect structures in 2D materials using machine learning-enabled scanning transmission electron microscopy](https://doi.org/10.1038/s41524-026-02025-w) | npj Computational Materials | Algorithms | Crossref · screened; arXiv · screened | — |
 | 2025-05-21 | [Multicrossmodal Automated Agent for Integrating Diverse Materials Science Data](https://arxiv.org/abs/2505.15132) | arXiv 2025 | Algorithms | Radar collection | [GitHub](https://github.com/adibgpt/Multicrossmodal-Autonomous-Materials-Science-Agent) |
@@ -127,7 +144,18 @@
 | 2024 | [PANDA: a self-driving lab for studying electrodeposited polymer films](https://doi.org/10.1039/d4mh00797b) | Materials Horizons | Algorithms | Crossref · screened | — |
 | 2024 | [Recent Advances in Machine Learning-Accelerated Materials Discovery — From Descriptors to Autonomous Experiments](https://doi.org/10.68159/e225827767) | Journal of Artificial Intelligence for Materials Science | Algorithms | Crossref · screened | — |
 | 2023-11-29 | [An autonomous laboratory for the accelerated synthesis of inorganic materials](https://doi.org/10.1038/s41586-023-06734-w) | Nature | Algorithms | Atlas selection | — |
+| 2023-03-02 | [Adaptively driven X-ray diffraction guided by machine learning for autonomous phase identification](https://doi.org/10.1038/s41524-023-00984-y) | npj Computational Materials | Algorithms | Radar contribution | — |
+| 2022-12-02 | [Recent advances and challenges in experiment-oriented polymer informatics](https://doi.org/10.1038/s41428-022-00734-9) | Polymer Journal | Surveys | Radar contribution | — |
 | 2022-05 | [Fast characterization framework for creep microstructure of a nickel-based SX superalloy with high-throughput experiments and deep learning methods](https://doi.org/10.1016/j.matchar.2022.111857) | Materials Characterization | Algorithms | Crossref · screened | — |
+| 2022-02-22 | [A self-driving laboratory advances the Pareto front for material properties](https://doi.org/10.1038/s41467-022-28580-6) | Nature Communications | Algorithms | Radar contribution | — |
 | 2021-12-21 | [Data-Centric Architecture for Self-Driving Laboratories with Autonomous Discovery of New Nanomaterials](https://doi.org/10.3390/nano12010012) | Nanomaterials | Algorithms | Crossref · screened | — |
+| 2021-12-17 | [Autonomous materials synthesis via hierarchical active learning of nonequilibrium phase diagrams](https://doi.org/10.1126/sciadv.abg4930) | Science Advances | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/2101.07385) |
+| 2021-11-18 | [Benchmarking the performance of Bayesian optimization across multiple experimental materials science domains](https://doi.org/10.1038/s41524-021-00656-9) | npj Computational Materials | Benchmarks | Radar contribution | — |
 | 2021-10-12 | [Experimental investigation and optimization of quality characteristics during friction stir welding of Al- and Zn-based magnesium alloy using artificial intelligence](https://doi.org/10.1177/14644207211044805) | Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications | Algorithms | Crossref · screened | — |
+| 2020-11-24 | [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) | Nature Communications | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/2006.06141) |
 | 2020-11-18 | [Machine Learning-Enabled Uncertainty Quantification for Modeling Structure–Property Linkages for Fatigue Critical Engineering Alloys Using an ICME Workflow](https://doi.org/10.1007/s40192-020-00192-2) | Integrating Materials and Manufacturing Innovation | Algorithms | Crossref · screened | — |
+| 2020-07-08 | [A mobile robotic chemist](https://doi.org/10.1038/s41586-020-2442-2) | Nature | Algorithms | Radar contribution | — |
+| 2020-02-19 | [Closed-loop optimization of fast-charging protocols for batteries with machine learning](https://doi.org/10.1038/s41586-020-1994-5) | Nature | Algorithms | Radar contribution | — |
+| 2016-10-21 | [Autonomy in materials research: a case study in carbon nanotube growth](https://doi.org/10.1038/npjcompumats.2016.31) | npj Computational Materials | Algorithms | Radar contribution | — |
+| 2016-04-15 | [Accelerated search for materials with targeted properties by adaptive design](https://doi.org/10.1038/ncomms11241) | Nature Communications | Algorithms | Radar contribution | — |
+| 2014-09-15 | [On-the-fly machine-learning for high-throughput experiments: search for rare-earth-free permanent magnets](https://doi.org/10.1038/srep06367) | Scientific Reports | Algorithms | Radar contribution | — |

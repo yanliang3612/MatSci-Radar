@@ -4,10 +4,13 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-54 works tagged for this research question. Topic tags can overlap.
+69 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](https://arxiv.org/abs/2612.27911) | arXiv | Surveys | Radar contribution | — |
+| 2026-12-14 | [A Literature-Derived, Process-Resolved Dataset of Steel Mechanical Properties with per-Value Provenance](https://arxiv.org/abs/2612.21805) | arXiv | Datasets | Radar contribution | — |
+| 2026-12-09 | [A large language model mined database of defect levels in semiconductors](https://arxiv.org/abs/2612.14243) | arXiv | Datasets | Radar contribution | — |
 | 2026-11-30 | [A snapshot review on foundation models in materials science: From specialists to reusable priors](https://doi.org/10.1557/s43580-026-01836-9) | MRS Communications | Surveys | Atlas selection | — |
 | 2026-11-03 | [RAHC: Rule-Augmented Hyper-Relational Knowledge Graph Completion for Materials Synthesis](https://arxiv.org/abs/2611.04809) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-10-07 | [Automatically Building and Updating a Knowledge Graph of MLIP Models](https://arxiv.org/abs/2610.09644) | arXiv | Algorithms | arXiv · screened | — |
@@ -45,12 +48,18 @@
 | 2022-12-10 | [Structured information extraction from complex scientific text with fine-tuned large language models](https://arxiv.org/abs/2212.05238) | arXiv | Algorithms | arXiv · screened | — |
 | 2022-12 | [Machine learning and materials informatics approaches for predicting transverse mechanical properties of unidirectional CFRP composites with microvoids](https://doi.org/10.1016/j.matdes.2022.111340) | Materials &amp; Design | Algorithms | Crossref · screened | — |
 | 2022-10-31 | [MatKG: The Largest Knowledge Graph in Materials Science -- Entities, Relations, and Link Prediction through Graph Representation Learning](https://arxiv.org/abs/2210.17340) | arXiv | Algorithms | arXiv · screened | — |
+| 2022-10-22 | [A thermoelectric materials database auto-generated from the scientific literature using ChemDataExtractor](https://doi.org/10.1038/s41597-022-01752-1) | Scientific Data | Datasets | Radar contribution | — |
+| 2022-10-08 | [A public database of thermoelectric materials and system-identified material representation for data-driven discovery](https://doi.org/10.1038/s41524-022-00897-2) | npj Computational Materials | Datasets | Radar contribution | — |
 | 2022-01 | [Machine learning and materials informatics approaches in the analysis of physical properties of carbon nanotubes: A review](https://doi.org/10.1016/j.commatsci.2021.110939) | Computational Materials Science | Surveys | Crossref · screened | — |
 | 2021-09-30 | [MatSciBERT: A Materials Domain Language Model for Text Mining and Information Extraction](https://arxiv.org/abs/2109.15290) | arXiv | Algorithms | Atlas selection | [Journal version](https://doi.org/10.1038/s41524-022-00784-w) · [Official MatSciBERT code](https://github.com/M3RG-IITD/MatSciBERT) |
 | 2021-03 | [Text mining of hypereutectic Al-Si alloys literature based on active learning](https://doi.org/10.1016/j.mtcomm.2021.102032) | Materials Today Communications | Algorithms | Crossref · screened | — |
 | 2020-03-13 | [Magnetic and superconducting phase diagrams and transition temperatures predicted using text mining and machine learning](https://doi.org/10.1038/s41524-020-0287-8) | npj Computational Materials | Algorithms | Crossref · screened | — |
+| 2019-10-15 | [Text-mined dataset of inorganic materials synthesis recipes](https://doi.org/10.1038/s41597-019-0224-1) | Scientific Data | Datasets | Radar contribution | — |
+| 2019-07-31 | [Named Entity Recognition and Normalization Applied to Large-Scale Information Extraction from the Materials Science Literature](https://doi.org/10.1021/acs.jcim.9b00470) | Journal of Chemical Information and Modeling | Algorithms | Radar contribution | — |
+| 2019-07-08 | [Semi-supervised machine-learning classification of materials synthesis procedures](https://doi.org/10.1038/s41524-019-0204-1) | npj Computational Materials | Algorithms | Radar contribution | — |
 | 2019-07-03 | [Unsupervised word embeddings capture latent knowledge from materials science literature](https://doi.org/10.1038/s41586-019-1335-8) | Nature | Algorithms | Atlas selection | — |
 | 2019-05-15 | [A Review of the Application of Machine Learning and Data Mining Approaches in Continuum Materials Mechanics](https://doi.org/10.3389/fmats.2019.00110) | Frontiers in Materials | Surveys | Crossref · screened | — |
+| 2018-09 | [Matminer: An open source toolkit for materials data mining](https://doi.org/10.1016/j.commatsci.2018.05.018) | Computational Materials Science | Toolkits | Radar contribution | [Code](https://github.com/hackingmaterials/matminer) · [Project Page](https://hackingmaterials.lbl.gov/matminer/index.html) |
 | 2017-12-13 | [Machine learning in materials informatics: recent applications and prospects](https://doi.org/10.1038/s41524-017-0056-5) | npj Computational Materials | Algorithms | Crossref · screened | — |
 | 2017-10-19 | [Materials Synthesis Insights from Scientific Literature via Text Extraction and Machine Learning](https://doi.org/10.1021/acs.chemmater.7b03500) | Chemistry of Materials | Algorithms | Crossref · screened | — |
 | 2016-04-01 | [New opportunities for materials informatics: Resources and data mining techniques for uncovering hidden relationships](https://doi.org/10.1557/jmr.2016.80) | Journal of Materials Research | Algorithms | Crossref · screened | — |
@@ -58,7 +67,13 @@
 | 2012-11 | [Materials informatics](https://doi.org/10.1016/s1369-7021%2812%2970204-3) | Materials Today | Algorithms | Crossref · screened | — |
 | 2009-04-01 | [Invited review: Data mining and informatics for crystal chemistry: Establishing measurement techniques for mapping structure–property relationships](https://doi.org/10.1179/174328409x430483) | Materials Science and Technology | Algorithms | Crossref · screened | — |
 | 2009-04-01 | [Materials informatics](https://doi.org/10.1179/174328409x430456) | Materials Science and Technology | Algorithms | Crossref · screened | — |
+| 2009-03 | [A simplified fuzzy logic approach for materials selection in mechanical engineering design](https://doi.org/10.1016/j.matdes.2008.05.026) | Materials &amp; Design | Algorithms | Radar contribution | — |
 | 2005-10 | [Materials informatics](https://doi.org/10.1016/s1369-7021%2805%2971123-8) | Materials Today | Algorithms | Crossref · screened | — |
 | 2003-09-24 | [Predicting Crystal Structures with Data Mining of Quantum Calculations](https://doi.org/10.1103/PhysRevLett.91.135503) | Physical Review Letters | Algorithms | Atlas selection | — |
 | 1999-10-15 | [Neural Networks in Materials Science](https://doi.org/10.2355/isijinternational.39.966) | ISIJ International | Surveys | Atlas selection | — |
+| 1995-12-01 | [A Fuzzy Approach to Material Selection in Mechanical Design](https://doi.org/10.1177/1063293x9500300403) | Concurrent Engineering | Algorithms | Radar contribution | — |
+| 1991-06 | [Knowledge-based system for material selection for design with new materials](https://doi.org/10.1016/0950-7051%2891%2990013-r) | Knowledge-Based Systems | Algorithms | Radar contribution | — |
+| 1990-08 | [The architecture of ALADIN: a knowledge-based approach to alloy design](https://doi.org/10.1109/64.58022) | IEEE Expert | Algorithms | Radar contribution | — |
 | 1988-07 | [Planning of expert systems for materials selection](https://doi.org/10.1016/0261-3069%2888%2990031-3) | Materials &amp; Design | Algorithms | Atlas selection | — |
+| 1986-01 | [Development of ALADIN, an Expert System for Aluminum Alloy Design](https://publications.ri.cmu.edu/development-of-aladin-an-expert-system-for-aluminum-alloy-design) | Carnegie Mellon University Robotics Institute technical report | Algorithms | Radar contribution | — |
+| 1975 | [Heuristics In The Alloy Designing](https://ijcai.org/proceedings/1975/124) | IJCAI | Algorithms | Radar contribution | — |

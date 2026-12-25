@@ -4,10 +4,20 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-100 works tagged for this research question. Topic tags can overlap.
+119 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | [Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields](https://arxiv.org/abs/2612.37931) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-17 | [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](https://arxiv.org/abs/2612.27911) | arXiv | Surveys | Radar contribution | — |
+| 2026-12-15 | [Revisiting delta-learning for reliable adaptation of universal interatomic potentials](https://arxiv.org/abs/2612.23782) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-14 | [CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://arxiv.org/abs/2612.22296) | arXiv | Benchmarks | Radar contribution | — |
+| 2026-12-12 | [Benchmarking Charge-Aware Neuroevolution Potentials for Reactive Molecular Dynamics at Graphite-Electrolyte Interfaces](https://arxiv.org/abs/2612.20012) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier](https://arxiv.org/abs/2612.16718) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics](https://arxiv.org/abs/2612.17754) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](https://arxiv.org/abs/2612.17756) | arXiv | Benchmarks | Radar contribution | [Data](https://huggingface.co/datasets/kookil/spectranet) |
+| 2026-12-10 | [TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials](https://arxiv.org/abs/2612.15932) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-04 | [HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier](https://arxiv.org/abs/2612.07616) | arXiv | Algorithms | Radar contribution | [Code](https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff) |
 | 2026-11-30 | [A snapshot review on foundation models in materials science: From specialists to reusable priors](https://doi.org/10.1557/s43580-026-01836-9) | MRS Communications | Surveys | Atlas selection | — |
 | 2026-11-30 | [MatCalc: A Workflow Harness for Materials Property Calculation and Benchmarking](https://arxiv.org/abs/2611.40407) | arXiv | Toolkits; Benchmarks | arXiv · screened | — |
 | 2026-11-17 | [What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses](https://arxiv.org/abs/2611.22623) | AI4Mat-NeurIPS 2026 | Benchmarks | Radar collection | — |
@@ -21,6 +31,7 @@
 | 2026-11-02 | [Quantifying out-of-distribution data severity with Wasserstein distances: benchmarking large language models for alloy property prediction](https://arxiv.org/abs/2611.03767) | arXiv | Benchmarks | arXiv · screened | — |
 | 2026-10-30 | [FrontierMat: Benchmarking Language Models at the Frontier of Materials R&amp;D](https://arxiv.org/abs/2610.41162) | arXiv 2026 | Benchmarks | Radar collection | — |
 | 2026-10-28 | [Crystoria: A Large-Scale Crystal Dataset Linking Thermodynamic and Dynamical Stability for Materials AI](https://arxiv.org/abs/2610.38195) | arXiv | Datasets | arXiv · screened | — |
+| 2026-10-20 | [Benchmarking database-grounded language-model agents for atomistic structure identification](https://arxiv.org/abs/2612.25234) | arXiv | Benchmarks | Radar contribution | — |
 | 2026-10-20 | [CrystalAR: Autoregressive Modeling for Symmetric Crystal Generation](https://arxiv.org/abs/2610.27762) | arXiv 2026 | Algorithms | Radar collection | [Project](https://crssbl.github.io/Project-CrystalAR/) |
 | 2026-10-12 | [PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?](https://arxiv.org/abs/2610.16480) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/dongyeop3813/PXRD-Bench) |
 | 2026-10-09 | [Atoms that Matter: Largest Materials Datasets Are 99% Redundant, and Local Chemistry Can Guide the Required 1%](https://arxiv.org/abs/2610.14392) | arXiv | Algorithms | arXiv · screened | — |
@@ -36,6 +47,7 @@
 | 2026-09-22 | [An open benchmark for machine learning-based polymer property prediction](https://arxiv.org/abs/2609.27036) | arXiv | Benchmarks | arXiv · screened | — |
 | 2026-09-22 | [Deep Generative Crystal Structure Prediction: A Benchmark Study and a Controlled Test of Prototype Dependence](https://arxiv.org/abs/2609.26502) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/usccolumbia/benchmark_deep_csp) |
 | 2026-09-02 | [Null-Corrected Conditional Coverage in Materials Property Prediction: A Five-Dataset Replication](https://arxiv.org/abs/2611.14521) | arXiv | Algorithms | arXiv · screened | — |
+| 2026-09-01 | [MatSciBench: A flexible benchmarking platform for machine learning in condensed matter science](https://doi.org/10.1088/1674-1056/ae88e3) | Chinese Physics B | Benchmarks | Radar contribution | — |
 | 2026-09-01 | [Separating perception from reasoning in vision-language models: a model-free render ceiling for crystal structures](https://arxiv.org/abs/2609.00663) | arXiv 2026 | Benchmarks | Radar collection | [Code &amp; data](https://github.com/KurbanIntelligenceLab/render-ceiling) |
 | 2026-09 | [Statistical evaluation of phase fractions in a MoSiBTiC alloy by machine-learning-assisted segmentation of scanning electron microscopy images](https://doi.org/10.1016/j.jmrt.2026.07.282) | Journal of Materials Research and Technology | Algorithms | Crossref · screened | — |
 | 2026-08-30 | [AutoXRD: Autonomous LLM Agents and Comprehensive Evaluation for Powder Diffraction Analysis](https://arxiv.org/abs/2609.00070) | arXiv 2026 | Benchmarks | Radar collection | — |
@@ -92,6 +104,7 @@
 | 2025-06-23 | [A framework to evaluate machine learning crystal stability predictions](https://www.nature.com/articles/s42256-025-01055-1) | Nature Machine Intelligence 2025 | Benchmarks | Radar collection | [Matbench Discovery](https://github.com/janosh/matbench-discovery) · [Leaderboard](https://matbench-discovery.materialsproject.org/) |
 | 2025-05-05 | [CHIPS-FF: Evaluating Universal Machine Learning Force Fields for Material Properties](https://pubs.acs.org/doi/10.1021/acsmaterialslett.5c00093) | ACS Materials Letters 2025 | Benchmarks | Radar collection | [GitHub](https://github.com/usnistgov/chipsff) · [Leaderboard](https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/) |
 | 2025-05-01 | [Wyckoff Transformer: Generation of Symmetric Crystals](https://openreview.net/forum?id=eFHfRQRjJo) | ICML 2025 | Algorithms | Radar collection | [GitHub](https://github.com/SymmetryAdvantage/WyckoffTransformer) |
+| 2025-03-06 | [A Foundational Potential Energy Surface Dataset for Materials](https://arxiv.org/abs/2503.04070) | arXiv | Datasets | Radar contribution | [Code](https://github.com/materialyzeai/matpes) · [Data](https://huggingface.co/datasets/materialyze/matpes) |
 | 2025-03-03 | [CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning](https://openreview.net/forum?id=RykFbDm5SU) | AI4Mat-ICLR 2025 Spotlight | Benchmarks | Radar collection | [GitHub](https://github.com/chandar-lab/crystal-gym) |
 | 2024-12-13 | [Benchmarking large language models for materials synthesis: the case of atomic layer deposition](https://arxiv.org/abs/2412.10477) | arXiv | Benchmarks | arXiv · screened | — |
 | 2024-10-31 | [LLM4Mat-Bench: Benchmarking Large Language Models for Materials Property Prediction](https://arxiv.org/abs/2411.00177) | Machine Learning: Science and Technology 2025 | Benchmarks | Radar collection | [GitHub](https://github.com/vertaix/LLM4Mat-Bench) |
@@ -106,5 +119,11 @@
 | 2023-08-28 | [Matbench Discovery -- A framework to evaluate machine learning crystal stability predictions](https://arxiv.org/abs/2308.14920) | arXiv | Benchmarks | Atlas selection | [Journal version](https://doi.org/10.1038/s42256-025-01055-1) · [Matbench Discovery code](https://github.com/janosh/matbench-discovery) · [Matbench Discovery project site](https://matbench-discovery.materialsproject.org/) |
 | 2023-06-14 | [M²Hub: Unlocking the Potential of Machine Learning for Materials Discovery](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f43380ca3f86cd989f3269583c3c8b55-Abstract-Datasets_and_Benchmarks.html) | NeurIPS 2023 Datasets &amp; Benchmarks | Benchmarks; Toolkits | Radar collection | [M²Hub](https://github.com/yuanqidu/M2Hub) |
 | 2023-03-10 | [An Ecosystem for Digital Reticular Chemistry](https://doi.org/10.1021/acscentsci.2c01177) | ACS Central Science 2023 | Benchmarks | Radar collection | [MOFBench](https://github.com/lamalab-org/mofdscribe) · [Docs](https://mofdscribe.readthedocs.io/en/latest/api/bench.html) |
+| 2021-11-18 | [Benchmarking the performance of Bayesian optimization across multiple experimental materials science domains](https://doi.org/10.1038/s41524-021-00656-9) | npj Computational Materials | Benchmarks | Radar contribution | — |
+| 2021-10-26 | [Through the eyes of a descriptor: Constructing complete, invertible descriptions of atomic environments](https://doi.org/10.1103/physrevb.104.144110) | Physical Review B | Algorithms | Radar contribution | — |
 | 2020-10-20 | [The Open Catalyst 2020 (OC20) Dataset and Community Challenges](https://arxiv.org/abs/2010.09990) | arXiv | Datasets; Benchmarks | Atlas selection | — |
 | 2020-09-15 | [Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm](https://www.nature.com/articles/s41524-020-00406-3) | npj Computational Materials 2020 | Benchmarks | Radar collection | [GitHub](https://github.com/materialsproject/matbench) · [Leaderboard](https://matbench.materialsproject.org/) · [Matbench preprint](https://arxiv.org/abs/2005.00707) |
+| 2018-02-27 | [Multi-objective Optimization for Materials Discovery via Adaptive Design](https://doi.org/10.1038/s41598-018-21936-3) | Scientific Reports | Algorithms | Radar contribution | — |
+| 2016-01-21 | [Adaptive Strategies for Materials Design using Uncertainties](https://doi.org/10.1038/srep19660) | Scientific Reports | Algorithms | Radar contribution | — |
+| 2013-05-28 | [On representing chemical environments](https://doi.org/10.1103/physrevb.87.184115) | Physical Review B | Algorithms | Radar contribution | — |
+| 1999 | [Comparison of Artificial Neural Networks with Gaussian Processes to Model the Yield Strength of Nickel-base Superalloys.](https://doi.org/10.2355/isijinternational.39.1020) | ISIJ International | Algorithms | Radar contribution | — |

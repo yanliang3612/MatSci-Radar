@@ -4,10 +4,16 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-186 works tagged for this research question. Topic tags can overlap.
+195 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [A conditional flow matching model for heterogeneous catalyst design](https://arxiv.org/abs/2612.27756) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-14 | [CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://arxiv.org/abs/2612.22296) | arXiv | Benchmarks | Radar contribution | — |
+| 2026-12-10 | [MatterGen2: Inverse design of inorganic materials with up to 100 atoms](https://arxiv.org/abs/2612.17224) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-08 | [Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction](https://arxiv.org/abs/2612.12548) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-07 | [Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework](https://arxiv.org/abs/2612.11138) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-04 | [InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421) | arXiv | Toolkits | Radar contribution | [Code](https://pypi.org/project/InvDesTool/0.3.0/) |
 | 2026-11-30 | [From Disorder to Crystal: Goal-Conditioned Reinforcement Learning for Inverse Design of Binary Colloidal Structures](https://arxiv.org/abs/2612.00425) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/Mesbah-Lab-UCB/GCRL-for-InvDes-of-Colloidal-Crystals) |
 | 2026-11-26 | [DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model](https://arxiv.org/abs/2611.36383) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-11-26 | [GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning](https://arxiv.org/abs/2611.35567) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/Mesbah-Lab-UCB/GEM-x) |
@@ -30,6 +36,7 @@
 | 2026-10-29 | [Framework-Conditional Open Materials Generation](https://arxiv.org/abs/2610.40443) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-10-28 | [AtomSteer: Test-Time Constraint Steering for Atomistic Generative Models](https://arxiv.org/abs/2610.38517) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-10-27 | [Magnetic crystal generation with site-resolved magnetic moments via Gaussian-mixture retargeting and finite-budget yield prediction](https://arxiv.org/abs/2610.37222) | arXiv 2026 | Algorithms | Radar collection | — |
+| 2026-10-23 | [Reusable density control for inverse materials design with materials language models](https://arxiv.org/abs/2612.25489) | arXiv | Algorithms | Radar contribution | — |
 | 2026-10-21 | [Conditional latent distillation enables controllable molecular generation in data-limited soft materials](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010751/v1) | ChemRxiv 2026 | Algorithms | Radar collection | — |
 | 2026-10-21 | [Microstructural Generative Inverse Models for Additive Manufacturing Digital Twins](https://arxiv.org/abs/2610.30404) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-10-21 | [Orbitol: Crystal Generation on Wyckoff Orbits](https://arxiv.org/abs/2610.30086) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/stases/orbitol) · [Models](https://huggingface.co/stases/orbitol) |
@@ -45,6 +52,7 @@
 | 2026-10-02 | [Reinforcement Learning on the Discrete Composition Channel of a Crystal Generator: Validated Gains and Reward Hacking](https://arxiv.org/abs/2610.03880) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/paprakash/OMatGRPO) · [Models](https://huggingface.co/paprakash/OMatGRPO) |
 | 2026-10-01 | [EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations](https://arxiv.org/abs/2610.01315) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-10-01 | [GEODE: Symmetry-Preserving Cartesian Diffusion for Crystal Generation](https://arxiv.org/abs/2610.01898) | arXiv 2026 | Algorithms | Radar collection | — |
+| 2026-09-30 | [Generative design of high-fidelity microstructures using physics-aware machine learning](https://doi.org/10.1038/s41467-026-78118-3) | Nature Communications | Algorithms | Radar contribution | — |
 | 2026-09-30 | [MatLoom: Layered Text-to-Material Generation in a Compact Program Space](https://arxiv.org/abs/2609.40322) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-09-30 | [Riemannian Flow Models with Reinforcement Learning for Molecular Crystal Structure Prediction](https://arxiv.org/abs/2609.39773) | AI4Mat-NeurIPS 2026 | Algorithms | Radar collection | — |
 | 2026-09-29 | [GLASS: Global Latent Aggregation with Slot-based Set Decoding for Scalable All-Atom Crystal Generation](https://arxiv.org/abs/2609.37158) | arXiv 2026 | Algorithms | Radar collection | [Code](https://github.com/henk789/glass) |
@@ -110,6 +118,7 @@
 | 2026-04-02 | [Crystalite: A Lightweight Transformer for Efficient Crystal Modeling](https://arxiv.org/abs/2604.02270) | arXiv 2026 | Algorithms | Radar collection | [GitHub](https://github.com/joshrosie/crystalite) |
 | 2026-03-17 | [Physics-guided diffusion models for inverse design of disordered metamaterials](https://arxiv.org/abs/2603.16209) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-03-14 | [CrystalDiT: Simple Diffusion Transformers for Crystal Generation](https://ojs.aaai.org/index.php/AAAI/article/view/37121) | AAAI 2026 | Algorithms | Radar collection | [GitHub](https://github.com/hanyi2021/CrystalDiT) |
+| 2026-03-03 | [POLYT5: an encoder-decoder foundation chemical language model for generative polymer design](https://doi.org/10.1038/s44387-026-00087-1) | npj Artificial Intelligence | Algorithms | Radar contribution | — |
 | 2026-03-02 | [Open Materials Generation with Inference-Time Reinforcement Learning](https://openreview.net/forum?id=82lQk0jw0c) | AI4Mat-ICLR 2026 Spotlight | Algorithms | Radar collection | [GitHub](https://github.com/FERMat-ML/OMatG) |
 | 2026-02-26 | [Generative Models for Crystalline Materials](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202523620) | Advanced Materials 2026 | Surveys | Radar collection | — |
 | 2026-02-07 | [AtomMOF: All-Atom Flow Matching for MOF-Adsorbate Structure Prediction](https://arxiv.org/abs/2602.07351) | arXiv 2026 | Algorithms | Radar collection | [GitHub](https://github.com/nayoung10/AtomMOF) |

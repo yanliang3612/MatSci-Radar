@@ -4,10 +4,12 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-45 works tagged for this research question. Topic tags can overlap.
+54 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | [An agentic CVD platform for human-AI collaborative investigation of 2D material growth](https://arxiv.org/abs/2612.12292) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12 | [Data-efficient discovery, manufacture and analysis of sub-millimetre scale lattices with enhanced strength](https://doi.org/10.1016/j.tws.2026.115439) | Thin-Walled Structures | Algorithms | Radar contribution | — |
 | 2026-11-18 | [A cold-start self-evolving multi-agent intelligence for closed-loop prediction from materials synthesis to performance](https://www.researchsquare.com/article/rs-11771581/v1) | Research Square 2026 | Algorithms | Radar collection | — |
 | 2026-11-17 | [What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses](https://arxiv.org/abs/2611.22623) | AI4Mat-NeurIPS 2026 | Benchmarks | Radar collection | — |
 | 2026-11-03 | [RAHC: Rule-Augmented Hyper-Relational Knowledge Graph Completion for Materials Synthesis](https://arxiv.org/abs/2611.04809) | arXiv | Algorithms | arXiv · screened | — |
@@ -17,6 +19,8 @@
 | 2026-08-31 | [CatWalk: Reaction Pathway Generation and Transition State Sampling via Score-based Diffusion Models](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008101/v1) | ChemRxiv 2026 | Algorithms | Radar collection | — |
 | 2026-08-29 | [Evaluating LLM-based AI agents integrated with materials synthesis tools: the case of atomic layer deposition](https://arxiv.org/abs/2608.29309) | arXiv 2026 | Surveys | Radar collection | — |
 | 2026-08-26 | [Interpretable physics-informed retrieval-augmented generation language model for end-to-end inorganic crystal synthesis planning](https://arxiv.org/abs/2608.25392) | arXiv 2026 | Algorithms | Radar collection | [GitHub](https://github.com/Jweijian/PIRAG-LM) · [Platform](https://groupcookie.com/) |
+| 2026-08-26 | [Knowledge-informed graph attention networks enable defect-free alloy design for laser additive manufacturing](https://doi.org/10.1038/s41467-026-77119-6) | Nature Communications | Algorithms | Radar contribution | — |
+| 2026-08-22 | [AI‐driven discovery of feasible 3D printing configurations for metal alloys](https://doi.org/10.1002/aaai.70069) | AI Magazine | Algorithms | Radar contribution | — |
 | 2026-08-03 | [Multimodal Flow Matching for Laboratory-Aware Harmonization of Multi-Source Nanomaterials Synthesis Data Extracted from the Literature](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006977/v1) | ChemRxiv 2026 | Algorithms | Radar collection | — |
 | 2026-07-16 | [Are we facing a reproducibility crises in materials synthesis? A systematic review of Turkevich AuNP synthesis and CVD MoS2 growth](https://arxiv.org/abs/2607.14849) | arXiv | Surveys | arXiv · screened | — |
 | 2026-07-10 | [The Precursor Genome: A Pairwise Reaction Dataset for Solid-State Synthesis](https://arxiv.org/abs/2607.09903) | arXiv 2026 | Datasets | Radar collection | — |
@@ -50,6 +54,11 @@
 | 2022-08-16 | [Quantum Machine Learning for Material Synthesis and Hardware Security](https://arxiv.org/abs/2208.08273) | arXiv | Algorithms | arXiv · screened | — |
 | 2022-08-05 | [Machine-Learning Rationalization and Prediction of Solid-State Synthesis Conditions](https://doi.org/10.1021/acs.chemmater.2c01293) | Chemistry of Materials | Algorithms | Crossref · screened | — |
 | 2022-06-15 | [Machine vision for vial positioning detection toward the safe automation of material synthesis](https://arxiv.org/abs/2206.07272) | arXiv | Algorithms | arXiv · screened | — |
+| 2021-12-17 | [Autonomous materials synthesis via hierarchical active learning of nonequilibrium phase diagrams](https://doi.org/10.1126/sciadv.abg4930) | Science Advances | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/2101.07385) |
 | 2021-11-21 | [Dataset of Solution-based Inorganic Materials Synthesis Recipes Extracted from the Scientific Literature](https://arxiv.org/abs/2111.10874) | arXiv | Datasets | arXiv · screened | — |
 | 2020-06-28 | [Application of variational policy gradient to atomic-scale materials synthesis](https://arxiv.org/abs/2006.15644) | arXiv | Algorithms | arXiv · screened | — |
+| 2019-10-15 | [Text-mined dataset of inorganic materials synthesis recipes](https://doi.org/10.1038/s41597-019-0224-1) | Scientific Data | Datasets | Radar contribution | — |
+| 2019-07-08 | [Semi-supervised machine-learning classification of materials synthesis procedures](https://doi.org/10.1038/s41524-019-0204-1) | npj Computational Materials | Algorithms | Radar contribution | — |
 | 2017-10-19 | [Materials Synthesis Insights from Scientific Literature via Text Extraction and Machine Learning](https://doi.org/10.1021/acs.chemmater.7b03500) | Chemistry of Materials | Algorithms | Crossref · screened | — |
+| 2016-10-21 | [Autonomy in materials research: a case study in carbon nanotube growth](https://doi.org/10.1038/npjcompumats.2016.31) | npj Computational Materials | Algorithms | Radar contribution | — |
+| 1993-06 | [A knowledge base for alloy and process selection for casting](https://doi.org/10.1016/0890-6955%2893%2990048-y) | International Journal of Machine Tools and Manufacture | Algorithms | Radar contribution | — |

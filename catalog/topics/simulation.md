@@ -4,10 +4,47 @@
 
 [Catalog guide](../README.md) · [All works](../INDEX.md)
 
-108 works tagged for this research question. Topic tags can overlap.
+161 works tagged for this research question. Topic tags can overlap.
 
 |Date | Work | Venue | Type | Source | Companion links|
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | [Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.38088) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-22 | [Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields](https://arxiv.org/abs/2612.37931) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-22 | [Boundary Conditions as Architectural Priors for Data-Efficient Neural Surrogate Modeling of Metasurface Near Fields](https://arxiv.org/abs/2612.37340) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-22 | [Scaling Hessian Interatomic Potentials via Self-Distillation](https://arxiv.org/abs/2612.36853) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-21 | [Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response](https://arxiv.org/abs/2612.34393) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-21 | [MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters](https://arxiv.org/abs/2612.34656) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-20 | [auto-MLWFs: an agent skill for automated construction of maximally localized Wannier functions from VASP calculations](https://arxiv.org/abs/2612.32965) | arXiv | Toolkits | Radar contribution | — |
+| 2026-12-18 | [Lone-Pair-Driven Phase Transitions in CsGeBr3: Exchange-Correlation Effects via Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2612.31644) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-18 | [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](https://arxiv.org/abs/2612.30432) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-18 | [PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields](https://arxiv.org/abs/2612.30066) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-17 | [Deep machine learning interatomic potential for vanadium oxide](https://arxiv.org/abs/2612.29459) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-17 | [Qusager, An Agentic Workflow for Coupled Heat and Charge Transport](https://arxiv.org/abs/2612.29606) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-16 | [Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets](https://arxiv.org/abs/2612.27597) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-16 | [Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces](https://arxiv.org/abs/2612.27316) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-16 | [Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning](https://arxiv.org/abs/2612.26868) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-15 | [FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces](https://arxiv.org/abs/2612.23832) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-15 | [Revisiting delta-learning for reliable adaptation of universal interatomic potentials](https://arxiv.org/abs/2612.23782) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](https://arxiv.org/abs/2612.24180) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-14 | [Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials](https://arxiv.org/abs/2612.21444) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-14 | [CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis](https://arxiv.org/abs/2612.21401) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-14 | [FUSED: An electron-density foundation model for large-scale materials](https://arxiv.org/abs/2612.22153) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-12 | [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](https://arxiv.org/abs/2612.19557) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-12 | [Benchmarking Charge-Aware Neuroevolution Potentials for Reactive Molecular Dynamics at Graphite-Electrolyte Interfaces](https://arxiv.org/abs/2612.20012) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-11 | [High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon](https://arxiv.org/abs/2612.19205) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-11 | [High-order tensor neural network for iteration-free structure relaxation](https://doi.org/10.1038/s41467-026-79929-0) | Nature Communications | Algorithms | Radar contribution | — |
+| 2026-12-11 | [MLIP Embeddings Predict Extraordinary Material Properties](https://arxiv.org/abs/2612.19415) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier](https://arxiv.org/abs/2612.16718) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics](https://arxiv.org/abs/2612.17754) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-10 | [TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials](https://arxiv.org/abs/2612.15932) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-09 | [Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.14588) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-08 | [GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties](https://arxiv.org/abs/2612.12825) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-07 | [Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction](https://arxiv.org/abs/2612.10687) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-04 | [HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier](https://arxiv.org/abs/2612.07616) | arXiv | Algorithms | Radar contribution | [Code](https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff) |
+| 2026-12-03 | [Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.05888) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-03 | [Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms](https://arxiv.org/abs/2612.05566) | arXiv | Algorithms | Radar contribution | — |
+| 2026-12-02 | [MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation](https://arxiv.org/abs/2612.03341) | arXiv | Algorithms | Radar contribution | [Code](https://github.com/ORNL/matsim-agents) |
+| 2026-12 | [Computational materials science in the age of artificial intelligence: From physics-based computation to autonomous discovery](https://doi.org/10.1016/j.mtphys.2026.102329) | Materials Today Physics | Surveys | Radar contribution | — |
 | 2026-11-30 | [A snapshot review on foundation models in materials science: From specialists to reusable priors](https://doi.org/10.1557/s43580-026-01836-9) | MRS Communications | Surveys | Atlas selection | — |
 | 2026-11-30 | [DeepTensorMoment: adaptive local representations for fast universal interatomic potentials](https://arxiv.org/abs/2611.40243) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-11-30 | [Knowledge Transfer from a Universal Interatomic Potential to a Universal Electron Density Model](https://arxiv.org/abs/2611.41300) | arXiv | Algorithms | arXiv · screened | — |
@@ -61,6 +98,7 @@
 | 2026-07-28 | [Benchmarking universal machine learning interatomic potentials on elemental systems](https://doi.org/10.1038/s41524-026-02251-2) | npj Computational Materials | Benchmarks | Crossref · screened | — |
 | 2026-07-17 | [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | arXiv | Algorithms | arXiv · screened | — |
 | 2026-07-08 | [Are Machine Learning Interatomic Potentials Truly Practical? A Benchmark of 23 Mainstream Models](https://arxiv.org/abs/2607.07647) | arXiv 2026 | Benchmarks | Radar collection | — |
+| 2026-06-27 | [Machine-learned interatomic potential for large-scale simulations of the CrCoNi medium-entropy alloys](https://doi.org/10.1038/s43246-026-01245-3) | Communications Materials | Algorithms | Radar contribution | — |
 | 2026-06 | [Benchmark of machine learning force fields for silica zeolites](https://doi.org/10.1016/j.micromeso.2026.114157) | Microporous and Mesoporous Materials | Benchmarks | Crossref · screened | — |
 | 2026-06-01 | [DPA4: Pushing the Accuracy-Cost Frontier of Interatomic Potentials with EMFA SO(2) Convolution](https://arxiv.org/abs/2606.02419) | arXiv 2026 | Algorithms | Radar collection | — |
 | 2026-05-28 | [Benchmarking Universal Machine Learning Interatomic Potentials for Alkali-Ion Battery Kinetics](https://doi.org/10.1021/acsmaterialslett.6c00134) | ACS Materials Letters | Benchmarks | Crossref · screened | — |
@@ -86,6 +124,7 @@
 | 2025-06 | [Exploring elastic properties of molecular crystals with universal machine learning interatomic potentials](https://doi.org/10.1016/j.matdes.2025.114047) | Materials &amp; Design | Algorithms | Crossref · screened | — |
 | 2025-05-05 | [CHIPS-FF: Evaluating Universal Machine Learning Force Fields for Material Properties](https://pubs.acs.org/doi/10.1021/acsmaterialslett.5c00093) | ACS Materials Letters 2025 | Benchmarks | Radar collection | [GitHub](https://github.com/usnistgov/chipsff) · [Leaderboard](https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/) |
 | 2025-03-26 | [Active Learning of a Neural Network Potential for Large-Scale Atomistic Simulations of Polymer Electrolyte Membranes](https://arxiv.org/abs/2503.20412) | arXiv | Algorithms | arXiv · screened | — |
+| 2025-03-06 | [A Foundational Potential Energy Surface Dataset for Materials](https://arxiv.org/abs/2503.04070) | arXiv | Datasets | Radar contribution | [Code](https://github.com/materialyzeai/matpes) · [Data](https://huggingface.co/datasets/materialyze/matpes) |
 | 2025-01-27 | [Symmetry- and Gradient-enhanced Gaussian Process Regression for the Active Learning of Potential Energy Surfaces in Porous Materials](https://arxiv.org/abs/2501.16475) | arXiv | Algorithms | arXiv · screened | — |
 | 2024-10-16 | [Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models](https://arxiv.org/abs/2410.12771) | arXiv | Datasets; Algorithms | Atlas selection | — |
 | 2024-09-18 | [Accelerating the Training and Improving the Reliability of Machine-Learned Interatomic Potentials for Strongly Anharmonic Materials through Active Learning](https://arxiv.org/abs/2409.11808) | arXiv | Algorithms | arXiv · screened | — |
@@ -99,8 +138,10 @@
 | 2023-06-12 | [Efficient Approximations of Complete Interatomic Potentials for Crystal Property Prediction](https://arxiv.org/abs/2306.10045) | ICML 2023 | Algorithms | Radar collection | [GitHub](https://github.com/divelab/AIRS/tree/main/OpenMat/PotNet) |
 | 2023-02-28 | [CHGNet: Pretrained universal neural network potential for charge-informed atomistic modeling](https://arxiv.org/abs/2302.14231) | arXiv | Algorithms | Atlas selection | [Journal version](https://doi.org/10.1038/s42256-023-00716-3) · [Official CHGNet code](https://github.com/CederGroupHub/chgnet) · [CHGNet project site](https://chgnet.lbl.gov/) |
 | 2023-02-17 | [Phase selection in aluminum rare-earth metallic alloys by molecular dynamics simulations using machine learning interatomic potentials](https://doi.org/10.1103/physrevmaterials.7.025601) | Physical Review Materials | Algorithms | Crossref · screened | — |
+| 2022-05-04 | [E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials](https://doi.org/10.1038/s41467-022-29939-5) | Nature Communications | Algorithms | Radar contribution | [Code](https://github.com/mir-group/nequip) |
 | 2022-02-05 | [A Universal Graph Deep Learning Interatomic Potential for the Periodic Table](https://arxiv.org/abs/2202.02450) | arXiv | Algorithms | Atlas selection | — |
 | 2021-11-16 | [Molecular dynamics simulation of metallic Al–Ce liquids using a neural network machine learning interatomic potential](https://doi.org/10.1063/5.0066061) | The Journal of Chemical Physics | Algorithms | Crossref · screened | — |
+| 2021-10-26 | [Through the eyes of a descriptor: Constructing complete, invertible descriptions of atomic environments](https://doi.org/10.1103/physrevb.104.144110) | Physical Review B | Algorithms | Radar contribution | — |
 | 2021-08 | [LAMMPS implementation of rapid artificial neural network derived interatomic potentials](https://doi.org/10.1016/j.commatsci.2021.110481) | Computational Materials Science | Algorithms | Crossref · screened | — |
 | 2021-08 | [Machine-learning interatomic potentials for materials science](https://doi.org/10.1016/j.actamat.2021.116980) | Acta Materialia | Algorithms | Crossref · screened | — |
 | 2021 | [Taking materials dynamics to new extremes using machine learning interatomic potentials](https://doi.org/10.20517/jmi.2021.001) | Journal of Materials Informatics | Algorithms | Crossref · screened | — |
@@ -110,9 +151,21 @@
 | 2020-02 | [Lattice dynamics simulation using machine learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2019.109333) | Computational Materials Science | Algorithms | Crossref · screened | — |
 | 2019-09-05 | [Machine Learning Interatomic Potentials as Emerging Tools for Materials Science](https://doi.org/10.1002/adma.201902765) | Advanced Materials | Algorithms | Crossref · screened | — |
 | 2019-07 | [Thermal conductivity of single-layer MoS2(1−x)Se2x alloys from molecular dynamics simulations with a machine-learning-based interatomic potential](https://doi.org/10.1016/j.commatsci.2019.04.025) | Computational Materials Science | Algorithms | Crossref · screened | — |
+| 2019-04-10 | [Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals](https://doi.org/10.1021/acs.chemmater.9b01294) | Chemistry of Materials | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/1812.05055) |
+| 2019-01-08 | [Atomic cluster expansion for accurate and transferable interatomic potentials](https://doi.org/10.1103/physrevb.99.014104) | Physical Review B | Algorithms | Radar contribution | — |
+| 2018-11-27 | [SchNetPack: A Deep Learning Toolbox For Atomistic Systems](https://doi.org/10.1021/acs.jctc.8b00908) | Journal of Chemical Theory and Computation | Toolkits | Radar contribution | [Code](https://github.com/atomistic-machine-learning/schnetpack) |
+| 2018-03-29 | [SchNet – A deep learning architecture for molecules and materials](https://doi.org/10.1063/1.5019779) | The Journal of Chemical Physics | Algorithms | Radar contribution | — |
 | 2018 | [Automated calculation of thermal rate coefficients using ring polymer molecular dynamics and machine-learning interatomic potentials with active learning](https://doi.org/10.1039/c8cp06037a) | Physical Chemistry Chemical Physics | Algorithms | Crossref · screened | — |
 | 2017-11-03 | [Conceptual and practical bases for the high accuracy of machine learning interatomic potentials: Application to elemental titanium](https://doi.org/10.1103/physrevmaterials.1.063801) | Physical Review Materials | Algorithms | Crossref · screened | — |
+| 2016-06-27 | [Theory-Guided Machine Learning in Materials Science](https://doi.org/10.3389/fmats.2016.00028) | Frontiers in Materials | Surveys | Radar contribution | — |
+| 2016-01 | [Moment Tensor Potentials: A Class of Systematically Improvable Interatomic Potentials](https://doi.org/10.1137/15m1054183) | Multiscale Modeling &amp; Simulation | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/1512.06054) |
+| 2015-12-04 | [Machine learning approaches for elastic localization linkages in high-contrast composite materials](https://doi.org/10.1186/s40192-015-0042-z) | Integrating Materials and Manufacturing Innovation | Algorithms | Radar contribution | — |
 | 2015-07-30 | [Interatomic potentials for ionic systems with density functional accuracy based on charge densities obtained by a neural network](https://doi.org/10.1103/physrevb.92.045131) | Physical Review B | Algorithms | Crossref · screened | — |
+| 2015-03 | [Spectral neighbor analysis method for automated generation of quantum-accurate interatomic potentials](https://doi.org/10.1016/j.jcp.2014.12.018) | Journal of Computational Physics | Algorithms | Radar contribution | [arXiv](https://arxiv.org/abs/1409.3880) |
+| 2013-05-28 | [On representing chemical environments](https://doi.org/10.1103/physrevb.87.184115) | Physical Review B | Algorithms | Radar contribution | — |
+| 2012-11-29 | [Neural network potentials for metals and oxides – First applications to copper clusters at zinc oxide](https://doi.org/10.1002/pssb.201248370) | physica status solidi (b) | Algorithms | Radar contribution | — |
+| 2012-01-24 | [High-dimensional neural network potentials for metal surfaces: A prototype study for copper](https://doi.org/10.1103/physrevb.85.045439) | Physical Review B | Algorithms | Radar contribution | — |
 | 2010-04-01 | [Gaussian Approximation Potentials: The Accuracy of Quantum Mechanics, without the Electrons](https://doi.org/10.1103/PhysRevLett.104.136403) | Physical Review Letters | Algorithms | Atlas selection | — |
 | 2007-04-02 | [Generalized Neural-Network Representation of High-Dimensional Potential-Energy Surfaces](https://doi.org/10.1103/PhysRevLett.98.146401) | Physical Review Letters | Algorithms | Atlas selection | — |
+| 2002-04 | [Detection of cracks using neural networks and computational mechanics](https://doi.org/10.1016/s0045-7825%2802%2900221-9) | Computer Methods in Applied Mechanics and Engineering | Algorithms | Radar contribution | — |
 | 1999-06 | [Applications of genetic algorithms and neural networks to interatomic potentials](https://doi.org/10.1016/s0168-583x%2899%2900057-9) | Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms | Algorithms | Crossref · screened | — |

@@ -1,6 +1,15 @@
 // These corrections were checked against the primary paper, not inferred from its title.
 // Keys are canonical catalog IDs; corrections do not change a record's original source label.
 export const editorial = {
+  "ijcai.org/proceedings/1975/124": { method: "optimization" },
+  "doi:10.1109/64.58022": { method: "optimization" },
+  "doi:10.1016/0950-7051(91)90013-r": { method: "optimization" },
+  "doi:10.1177/1063293x9500300403": { method: "optimization" },
+  "doi:10.1103/physrevb.87.184115": { method: "representation" },
+  "doi:10.1103/physrevlett.114.105503": { method: "representation" },
+  "doi:10.1103/physrevmaterials.2.083802": { method: "representation" },
+  "doi:10.1103/physrevb.104.144110": { method: "representation" },
+  "arxiv:2612.30273": { method: "perception" },
   "arxiv:1710.10324": { method: "prediction" },
   "arxiv:2109.15290": { method: "representation" },
   "arxiv:2401.00096": { method: "simulation" },
